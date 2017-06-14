@@ -1,1 +1,1 @@
-https://baselhack.ch/ ![Logo BaselHack](https://avatars1.githubusercontent.com/u/28047255?v=3&s=100)
+https://baselhack.ch/ 
