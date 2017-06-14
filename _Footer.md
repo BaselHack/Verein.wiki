@@ -1,0 +1,1 @@
+![Logo BaselHack](https://baselhack.ch/logo2.gif) 
