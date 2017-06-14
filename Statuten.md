@@ -1,0 +1,1 @@
+Die aktuell gültigen Statuten finden sich unter https://baselhack.github.io/verein/statuten/BaselHack_Statuen.pdf
