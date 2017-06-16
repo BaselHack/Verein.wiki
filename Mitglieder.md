@@ -3,7 +3,7 @@
 | Andres Gartmann | andres.gartmann@gmx.ch |  | 2017.06.16 | 
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 |
 | Jonas Jatsch | jonas.jatsch@baloise.ch |  | 2017.06.06 |
-| Martin Christen | martin.christen@fhnw.ch |  | 2017.06.16 |  
+| Martin Christen | martin.christen@fhnw.ch | [martinchristen](https://github.com/martinchristen) | 2017.06.16 |  
 | Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 |
 | Michael Wyss | michael.wyss@bs.ch |  | 2017.05.29 |
 | Oliver Fritsch | oliver.fritsch@baloise.ch |  | 2017.05.29 |
