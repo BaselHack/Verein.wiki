@@ -15,4 +15,9 @@
 | Andres Gartmann | andres.gartmann@gmx.ch |  | 2017.06.16 | 
 
 
-Willst du auch [[Mitglied werden]]?
+Willst du auch **[[Mitglied werden]]**?
+
+
+***
+
+See https://github.com/orgs/BaselHack/teams/mitglieder/members
