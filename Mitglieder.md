@@ -10,7 +10,7 @@
 | Rolf Schaub | rolf.schaub@ict-scouts.ch |  | 2017.05.29 |
 | Steffi Gerber | stefani.gerber@bluesky-it.ch | [teddybeaker](https://github.com/teddybeaker) | 2017.05.29 |
 | [baselarea.swiss](http://baselarea.swiss) vertreten durch Thomas Brenzikofer |  | [Brenzikofer](https://github.com/Brenzikofer) |  2017.05.29 |
-| Valérie Can | valerie.can@baloise.ch |   |2017.05.29 |
+| Valérie Can | valerie.can@baloise.ch | [valeriecan](https://github.com/valeriecan)  |2017.05.29 |
 | Vivienne Mayer | vivienne.mayer@bs.ch |  | 2017.05.29 |
 
 
