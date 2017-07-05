@@ -18,4 +18,4 @@ Willst du auch **[[Mitglied werden]]**?
 
 ***
 
-See https://github.com/orgs/BaselHack/teams/mitglieder/members
+See https://github.com/orgs/BaselHack/teams/vereinsmitglieder/members
