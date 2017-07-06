@@ -1,4 +1,4 @@
-Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]] vom Verein sind oder nicht.
+Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]] vom Verein sind oder nicht. Auch erreichbar über team@baselhack.ch
 
 | Name  | Email |
 | ------| ----- |
