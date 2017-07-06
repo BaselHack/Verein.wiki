@@ -1,0 +1,27 @@
+Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]] vom Verein sind oder nicht.
+
+| Name  | Email |
+| ------| ----- |
+| Andres Gartmann | andres.gartmann@gmx.ch |
+| Benjamin Rüde | benjamin.ruede@bs.ch |
+| Brani Siarsky | branislav.siarsky@baloise.ch |
+| Christen Martin | martin.christen@fhnw.ch |
+| Domink Berger | dbe@bluesky-it.ch |
+| Goran Brodnik | gbrodnik@adobe.com |
+| Jonas Jatsch | jonas.jatsch@baloise.ch |
+| Jutta Jerlich | jutta.jerlich@gmail.com |
+| Marina Morawietz | marina.morawietz@fhnw.ch |
+| Matthias Cullmann | matthias.cullmann@baloise.ch |
+| Michel Pfirter | michel.pfirter@baloise.ch |
+| Michael Börner | michael.boerner@bs.ch |
+| Michael Wyss | michael.wyss@bs.ch |
+| Nely Gaulea | nely.gaulea@mail.mcgill.ca |
+| Oliver Fritsch | oliver.fritsch@baloise.ch |
+| Peter Tschudin | pt@petertschudin.ch |
+| Rolf Schaub | rolf.schaub@ict-scouts.ch |
+| Stefan Philippi | stefan.philippi@fhnw.ch |
+| Steffi Gerber | stefani.gerber@bluesky-it.ch |
+| Thomas Brenzikofer | thomas.brenzikofer@baselarea.swiss |
+| Valérie Can | valerie.can@baloise.ch |
+| Vivienne Mayer | vivienne.mayer@bs.ch |
+
