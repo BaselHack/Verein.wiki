@@ -4,6 +4,7 @@
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 |
 | Jonas Jatsch | jonas.jatsch@baloise.ch |  | 2017.06.06 |
 | Jutta Jerlich | jutta.jerlich@gmail.com |  [jjerlich](https://github.com/jjerlich) | 2017.07.06 |
+| Marina Morawietz | marina.morawietz@fhnw.ch | [mabrimo](https://github.com/mabrimo) | 2017.07.08 |
 | Martin Christen | martin.christen@fhnw.ch | [martinchristen](https://github.com/martinchristen) | 2017.06.16 |  
 | Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 |
 | Michael Wyss | michael.wyss@bs.ch |  | 2017.05.29 |
