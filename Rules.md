@@ -41,5 +41,7 @@
 
 # Code of Conduct
 * our code of conduct has to be respected
-
+* open doors
+* spying in other teams is allowd
+* fake it until you make it
 
