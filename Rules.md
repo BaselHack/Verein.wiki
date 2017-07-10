@@ -18,7 +18,7 @@
 
 # Definition of a topic
 * it thrills you
-* you can convince more at least one hacker
+* you can convince at least one hacker
 * you are confident to present a result within the BaselHack duration
 * you have 60 seconds to pitch it
 * all topics welcome
