@@ -1,3 +1,30 @@
+# 2017.05.08
+* Crowdfunding
+  * wir gründen einen Verein
+  * =>Statuten aus Baselone und ict-scouts ‘mischen’
+* Sponsoring
+  * Anfrage Pascal Vonmont/digital switzerland => Rolf
+* Logo / Webpage
+  * Grafiker / Design Webpage => Rolf fragt LL bis 16.5.
+    * bisherige Vorschläge als Basis
+    * Plan B: retrolook…
+    * muss bis 14.6. stehen
+* onePager
+
+## Termine & todo
+* Statuten - matthias/oliver
+* entscheidung website-varianten - rolf/steffi/michel
+* sponsoringkonzept grobentwurf - matthias/michel/oliver
+
+* Vereinsgründung - 29.5.
+* website/logo - 10.6.
+* onepager- 14.6.
+* webilea: 14.6.
+
+* sponsorenanfragen doc: sponsoren
+
+
+
 # 2017.04.24
 ## Location; siehe auch “Locations”-Dokument
 -> Entschluss für HGK
