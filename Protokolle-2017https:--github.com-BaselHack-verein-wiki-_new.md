@@ -44,7 +44,7 @@
     * muss bis 14.6. stehen
 * onePager
 
-## Termine & todo
+**Termine & todo**
 * Statuten - matthias/oliver
 * entscheidung website-varianten - rolf/steffi/michel
 * sponsoringkonzept grobentwurf - matthias/michel/oliver
