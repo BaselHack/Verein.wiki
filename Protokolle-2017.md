@@ -1,3 +1,51 @@
+# 2017.04.24
+## Location; siehe auch “Locations”-Dokument
+-> Entschluss für HGK
+ 
+## Webilea Kick-off
+31.5. oder 7.6. (-> Steffi abklären mit Peter Zberg)
+* Einleitung
+* Baloise berichtet von ihrem Hack
+* CSS Erlebnisbericht Hack Züri
+* Vorstellen BaselHack
+
+## Thema / OnePager
+* Grundidee: Community in der Region stärken
+* Themen können sowohl von Firmen als auch von anderen Personengruppen eingegeben werden
+* Mögliche Themen
+  * Fintec
+  * Health / Pharma
+  * Smart City
+  * Robotic
+  * Open Challenge (Teilnehmer dürfen auch Themen spontan noch eingeben)
+* Pitch von Firmen am Anlass
+* Lizenzmodell vorgeben?
+* Themen in der Community suchen? Vorgelagert sammeln, sehr zeitaufwändig -> nicht im ersten Jahr
+ 
+## Budget
+siehe separates Dokument
+* kleine Drucksachen könnte die Baloise sponsern
+ 
+* Sponsoringideen
+  * Firmen
+  * Consortium (-> lokale Firmen)
+  * Datenlieferanten (eher nicht)
+  * Crowd-Funding, mit Wall of Fame (offen für Firmen und Einzelpersonen) -> Michel
+    * Suche Plattform
+    * Preismodell
+-> Entscheid  für Crowd-Funding
+ 
+Nennung von unserem Team auf Webseite, unterstützt durch.
+
+
+## Kommunikation
+* Bei Logo die Menschen im Fokus, nicht die Technik
+* Weiterarbeit in Kleingruppe -> Michel, Goran, Thomas, Valerie, Steffi
+* Medienpartnerschaft -> Thomas
+ 
+_Nächster Termin: Montag 8.5. in Pratteln, Einladung von Rolf folgt_
+
+
 # 2017.03.13
 * Name
   * BaselHack
