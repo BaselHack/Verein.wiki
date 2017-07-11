@@ -1,4 +1,4 @@
-# 20170206
+# 2017.02.06
 * Google Drive / Coggle als Infrastruktur OK.
 * Einigung: die erste Edition wird eher ein OpenSource / Community fokus haben. 
 * Name soll über Poll gefunden werden (HackBasel, BalHack, HackOne, BaselHack)
@@ -10,5 +10,25 @@
 * Thomas B organisiert Webilea Kickoff Event zum Thema Hackathon
 ** Wer kennt gute Speaker? Bitte bei Thomas melden.
 * Nächstes Treffen 24.04 bei BlueSky in Münchenstein (Steffi)
+
+# 2017.03.13
+* Name
+** BaselHack
+* Alternatives Datum März? Oktober und März?
+* Location (Rolf, Stefan, Viviane, Jonas, Marina)
+* Webilea Kickoff (Thomas B)
+** CSS
+** OpenData
+** Termin Anfang Mai?
+* Themenvorschläge (-> Webilea KickOff)
+** Smart Regio
+** Health
+** Daten IWB / BVB …
+* OnePager erstellen (Jonas Jatsch)
+** Was ist der BaselHack?
+** Welche Spielregeln gelten
+* Budget (Matthias, Oliver)
+* Kommunikation (Steffi, Valerie)
+ 
 
  
