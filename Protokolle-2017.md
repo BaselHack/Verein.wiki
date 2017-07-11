@@ -8,27 +8,24 @@
 * Ort: Vorschlag FHNW Dreispitz
 * Nächstes Treffen 13.03 bei Baloise
 * Thomas B organisiert Webilea Kickoff Event zum Thema Hackathon
-** Wer kennt gute Speaker? Bitte bei Thomas melden.
+  * Wer kennt gute Speaker? Bitte bei Thomas melden.
 * Nächstes Treffen 24.04 bei BlueSky in Münchenstein (Steffi)
 
 # 2017.03.13
 * Name
-** BaselHack
+  * BaselHack
 * Alternatives Datum März? Oktober und März?
 * Location (Rolf, Stefan, Viviane, Jonas, Marina)
 * Webilea Kickoff (Thomas B)
-** CSS
-** OpenData
-** Termin Anfang Mai?
+  * CSS
+  * OpenData
+  * Termin Anfang Mai?
 * Themenvorschläge (-> Webilea KickOff)
-** Smart Regio
-** Health
-** Daten IWB / BVB …
+  * Smart Regio
+  * Health
+  * Daten IWB / BVB …
 * OnePager erstellen (Jonas Jatsch)
-** Was ist der BaselHack?
-** Welche Spielregeln gelten
+  * Was ist der BaselHack?
+  * Welche Spielregeln gelten
 * Budget (Matthias, Oliver)
 * Kommunikation (Steffi, Valerie)
- 
-
- 
