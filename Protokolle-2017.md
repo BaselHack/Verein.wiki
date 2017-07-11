@@ -1,3 +1,34 @@
+# 2017.07.10
+
+
+
+# 2017.07.03
+**Decisions**
+* Membership of Basel Area, with Thomas as delegated
+* Switch to Github instead of Google Drive
+* Requires all participants to have a Github Account
+* Create E-Mail team@baselhack.ch
+* Mitgliederbeiträge to be paid on CH77 0076 9430 6005 0200 1
+
+**Social Media**
+* Facebook created: add Mariana and Jutta as admins too
+* Github tasks for new accounts
+
+**Sponsoring**
+We do have various potential sponsors, don't track them publicly until confirmed.
+* Questions
+  * Stands available, keep it simple (“bring your own”)
+
+**Event / Communication**
+* We need texts that can be used to contact interested people -> after next meeting
+* Meeting after next at FHNW, so we can look at location -> Marina
+* Important to have a constant impact, not just on one date
+* Beforehand communication point such as Meetup
+
+_Next Meeting: July 10th 16:00-17:30 -> Webilea “Aftermath” @BaselArea_
+
+
+
 # 2017.06.12
 **Agenda**
 1. Webilea Vorträge
