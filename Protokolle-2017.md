@@ -1,3 +1,44 @@
+# 2017.06.12
+**Agenda**
+1. Webilea Vorträge
+1. Website
+1. Sponsoring
+1. Collaborationsplatform GoogleDocs vs GitHub vs xyz (vertagt)
+
+**Kurzupdates**
+* Wir haben jetzt ein Konto bei der BKB (inkl. Kontakaufnahme bez. Sponsoring)
+* Magnolia zu Meetings einladen
+* Uni (Mathe, Physik..) kann der Hackathon vorgestellt werden
+* BaselOne ohne Kinderprogramm aber ggf mit Link zu uns
+* ICT Scout Kids teilnahme am Hackathon
+
+**Webilea (Vorträge)**
+* 72 Anmeldung bislang
+* das OK sollte wenn möglich teilnehmen
+* vier bis fünf Gruppen der Teilnehmer zur Erarbeitung “Was sind Themen für den Hackathon” in Workshops
+  * Einführungsslide von Thomas
+  * Voting der Themen von allen über alle Ideen
+  * Materialliste (von Baloise zu besorgen - Moderatorenkoffer):
+    * Kärtchen (selbstklebend)
+    * Fette Stifte
+    * Klebepunkte
+* Outcome von den Gruppendiskussion öffentlich stellen, sodass diese ergänzt werden können
+
+**Website** 
+* Siehe Website Backlog
+
+**Sponsoring**
+* Sponsorenstand -> Expertenstand
+* Coaching für Pitches
+* Datenschutz der Daten der Teilnehmer?
+* Ggf Honeypot-Sponsoring zwischen 7 und 5 Gang
+* Matthias und Michel redigiert Sponsoring
+* Sponsoringnamen auf old-school Spiele ändern
+  * Beispiele: pacman, zelda, jungle chain, super mario, prince of persia, space invaders, tetris, Solitär, Pong
+* Paypal / Donate als mini Option u.A. für Private
+
+
+
 # 2017.05.29
 
 **Vereinsgründung**
