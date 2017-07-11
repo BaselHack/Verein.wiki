@@ -1,3 +1,36 @@
+#2017.05.29
+
+**Vereinsgründung**
+
+**Kontoeröffnung**
+* BLKB für CHF 12 pro Jahr
+
+**Sponsoring**
+* Neuigkeiten?
+* Konzept Grobentwurf
+
+**Logo und Webpage - aktueller Stand**
+* Emailadresse: info@baselhack.ch → Stefani
+* Mail zur Webseite (1./2. Juni)
+
+**Sonstiges:**
+* Neue Mitglieder sind erwünscht
+* Anmeldung über Meet Up als Hauptkanal, zusätzlich BaselArea Registration Tool, Xing
+
+**TODO’s**
+* Kontoeröffnung (Matthias, Stefani / 2. Juni)
+* Sponsoring Konzept Grobentwurf (Matthias, Oliver / 2. Juni)
+* OnePager gestalten (Rolf / 2. Juni)
+* MeetUp (Matthias / 2. Juni)
+
+**Reminder für Termine:**
+* Vereinsgründung - 29.5.
+* website/logo - 10.6.
+* onepager- 14.6.
+* webilea: 14.6.
+
+
+
 # 2017.05.08
 * Crowdfunding
   * wir gründen einen Verein
@@ -26,17 +59,17 @@
 
 
 # 2017.04.24
-## Location; siehe auch “Locations”-Dokument
+**Location; siehe auch “Locations”-Dokument**
 -> Entschluss für HGK
  
-## Webilea Kick-off
+**Webilea Kick-off**
 31.5. oder 7.6. (-> Steffi abklären mit Peter Zberg)
 * Einleitung
 * Baloise berichtet von ihrem Hack
 * CSS Erlebnisbericht Hack Züri
 * Vorstellen BaselHack
 
-## Thema / OnePager
+**Thema / OnePager**
 * Grundidee: Community in der Region stärken
 * Themen können sowohl von Firmen als auch von anderen Personengruppen eingegeben werden
 * Mögliche Themen
@@ -49,7 +82,7 @@
 * Lizenzmodell vorgeben?
 * Themen in der Community suchen? Vorgelagert sammeln, sehr zeitaufwändig -> nicht im ersten Jahr
  
-## Budget
+**Budget**
 siehe separates Dokument
 * kleine Drucksachen könnte die Baloise sponsern
  
@@ -64,13 +97,13 @@ siehe separates Dokument
  
 Nennung von unserem Team auf Webseite, unterstützt durch.
 
-
-## Kommunikation
+**Kommunikation**
 * Bei Logo die Menschen im Fokus, nicht die Technik
 * Weiterarbeit in Kleingruppe -> Michel, Goran, Thomas, Valerie, Steffi
 * Medienpartnerschaft -> Thomas
  
 _Nächster Termin: Montag 8.5. in Pratteln, Einladung von Rolf folgt_
+
 
 
 # 2017.03.13
@@ -91,6 +124,8 @@ _Nächster Termin: Montag 8.5. in Pratteln, Einladung von Rolf folgt_
   * Welche Spielregeln gelten
 * Budget (Matthias, Oliver)
 * Kommunikation (Steffi, Valerie)
+
+
 
 # 2017.02.06
 * Google Drive / Coggle als Infrastruktur OK.
