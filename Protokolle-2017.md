@@ -1,6 +1,11 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
 
+* Special Price from Basel Stadt: Communication and data delivery questions were discussed
+* re-hack workshop with www.schoolofdata.ch to understand and prepare for the Hack
+* Use of "Swiss made" open source hackathon helper - which can be used to put all the ideas/challenges/teams/projects together in one place, and optionally connected to a forum or Slack for online collaboration. 
+www.datalets.ch/dribdat - eee hack.opendata.ch and now.makezurich.ch for example. 
+
 
 # Protokolle
 * [2017.07.10](#20170710)
