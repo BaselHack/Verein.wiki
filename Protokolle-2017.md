@@ -1,6 +1,6 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
-
+next meeting in week from 7th to 11th August -> Doodle
 
 # Protokolle
 * [2017.07.27](#20170727)
