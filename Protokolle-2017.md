@@ -1,15 +1,20 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
 
-* Registration?
-* Setup Community - Meetup/Webilea?
-* Special Price from Basel Stadt: Communication and data delivery questions were discussed
+* Registration? -> [#20](../issues/20), [#21](../issues/21), [#22](../issues/22), [#23](../issues/23)
+* Setup Community - Meetup/Webilea? -> use Webilea-Meetup, don't create an own yet
+* Special Price from Basel Stadt: Communication and data delivery questions were discussed -> no price, but they can ask teams after hackathon if they want to support project
 * "Data-driven solutions" needs a specific direction and the communication as a challenge
 * re-hack workshop with www.schoolofdata.ch to understand and prepare for the Hack
 * Use of "Swiss made" open source hackathon helper - which can be used to put all the ideas/challenges/teams/projects together in one place, and optionally connected to a forum or Slack for online collaboration. 
-www.datalets.ch/dribdat - eee hack.opendata.ch and now.makezurich.ch for example.
-* Besichtigung Location
-* Mentoring
+www.datalets.ch/dribdat - eee hack.opendata.ch and now.makezurich.ch for example. -> [#25](../issues/25)
+* use Slack for Q&A; idea, topics, question
+* IBM offers usage of Watson and Bluemix
+* -> publish tools and meta-data before hackathon [#24](../issues/24)
+* pre-event (~1 week beforehand) to meet people and present data
+* Besichtigung Location needs more participants
+* Mentoringanfrage -> Jonas
+* Team Sponsoring: Jutta, Jonas -> sponsoring@baselhack.ch
 
 
 # Protokolle
