@@ -1,6 +1,19 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
 
+
+# Protokolle
+* [2017.07.27](#20170727)
+* [2017.07.10](#20170710)
+* [2017.07.03](#20170703)
+* [2017.06.12](#20170612)
+* [2017.05.29](#20170529)
+* [2017.05.08](#20170508)
+* [2017.04.24](#20170424)
+* [2017.03.13](#20170313)  
+* [2017.02.06](#20170206)
+
+# 2017.07.27
 * Registration? -> [#20](../issues/20), [#21](../issues/21), [#22](../issues/22), [#23](../issues/23)
 * Setup Community - Meetup/Webilea? -> use Webilea-Meetup, don't create an own yet
 * Special Price from Basel Stadt: Communication and data delivery questions were discussed -> no price, but they can ask teams after hackathon if they want to support project
@@ -11,22 +24,10 @@ www.datalets.ch/dribdat - eee hack.opendata.ch and now.makezurich.ch for example
 * use Slack for Q&A; idea, topics, question
 * IBM offers usage of Watson and Bluemix
 * -> publish tools and meta-data before hackathon [#24](../issues/24)
-* pre-event (~1 week beforehand) to meet people and present data
+* pre-event (20.10.2017 17:00 - 18:30) to meet people and present data
 * Besichtigung Location needs more participants
 * Mentoringanfrage -> Jonas
 * Team Sponsoring: Jutta, Jonas -> sponsoring@baselhack.ch
-
-
-# Protokolle
-* [2017.07.10](#20170710)
-* [2017.07.03](#20170703)
-* [2017.06.12](#20170612)
-* [2017.05.29](#20170529)
-* [2017.05.08](#20170508)
-* [2017.04.24](#20170424)
-* [2017.03.13](#20170313)  
-* [2017.02.06](#20170206)
-
 
 
 # 2017.07.10
