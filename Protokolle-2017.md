@@ -25,6 +25,8 @@ www.datalets.ch/dribdat - eee hack.opendata.ch and now.makezurich.ch for example
 # 2017.07.10
 Output:
 * **[[Rules]]**
+* **[[Topics]]**
+* Ablauf (wird noch folgen)
 
 
 # 2017.07.03
