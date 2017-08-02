@@ -1,5 +1,7 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
+* Planning Staff: https://github.com/BaselHack/verein/wiki/Staff---Planning
+
 next meeting in week from 7th to 11th August -> Doodle
 
 # Protokolle
