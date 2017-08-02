@@ -1,0 +1,33 @@
+Some of us would like to participate at the hackathon themselves, others are available for staff. The following table should help us get an overview for planning. Please enter your availability below.
+
+Planned need for stuff:
+- Friday evening: setup
+- Saturday: run BaselHack
+- Sunday: run BaselHack, cleanup
+
+
+| name | prefers to hack | available as staff (friday / saturday / sunday) | not available at all |
+| ---- | --------------- | ----------------------------------------------- | -------------------- |
+| Andres Gartmann |  |  |  |
+| Benjamin Rüde |  |  |  | 
+| Brani Siarsky |  |  |  |
+| Christen Martin |  |  |  |
+| Domink Berger |  |  |  |
+| Goran Brodnik |  |  |  |
+| Jonas Jatsch |  |  |  |
+| Jutta Jerlich |  |  |  |
+| Marina Morawietz |  |  |  |
+| Matthias Cullmann |  |  |  |
+| Michel Pfirter |  |  |  |
+| Michael Börner |  |  |  |
+| Michael Wyss |  |  |  |
+| Nely Gaulea |  |  |  |
+| Oliver Fritsch |  |  |  |
+| Peter Tschudin |  |  |  |
+| Rolf Schaub |  |  |  |
+| Sabine Schneeberger |  |  |  |
+| Stephan Jüngling |  |  |  |
+| Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: | 
+| Thomas Brenzikofer |  |  |  |
+| Valérie Can |  |  |  |
+| Vivienne Mayer |  |  |  |
