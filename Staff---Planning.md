@@ -28,6 +28,6 @@ Planned need for stuff:
 | Sabine Schneeberger |  |  |  |
 | Stephan Jüngling |  |  |  |
 | Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: | 
-| Thomas Brenzikofer |  |  |  |
+| Thomas Brenzikofer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
 | Valérie Can |  |  |  |
 | Vivienne Mayer |  |  |  |
