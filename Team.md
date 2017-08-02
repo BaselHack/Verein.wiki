@@ -26,3 +26,10 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Valérie Can | valerie.can@baloise.ch |
 | Vivienne Mayer | vivienne.mayer@bs.ch |
 
+
+
+# Admin: add a new team member
+- add to this list
+- invite to Github (https://github.com/orgs/BaselHack/people)
+- add to slack (https://baselhack.slack.com)
+- add to e-mail list team@baselhack.ch (-> Steffi @teddybeaker)
