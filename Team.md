@@ -33,4 +33,5 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 - add to this list
 - invite to Github (https://github.com/orgs/BaselHack/people)
 - add to slack (https://baselhack.slack.com)
+- invite to GoogleDrive
 - add to e-mail list team@baselhack.ch (-> Steffi @teddybeaker)
