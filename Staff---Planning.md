@@ -26,7 +26,7 @@ Planned need for stuff:
 | Peter Tschudin |  |  |  |
 | Rolf Schaub |  |  |  |
 | Sabine Schneeberger |  |  |  |
-| Stephan Jüngling |  |  |  |
+| Stephan Jüngling | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: |
 | Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: | 
 | Thomas Brenzikofer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
 | Valérie Can |  |  |  |
