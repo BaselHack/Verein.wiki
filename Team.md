@@ -10,6 +10,7 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Goran Brodnik | gbrodnik@adobe.com |
 | Jonas Jatsch | jonas.jatsch@baloise.ch |
 | Jutta Jerlich | jutta.jerlich@gmail.com |
+| Lisa Hinterberger | lisa_andrea.hinterberger@baloise.ch |
 | Marina Morawietz | marina.morawietz@fhnw.ch |
 | Matthias Cullmann | matthias.cullmann@baloise.ch |
 | Michel Pfirter | michel.pfirter@baloise.ch |
