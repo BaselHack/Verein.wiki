@@ -11,7 +11,7 @@ Planned need for stuff:
 | Andres Gartmann |  |  |  |
 | Benjamin Rüde |  |  |  | 
 | Brani Siarsky |  |  |  |
-| Christen Martin |  |  |  |
+| Martin Christen |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
 | Domink Berger |  |  |  |
 | Goran Brodnik |  |  |  |
 | Jonas Jatsch |  |  |  |
