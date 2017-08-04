@@ -14,7 +14,7 @@ Planned need for stuff:
 | Martin Christen |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
 | Domink Berger |  |  |  |
 | Goran Brodnik |  |  |  |
-| Jonas Jatsch |  |  |  |
+| Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: |
 | Jutta Jerlich |  |  |  |
 | Marina Morawietz |  |  |  |
 | Matthias Cullmann |  |  |  |
