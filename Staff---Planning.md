@@ -8,7 +8,7 @@ Planned need for stuff:
 
 | name | prefers to hack | available as staff (friday / saturday / sunday) | not available at all |
 | ---- | --------------- | ----------------------------------------------- | -------------------- |
-| Andres Gartmann |  | ( ✅  ) / ✅ / ✅  |  |
+| Andres Gartmann | ( ✅  ) | ( ✅  ) / ✅ / ✅  |  |
 | Benjamin Rüde |  |  |  | 
 | Brani Siarsky |  |  |  |
 | Martin Christen |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
