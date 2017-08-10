@@ -1,10 +1,10 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
-* Planning Staff: https://github.com/BaselHack/verein/wiki/Staff---Planning
 
-next meeting in week from 7th to 11th August -> Doodle
+next meeting in week from 21th to 125th August -> Doodle
 
 # Protokolle
+* [2017.08.10](#20170810)
 * [2017.07.27](#20170727)
 * [2017.07.10](#20170710)
 * [2017.07.03](#20170703)
@@ -14,6 +14,28 @@ next meeting in week from 7th to 11th August -> Doodle
 * [2017.04.24](#20170424)
 * [2017.03.13](#20170313)  
 * [2017.02.06](#20170206)
+
+# 2017.08.10
+Status Registration
+* Texts are finished
+* Marina checks with Thomas, how far the registration is
+  * if it is not live on Monday, we will switch to Tito as an alternative
+What else do we need the texts for?
+* Newsletters (-> Oliver)
+* Sponsoring
+* Media? (-> Oliver, Vivienne)
+* Students (FHNW)
+Paypal account is created an linked
+Sponsoring
+* IBM would like to collaborate, checks if they will provide licences for Bluemix.
+* Jonas will approach further possible sponsors, appreciates any contacts.
+* Mail sent to Coop for "Naturalspenden"
+Data
+* BaselStadt: in progress. We'll propose ideas for BaselStadt, they will check if they can provide data.
+* Data collection is helpful for inspiration, but they still have to be pitched to get worked on.
+Insurance
+* do we need one? can we add a disclaimer?
+
 
 # 2017.07.27
 * Registration? -> [#20](../issues/20), [#21](../issues/21), [#22](../issues/22), [#23](../issues/23)
