@@ -18,7 +18,7 @@ Planned need for stuff:
 | Jutta Jerlich |  |  |  |
 | Marina Morawietz |  |  |  |
 | Matthias Cullmann |  |  |  |
-| Michel Pfirter |  |  |  |
+| Michel Pfirter | ( ✅  ) | ( ✅  ) / ✅ / ✅  |  |
 | Michael Börner |  |  |  |
 | Michael Wyss |  |  |  |
 | Nely Gaulea |  |  |  |
