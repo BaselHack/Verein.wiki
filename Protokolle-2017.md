@@ -1,7 +1,8 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
+* Update status sponsoring
 
-next meeting in week from 21th to 125th August -> Doodle
+next meeting on August 21th (invitation by Baloise will follow)
 
 # Protokolle
 * [2017.08.10](#20170810)
