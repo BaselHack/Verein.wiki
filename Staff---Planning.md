@@ -22,7 +22,7 @@ Planned need for stuff:
 | Michael Börner |  |  |  |
 | Michael Wyss |  |  |  |
 | Nely Gaulea |  |  |  |
-| Oliver Fritsch |  | ✅  / ✅ / ✅  |  |
+| Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
 | Peter Tschudin |  |  |  |
 | Rolf Schaub |  |  |  |
 | Sabine Schneeberger |  |  |  |
