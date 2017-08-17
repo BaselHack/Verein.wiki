@@ -6,6 +6,7 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Benjamin Rüde | benjamin.ruede@bs.ch |
 | Brani Siarsky | branislav.siarsky@baloise.ch |
 | Christen Martin | martin.christen@fhnw.ch |
+| Christoph Schmid | Christoph-D.Schmid@swissonline.ch | 
 | Domink Berger | dbe@bluesky-it.ch |
 | Goran Brodnik | gbrodnik@adobe.com |
 | Jonas Jatsch | jonas.jatsch@baloise.ch |
