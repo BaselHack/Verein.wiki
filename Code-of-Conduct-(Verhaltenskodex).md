@@ -2,7 +2,7 @@
 
 Alle Teilnehmenden des BaselHack verpflichten sich, den "Verhaltenskodex der BaselHack Community" zu respektieren:
 
-Die Community des BaselHack besteht aus Mitgliedern mit unterschiedlichen Fähigkeiten, Persönlichkeiten und Erfahrungen. Gerade dies Unterschiede lassen uns als Community weiterkommen. Wir fordern dich auf, den nachfolgenden Richtlinien bei der Zusammenarbeit mit anderen Mitgliedern der Community zu folgen. Sie sollen unser Handeln leiten und uns zu einer positiven, erfolgreichen Community wachsen lassen.
+Die Community des BaselHack besteht aus Mitgliedern mit unterschiedlichen Fähigkeiten, Persönlichkeiten und Erfahrungen. Gerade diese Unterschiede lassen uns als Community weiterkommen. Wir fordern dich auf, den nachfolgenden Richtlinien bei der Zusammenarbeit mit anderen Mitgliedern der Community zu folgen. Sie sollen unser Handeln leiten und uns zu einer positiven, erfolgreichen Community wachsen lassen.
 
 Ein Mitglieder der BaselHack Community ist:
 
