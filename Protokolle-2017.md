@@ -1,6 +1,7 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
 * Update status sponsoring
+* Tickets durchsehen
 
 next meeting on August 21th (invitation by Baloise will follow)
 
