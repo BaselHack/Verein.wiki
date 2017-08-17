@@ -37,8 +37,11 @@ Des Weiteren suchen wir noch weitere Sponsoren für die finanzielle Unterstützu
 
 
 BaselHack
+
 info@baselhack.ch
 
 c/o BaselArea Swiss
+
 Dufourstr. 11
+
 4010 Basel
