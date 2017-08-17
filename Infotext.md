@@ -1,10 +1,11 @@
-**BaselHack – der Hackathon für die Region Basel **
+**BaselHack – der Hackathon für die Region Basel**
 
 Am Wochenende vom 28./29. Oktober 2017 findet der erste BaselHack statt. Unterstützt wird die Veranstaltung von Baloise, Adobe, Bluesky sowie der FHNW und weiteren Unternehmen und öffentlichen Institionen der Region.
 
 BaselHack bietet eine Plattform für Zukunftsdenker, kreative Köpfe, Technologie-Enthusiasten, UX/UI cracks, Script kids, Softwareentwickler und EDV-Veteranen – also eigentlich für alle, die gerne gemeinsam Ideen und konkrete Lösungen entwickeln. Ziel des Hackathon ist es, die digitalen Kompetenz und Innovationskraft der Region unter Beweis zu stellen, sowie die unterschiedlichen Akteure zu vernetzen. Natürlich soll dabei der Spass an der gemeinsamen Lösungsfindung und die Freude an digitalen Technologien an vorderster Stelle stehen. Innerhalb von zwei Tagen werden auf dem inspirierenden Campus der Künste der Hochschule für Gestaltung und Kunst in Teams funktionierende Prototypen entwickelt und einer Jury präsentiert. 
 
 **Welche Ideen werden entwickelt**
+
 Grundsätzlich sind Ideen aller Art am Hackathon willkommen. Die Teilnehmenden selbst können ihre inspirierenden Ideen mitbringen und pitchen diese zu Beginn des Hackathons, um ein passendes Team zur Umsetzung des Lösungsansatzes zu gewinnen. Darunter werden sicherlich auch real case sein, die von Vertretern eines Unternehmens oder eines Start-Ups gepitched werden. Es besteht also durchaus die Chance, dass Ideen nach der erfolgreichen Umsetzung der Prototypen weiterentwickelt werden. So oder so werden die besten Projekte mit attraktiven Preisen prämiert. 
 
 **Zwei hochproduktive Tage**
