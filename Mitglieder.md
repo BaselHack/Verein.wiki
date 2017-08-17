@@ -1,6 +1,7 @@
 | Name  | Email | Github | Eintrittsdatum |
 | ------| ----- | ------ | -------------- |
 | Andres Gartmann | andres.gartmann@gmx.ch | [andgart](https://github.com/andgart) | 2017.06.16 | 
+| Christoph Schmid | Christoph-D.Schmid@swissonline.ch |  [schmidchr](https://github.com/schmidchr) | 2017.08.17 | 
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 |
 | Jonas Jatsch | jonas.jatsch@baloise.ch |  | 2017.06.06 |
 | Jutta Jerlich | jutta.jerlich@gmail.com |  [jjerlich](https://github.com/jjerlich) | 2017.07.06 |
