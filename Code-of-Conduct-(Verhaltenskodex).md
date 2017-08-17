@@ -7,10 +7,10 @@ Die Community des BaselHack besteht aus Mitgliedern mit unterschiedlichen Fähig
 Ein Mitglieder der BaselHack Community ist:
 
 ## Offen
-Mitglieder sind offen für Zusammenarbeit. Wir respektieren konstruktive Kommentare und Kritik, da die Erfahrungen und Fähigkeiten von anderen Mitgliedern zu unseren Leistungen beitragen. Wir begrüssen alle, die an unseren Aktivitäten teilnehmen wollen und unterstützen so ein Umfeld, wo alle teilnehmen und einen Beitrag leisten können.
+Mitglieder sind offen für Zusammenarbeit. Konstruktive Kommentare und Kritik sind uns immer willkommen, da die Erfahrungen und Fähigkeiten von anderen Mitgliedern zu unseren Leistungen beitragen. Wir begrüssen alle, die an unseren Aktivitäten teilnehmen wollen und unterstützen so ein Umfeld, wo alle teilnehmen und einen Beitrag leisten können.
 
 ## Rücksichtsvoll
-Mitglieder sind rücksichtsvoll im Umgang mit anderen BaselHack-Teilnehmenden. Wir sind rücksichtsvoll wenn wir die Leistungen von anderen ansprechen und sind uns bewusst, dass sie im Wohle der Community erbracht wurden. Wir sind achtsam in der Kommunikation, sei es persönlich oder online, und taktvoll im Umgang mit anderen Ansichten.
+Mitglieder sind rücksichtsvoll im Umgang mit anderen BaselHack-Teilnehmenden. Wir sind rücksichtsvoll, wenn wir die Leistungen von anderen ansprechen und sind uns bewusst, dass sie im Wohle der Community erbracht wurden. Wir sind achtsam in der Kommunikation, sei es persönlich oder online, und taktvoll im Umgang mit anderen Ansichten.
 
 ## Respektvoll
 Mitglieder sind respektvoll. Wir respektieren andere, ihre Haltung, ihre Fähigkeiten, ihr Engagement und ihre Leistungen. Wir sind respektvoll gegenüber den freiwilligen Leistungen, welche die BaselHack Community tragen. Wir respektieren die Abläufe, welche in der Community be- und entstehen und halten uns an sie. Bei Meinungsverschiedenheiten bleiben wir höflich.
