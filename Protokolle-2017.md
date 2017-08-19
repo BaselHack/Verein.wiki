@@ -2,6 +2,7 @@
 _bitte ergänzen_
 * Update status sponsoring
 * Tickets durchsehen
+* Telefonnummern?
 
 next meeting on August 21th (invitation by Baloise will follow)
 
