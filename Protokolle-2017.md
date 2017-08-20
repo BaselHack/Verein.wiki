@@ -1,6 +1,7 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
 * Update status sponsoring
+  * Sponsoren durch Thomas (2x + Pre-Apero)
 * Tickets durchsehen
 * Telefonnummern?
 * Webseite
