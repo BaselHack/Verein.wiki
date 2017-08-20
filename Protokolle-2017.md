@@ -3,6 +3,9 @@ _bitte ergänzen_
 * Update status sponsoring
 * Tickets durchsehen
 * Telefonnummern?
+* Webseite
+  * Donations: https://github.com/BaselHack/verein/issues/7
+  * Sponsoring
 
 next meeting on August 21th (invitation by Baloise will follow)
 
