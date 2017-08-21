@@ -6,28 +6,28 @@ Planned need for stuff:
 - Sunday: run BaselHack, cleanup
 
 
-| name | prefers to hack | available as staff (friday / saturday / sunday) | not available at all |
-| ---- | --------------- | ----------------------------------------------- | -------------------- |
-| Andres Gartmann | ( ✅  ) | ( ✅  ) / ✅ / ✅  |  |
-| Benjamin Rüde |  |  |  | 
-| Brani Siarsky |  |  |  |
-| Martin Christen |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
-| Domink Berger |  |  |  |
-| Goran Brodnik |  |  |  |
-| Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: |
-| Jutta Jerlich |  |  |  |
-| Marina Morawietz |  |  |  |
-| Matthias Cullmann | :white_check_mark: | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
-| Michel Pfirter | ( ✅  ) | ( ✅ / ✅ / ✅ ) |  |
-| Michael Börner |  |  |  |
-| Michael Wyss |  |  |  |
-| Nely Gaulea |  |  |  |
-| Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
-| Peter Tschudin |  |  |  |
-| Rolf Schaub |  |  |  |
-| Sabine Schneeberger |  |  |  |
-| Stephan Jüngling | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: |
-| Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: | 
-| Thomas Brenzikofer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
-| Valérie Can |  |  |  |
-| Vivienne Mayer |  |  |  |
+| name | prefers to hack | available as staff (friday / saturday / sunday) | available on pre-event | not available at all |
+| ---- | --------------- | ----------------------------------------------- | ---------------------- | -------------------- | 
+| Andres Gartmann | ( ✅  ) | ( ✅  ) / ✅ / ✅  |  |  |
+| Benjamin Rüde |  |  |  |   |
+| Brani Siarsky |  |  |  |  |
+| Martin Christen |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
+| Domink Berger |  |  |  |  |
+| Goran Brodnik |  |  |  |  |
+| Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  :x: |
+| Jutta Jerlich |  |  |  |  |  |
+| Marina Morawietz |  |  |  |  |
+| Matthias Cullmann | :white_check_mark: | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
+| Michel Pfirter | ( ✅  ) | ( ✅ / ✅ / ✅ ) |  |  |
+| Michael Börner |  |  |  |  |
+| Michael Wyss |  |  |  |  |
+| Nely Gaulea |  |  |  |  |
+| Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
+| Peter Tschudin |  |  |  |  |
+| Rolf Schaub |  |  |  |  |
+| Sabine Schneeberger |  |  |  |  |
+| Stephan Jüngling | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  | :x: |
+| Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: | ✅   | :x: | 
+| Thomas Brenzikofer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
+| Valérie Can |  |  |  |  |
+| Vivienne Mayer |  |  |  |  |
