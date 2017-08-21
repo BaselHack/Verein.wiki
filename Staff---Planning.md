@@ -1,9 +1,10 @@
 Some of us would like to participate at the hackathon themselves, others are available for staff. The following table should help us get an overview for planning. Please enter your availability below.
 
-Planned need for stuff:
+Planned need for staff:
 - Friday evening: setup
 - Saturday: run BaselHack
 - Sunday: run BaselHack, cleanup
+- Pre-Event (Friday 20th): answer questions, help groom ideas
 
 
 | name | prefers to hack | available as staff (friday / saturday / sunday) | available on pre-event | not available at all |
