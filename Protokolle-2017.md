@@ -1,16 +1,10 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
-* Update status sponsoring
-  * Sponsoren durch Thomas (2x + Pre-Apero)
-* Tickets durchsehen
-* Telefonnummern?
-* Webseite
-  * Donations: https://github.com/BaselHack/verein/issues/7
-  * Sponsoring
 
-next meeting on August 21th (invitation by Baloise will follow)
+next meeting: first week of September (doodle will follow)
 
 # Protokolle
+* [2017.08.21](#20170821)
 * [2017.08.10](#20170810)
 * [2017.07.27](#20170727)
 * [2017.07.10](#20170710)
@@ -21,6 +15,16 @@ next meeting on August 21th (invitation by Baloise will follow)
 * [2017.04.24](#20170424)
 * [2017.03.13](#20170313)  
 * [2017.02.06](#20170206)
+
+#2017.08.21
+* can we get access to registration data? -> issue
+* Sponsoring
+  * one paid, three soon to be
+  * various inquiries open (Arbeitgeberverband, Coop, Ricola, UnserBier)
+  * Kanton offered to sponsor pre-event on 20th of October
+* collect phone-numbers on GoogleDrive
+* share/like comments
+* Matthias has the opportunity to evaluate Watson (IBM)
 
 # 2017.08.10
 Status Registration
