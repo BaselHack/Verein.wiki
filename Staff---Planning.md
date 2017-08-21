@@ -17,7 +17,7 @@ Planned need for stuff:
 | Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: |
 | Jutta Jerlich |  |  |  |
 | Marina Morawietz |  |  |  |
-| Matthias Cullmann |  |  |  |
+| Matthias Cullmann | :white_check_mark: | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |
 | Michel Pfirter | ( ✅  ) | ( ✅ / ✅ / ✅ ) |  |
 | Michael Börner |  |  |  |
 | Michael Wyss |  |  |  |
