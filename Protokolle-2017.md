@@ -16,7 +16,7 @@ next meeting: first week of September (doodle will follow)
 * [2017.03.13](#20170313)  
 * [2017.02.06](#20170206)
 
-#2017.08.21
+# 2017.08.21
 * can we get access to registration data? -> issue
 * Sponsoring
   * one paid, three soon to be
