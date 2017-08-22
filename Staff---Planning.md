@@ -22,7 +22,7 @@ Planned need for staff:
 | Michel Pfirter | ( ✅  ) | ( ✅ / ✅ / ✅ ) |  |  |
 | Michael Börner |  |  |  |  |
 | Michael Wyss |  |  |  |  |
-| Nely Gaulea |  |  |  |  |
+| Nely Gaulea | :x: | ✅ / ✅(during day) / ✅ (during day) | ✅  | :x: |
 | Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Peter Tschudin |  |  |  |  |
 | Rolf Schaub |  |  |  |  |
