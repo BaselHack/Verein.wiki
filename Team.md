@@ -25,7 +25,6 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Stephan Jüngling | stephan.juengling@fhnw.ch |
 | Steffi Gerber | stefani.gerber@bluesky-it.ch |
 | Thomas Brenzikofer | thomas.brenzikofer@baselarea.swiss |
-| Valérie Can | valerie.can@baloise.ch |
 | Vivienne Mayer | vivienne.mayer@bs.ch |
 
 ***
