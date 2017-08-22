@@ -30,5 +30,5 @@ Planned need for staff:
 | Stephan Jüngling | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  | :x: |
 | Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: | ✅   | :x: | 
 | Thomas Brenzikofer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
-| Valérie Can |  |  |  |  |
+| Lisa Hinterberger | :x: | :x: / :x: / ✅ | :x: |  |
 | Vivienne Mayer |  |  |  |  |
