@@ -45,3 +45,32 @@ c/o BaselArea Swiss
 Dufourstr. 11
 
 4010 Basel
+
+
+
+
+**VERSION FOR STUDENTS**
+
+ 
+**BaselHack – bist du bereit? **
+
+Entwickelst du gerne gemeinsam mit anderen Ideen? Hast du Freude an digitalen Technologien? Ganz egal ob Zukunftsdenker, Technologie-Enthusiasten, UX/UI cracks, Script kids oder angehende Softwareentwickler – der BaselHack bietet allen kreativen Köpfen, die perfekte Plattform, diese Ideen direkt in die Tat umzusetzen. 
+
+**Wann? Am Wochenende vom 28./29. Oktober 2017 **
+**Wo? Campus der Künste der Hochschule für Gestaltung und Kunst**
+
+**Welche Ideen werden entwickelt**
+Grundsätzlich sind Ideen aller Art am Hackathon willkommen. Ihr könnt eure eigenen inspirierenden Ideen Beginn des Hackathons pitchen, um ein passendes Team zur Umsetzung der Idee zu gewinnen. Oder ihr schliesst euch einfach einem Team an. Vertreter von Unternehmen oder Start-Ups werden ebenfalls ihre real cases pitchen. Es besteht also durchaus die Chance, dass Ideen nach der erfolgreichen Umsetzung der Prototypen weiterentwickelt werden. So oder so werden die besten Projekte mit attraktiven Preisen prämiert. 
+
+**Zwei hochproduktive Tage**
+Gestartet wird am Samstag, 28. Oktober 2017 um 9 Uhr morgens. Bereits eine halbe Stunde vorab öffnen wir die Türen für den Check In und den Aufbau des technischen Equipments. Nach einer kurzen Begrüssung folgen bereits die Pitches der Ideen. Haben sich im Anschluss alle Teams gefunden, geht es direkt los mit coden. Bis am Sonntag am späten Nachmittag die Prototypen vorgestellt werden, gibt es keine offiziellen Programmpunkte mehr, dafür jedoch ausreichend individuelle Unterstützung durch unsere zahlreichen Coaches vor Ort. 
+
+Um möglichst schnell in die produktive Phase einsteigen zu können, wird es eine Woche vor dem eigentlich Hackathon, am Freitag, 20. Oktober, ein erstes informelles Get-Together geben, an ihr die anderen Teilnehmer kennenlernen könnt und Inputs zu am Hackathon verfügbarer Daten und Software erhaltet. 
+
+**Inspirierendes Umfeld **
+Zur (Nerven-)Stärkung all stehen während beider Tage ausreichend Getränke und Snacks zur Verfügung. Der Campus der Künste der Hochschule für Kunst und Gestaltung am Freilagerplatz bietet zudem die perfekten Rahmenbedingungen für kreative Tüftler. Offizielle Schlafplätze werden wir leider nicht anbieten können, aber die ein oder andere ruhige Ecke für den Powernap zwischendurch wird es ganz bestimmt geben. Für ausreichend Strom und W-LAN ist gesorgt, Hardware wird jedoch nicht zur Verfügung gestellt. 
+
+**Auf die Plätze, fertig, los**
+Die Anmeldung zum Hackathon ist ab sofort und noch bis zum 8. Oktober offen und die Teilnehmerzahl auf 100 begrenzt. 
+
+ZUR ANMELDUNG
