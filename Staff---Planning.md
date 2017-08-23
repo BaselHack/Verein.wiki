@@ -31,4 +31,4 @@ Planned need for staff:
 | Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: | ✅   | :x: | 
 | Thomas Brenzikofer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Lisa Hinterberger | :x: | :x: / :x: / ✅ | :x: |  |
-| Vivienne Mayer |  |  |  |  |
+| Vivienne Mayer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: | :white_check_mark: |  |
