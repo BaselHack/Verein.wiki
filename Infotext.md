@@ -49,7 +49,7 @@ Dufourstr. 11
 
 
 
-**VERSION FOR STUDENTS**
+## **VERSION FOR STUDENTS**
 
  
 **BaselHack – bist du bereit? **
