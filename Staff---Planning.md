@@ -17,7 +17,7 @@ Planned need for staff:
 | Goran Brodnik |  |  |  |  |
 | Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  :x: |
 | Jutta Jerlich |  |  |  |  |  |
-| Marina Morawietz |  |  |  |  |
+| Marina Morawietz | :x: | ✅ / ✅(during day) / ✅ (during day) | ✅  | :x: |
 | Matthias Cullmann | :white_check_mark: | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Michel Pfirter | ( ✅  ) | ( ✅ / ✅ / ✅ ) |  |  |
 | Michael Börner |  |  |  |  |
