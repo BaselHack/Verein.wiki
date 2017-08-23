@@ -15,7 +15,7 @@
 | Steffi Gerber | stefani.gerber@bluesky-it.ch | [teddybeaker](https://github.com/teddybeaker) | 2017.05.29 |
 | Stephan Jüngling | stephan.juengling@fhnw.ch | [juengls](https://github.com/juengls) | 2017.08.02 |
 | [baselarea.swiss](http://baselarea.swiss) vertreten durch Thomas Brenzikofer | thomas.brenzikofer@baselarea.swiss | [Brenzikofer](https://github.com/Brenzikofer) |  2017.05.29 |
-| Vivienne Mayer | vivienne.mayer@bs.ch |  | 2017.05.29 |
+| Vivienne Mayer | vivienne.mayer@bs.ch | [mayvi](https://github.com/mayvi) | 2017.05.29 |
 
 
 Willst du auch **[[Mitglied werden]]**?
