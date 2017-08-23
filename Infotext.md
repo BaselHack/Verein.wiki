@@ -57,6 +57,7 @@ Dufourstr. 11
 Entwickelst du gerne gemeinsam mit anderen Ideen? Hast du Freude an digitalen Technologien? Ganz egal ob Zukunftsdenker, Technologie-Enthusiasten, UX/UI cracks, Script kids oder angehende Softwareentwickler – der BaselHack bietet allen kreativen Köpfen, die perfekte Plattform, diese Ideen direkt in die Tat umzusetzen. 
 
 **Wann? Am Wochenende vom 28./29. Oktober 2017**
+
 **Wo? Campus der Künste der Hochschule für Gestaltung und Kunst**
 
 **Welche Ideen werden entwickelt**
@@ -67,7 +68,7 @@ Gestartet wird am Samstag, 28. Oktober 2017 um 9 Uhr morgens. Bereits eine halbe
 
 Um möglichst schnell in die produktive Phase einsteigen zu können, wird es eine Woche vor dem eigentlich Hackathon, am Freitag, 20. Oktober, ein erstes informelles Get-Together geben, an ihr die anderen Teilnehmer kennenlernen könnt und Inputs zu am Hackathon verfügbarer Daten und Software erhaltet. 
 
-**Inspirierendes Umfeld **
+**Inspirierendes Umfeld**
 Zur (Nerven-)Stärkung all stehen während beider Tage ausreichend Getränke und Snacks zur Verfügung. Der Campus der Künste der Hochschule für Kunst und Gestaltung am Freilagerplatz bietet zudem die perfekten Rahmenbedingungen für kreative Tüftler. Offizielle Schlafplätze werden wir leider nicht anbieten können, aber die ein oder andere ruhige Ecke für den Powernap zwischendurch wird es ganz bestimmt geben. Für ausreichend Strom und W-LAN ist gesorgt, Hardware wird jedoch nicht zur Verfügung gestellt. 
 
 **Auf die Plätze, fertig, los**
