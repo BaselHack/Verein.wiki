@@ -52,7 +52,7 @@ Dufourstr. 11
 ## **VERSION FOR STUDENTS**
 
  
-**BaselHack – bist du bereit? **
+*BaselHack – bist du bereit? *
 
 Entwickelst du gerne gemeinsam mit anderen Ideen? Hast du Freude an digitalen Technologien? Ganz egal ob Zukunftsdenker, Technologie-Enthusiasten, UX/UI cracks, Script kids oder angehende Softwareentwickler – der BaselHack bietet allen kreativen Köpfen, die perfekte Plattform, diese Ideen direkt in die Tat umzusetzen. 
 
