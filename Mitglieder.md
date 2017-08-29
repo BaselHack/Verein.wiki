@@ -9,6 +9,7 @@
 | Martin Christen | martin.christen@fhnw.ch | [martinchristen](https://github.com/martinchristen) | 2017.06.16 |  
 | Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 |
 | Michael Wyss | michael.wyss@bs.ch | [michaelwyss](https://github.com/michaelwyss) | 2017.05.29 |
+| Nely Gaulea | nely.gaulea@mail.mcgill.ca | [nelyy](https://github.com/nelyy) | 2017.08.29 |
 | Oliver Fritsch | oliver.fritsch@baloise.ch |  | 2017.05.29 |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 |
 | Sabine Schneeberger | sabine.schneeberger@bs.ch | [sabinsc](https://github.com/sabinsc) | 2017.08.02 |
