@@ -1,7 +1,7 @@
 # Traktanden nächste Sitzung
 _bitte ergänzen_
 
-next meeting: first week of September (doodle will follow)
+next meeting: September 18th 16:00 at smartgate
 
 # Protokolle
 * [2017.08.21](#20170821)
@@ -33,6 +33,7 @@ Sponsoring
 Anmeldungen
 * Aktuell 41
 
+Vorschlag, bis auf Weiteres jede zweite Woche am Montag um 16Uhr die Sitzung abzuhalten.
 Nächste Sitzung am 18.8.2017 bei smartgate (Oliver lädt ein).
 
 # 2017.08.21
