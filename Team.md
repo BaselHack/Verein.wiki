@@ -19,6 +19,7 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Michael Wyss | michael.wyss@bs.ch |
 | Nely Gaulea | nely.gaulea@mail.mcgill.ca |
 | Oliver Fritsch | oliver.fritsch@baloise.ch |
+| Oliver Reist | oliver.reist@smartgate.ch |
 | Peter Tschudin | pt@petertschudin.ch |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch |
 | Sabine Schneeberger | sabine.schneeberger@bs.ch |
