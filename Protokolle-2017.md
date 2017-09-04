@@ -16,6 +16,25 @@ next meeting: first week of September (doodle will follow)
 * [2017.03.13](#20170313)  
 * [2017.02.06](#20170206)
 
+# 2017.09.04
+Infrastruktur
+* Es gibt ein Wartungsfenster, welches sich mit dem Hackathon überschneidet. Oliver klärt ab, ob sich das bis 18Uhr rausschieben lässt (notfalls in der Nacht auf Sonntag).
+* Netzwerkleistung für die Anzahl Teinnehmer sollte kein Problem sein. Es braucht eine Registrierung per SMS -> Teilnehmer brauchen Handynummer (max. 2 Geräte pro Nummer).
+* Für den Stromkreis benötigt die FHNW einen ungefähren Plan der Sitze. Verlängerungskabel bringen wir selber mit.
+* Kein Pikett-Service möglich.
+* Die Pforte betreuen wir selber.
+* Relax-Zone gestalten wir selber mit aufblasbaren Sitzmöglichkeiten.
+
+Sponsoring
+* weitere Sponsoren in Verhandlung
+* Einführung der Rubrik "Standortpartner"
+* Handelskammer früher angehen nächstes Jahr
+
+Anmeldungen
+* Aktuell 41
+
+Nächste Sitzung am 18.8.2017 bei smartgate (Oliver lädt ein).
+
 # 2017.08.21
 * can we get access to registration data? -> issue
 * Sponsoring
