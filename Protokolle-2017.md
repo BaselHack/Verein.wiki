@@ -4,6 +4,7 @@ _bitte ergänzen_
 next meeting: September 18th 16:00 at smartgate
 
 # Protokolle
+* [2017.09.18](#20170918)
 * [2017.09.04](#20170904)
 * [2017.08.21](#20170821)
 * [2017.08.10](#20170810)
@@ -16,6 +17,17 @@ next meeting: September 18th 16:00 at smartgate
 * [2017.04.24](#20170424)
 * [2017.03.13](#20170313)  
 * [2017.02.06](#20170206)
+
+# 2017.09.18
+Anmeldungsstand
+* aktuell ca 65 Anmeldungen
+* keep spreading the word
+* we need to ask participants about their skills -> #33
+
+* Existing source code does not have to be open beforehand, but if pitch succeeds it has to be open
+
+Introduced groups for certain topics (see https://github.com/BaselHack/verein/wiki/Team)
+
 
 # 2017.09.04
 Infrastruktur
