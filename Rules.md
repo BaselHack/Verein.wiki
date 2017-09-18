@@ -45,3 +45,6 @@
 * spying in other teams is allowd
 * fake it until you make it
 
+# Language
+* pitches and final presentation in English
+* team language whatever suites the team
