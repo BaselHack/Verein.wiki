@@ -26,7 +26,7 @@ Anmeldungsstand
 
 * Existing source code does not have to be open beforehand, but if pitch succeeds it has to be open
 
-Introduced groups for certain topics (see https://github.com/BaselHack/verein/wiki/Team)
+Introduced groups for certain topics (see https://github.com/BaselHack/verein/wiki/Team) and a list for infrastructure (https://github.com/BaselHack/verein/wiki/Infrastructure)
 
 
 # 2017.09.04
