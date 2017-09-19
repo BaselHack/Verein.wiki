@@ -27,6 +27,7 @@ Planned need for staff:
 | Peter Tschudin |  |  |  |  |
 | Rolf Schaub |  |  |  |  |
 | Sabine Schneeberger |  |  |  |  |
+| Sebastian Fix |  ✅  |  ✅  / ✅ / ✅  | ✅ |    |
 | Stephan Jüngling | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  | :x: |
 | Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: | ✅   | :x: | 
 | Thomas Brenzikofer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
