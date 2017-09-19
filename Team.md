@@ -37,7 +37,7 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Event management | Catering, Registration, Communication, Location | Marina, Oliver F., Thomas |
 | Finance and Sponsoring | | Matthias, Thomas, Jonas, Jutta, Steffi |
 | Awards, Jury, Coaches | | Andres, Christoph, Sebastian |
-| Technical Support, Infrastructure | Network, Tool to track | Sebastian, Oliver F., Andres, Marina |
+| Technical Support, Infrastructure | Network, Tool to track | Sebastian, Oliver F., Andres, Marina, Christian |
 
 ***
 
