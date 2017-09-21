@@ -32,6 +32,9 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Vivienne Mayer | vivienne.mayer@bs.ch |
 
 ***
+# Groups
+The event is getting closer and for more efficient working, we assigned responsibilities. Anyone is free to join more groups.
+
 | Group | Tasks | Member |
 |-------|-------|--------|
 | Event management | Catering, Registration, Communication, Location | Marina, Oliver F., Thomas |
