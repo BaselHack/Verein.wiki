@@ -1,9 +1,13 @@
 # Traktanden nächste Sitzung
+* status "Wartungsfenster" @FHNW location during hack!? (Oliver)
+* usability of IBM Watson Machine learning system? (culmat)
+
 _bitte ergänzen_
 
-next meeting: September 18th 16:00 at smartgate
+next meeting: October 2nd 16:00 at ???
 
 # Protokolle
+* [2017.09.25](#20170925)
 * [2017.09.18](#20170918)
 * [2017.09.04](#20170904)
 * [2017.08.21](#20170821)
@@ -18,6 +22,19 @@ next meeting: September 18th 16:00 at smartgate
 * [2017.03.13](#20170313)  
 * [2017.02.06](#20170206)
 
+# 2017.09.25
+brainstorm on BaselHack topics (sabinsc, StanBarrows, andgart, schmidchr)
+to generate template(s) for the description of projects on the gitHub site:
+	https://github.com/BaselHack/BaselHack2017/wiki/Topics
+- aim at optimal mix of topic pitchers and contributing hackers (guess from registrations?)
+- refer in topic templates to list with data resources (temp. storage solution?)
+- 3 top topic templates added to [#48](https://github.com/BaselHack/verein/issues/48), additional brainstorm ideas:
+    + concept for platform of (local) data focused on ???
+    + OeV-app: next connection (limited added value to SBB app)
+    + "Smart City" app: to guide to closest robi-dog, suitable for wheel-chair, ...
+    + "druggete-app": GPS-navigator for pedestrians based on live data of dynamic flow of people
+    + platform for local "Zwischennutzung" of buildings, vehicles, ... 
+    + display local events in Geo-format
 # 2017.09.18
 Anmeldungsstand
 * aktuell ca 65 Anmeldungen
