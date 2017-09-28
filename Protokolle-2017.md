@@ -1,6 +1,6 @@
 # Traktanden nächste Sitzung
 * status "Wartungsfenster" @FHNW location during hack!? (Oliver)
-* decision on Hackathon management system(s), start generating templates, links to tutorials for participants, ...
+* decision on Hackathon management system(s): github, dridat, moodle, ... => start generating templates, links to tutorials for participants, ...
 * usability of IBM Watson Machine learning system? (culmat)
 
 _bitte ergänzen_
