@@ -37,7 +37,7 @@ The event is getting closer and for more efficient working, we assigned responsi
 
 | Group | Tasks | Member |
 |-------|-------|--------|
-| Event management | Catering, Registration, Communication, Location | Marina, Oliver F., Thomas |
+| Event management | Catering, Registration, Communication, Location | Marina, Oliver F., Thomas, Nely |
 | Finance and Sponsoring | | Matthias, Thomas, Jonas, Jutta, Steffi |
 | Awards, Jury, Coaches | | Andres, Christoph, Sebastian |
 | Technical Support, Infrastructure | Network, Tool to track | Sebastian, Oliver F., Andres, Marina, Christian |
