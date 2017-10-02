@@ -25,13 +25,15 @@ next meeting: Mon October 2nd 16:00 at Baloise (Aeschengraben 21)
 * [2017.02.06](#20170206)
 
 # 2017.10.02
-- presentation of Topics Issue#48
+- updates for Topics (Issue#48)
 - Thomas sent contacts of Standortpartner to Stefanie => she will sent Bills 
 - pre-event will take place at 20/10/2018 from 5pm at Fluxdock (Freilager-Platz 3, 4142 Münchenstein)
     - every Sponsor can present itself (time limit: 1 Minute)
     - sneak pitch 
-    - Jonas will invite the Sponsors via E-Mail
+    - Jonas will invite the Sponsors for pre-event via E-Mail
 - backup for internet access is Freifunk
+- IBM Watson: if using the 30 day free Trial Version results can not be exported; will not be offered by Organisators
+- Jury: 1 Person from Cantone Basel City
 - 
 
 
