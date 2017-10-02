@@ -34,7 +34,8 @@ next meeting: Mon October 2nd 16:00 at Baloise (Aeschengraben 21)
 - backup for internet access is Freifunk
 - IBM Watson: if using the 30 day free Trial Version results can not be exported; will not be offered by Organisators
 - Jury: 1 Person from Cantone Basel City
-- 
+- 87 particiapants registered so far
+
 
 
 # 2017.09.25
