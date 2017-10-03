@@ -1,11 +1,12 @@
 # Traktanden nächste Sitzung
-* status "Wartungsfenster" @FHNW location during hack!? (Oliver)
+* Updates of Teams
+* Internet
 * decision on Hackathon management system(s): github, dridat, moodle, ... => start generating templates, links to tutorials for participants, ...
-* usability of IBM Watson Machine learning system? (culmat)
+
 
 _bitte ergänzen_
 
-next meeting: Mon October 2nd 16:00 at Baloise (Aeschengraben 21)
+next meeting: Mon October 9th 16:00 at FHNW
 
 # Protokolle
 * [2017.10.02](#20171002)
