@@ -3,16 +3,18 @@
 | Andres Gartmann | andres.gartmann@gmx.ch | [andgart](https://github.com/andgart) | 2017.06.16 | 
 | Christoph Schmid | Christoph-D.Schmid@swissonline.ch |  [schmidchr](https://github.com/schmidchr) | 2017.08.17 | 
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 |
-| Jonas Jatsch | jonas.jatsch@baloise.ch |  | 2017.06.06 |
+| Jonas Jatsch | jonas.jatsch@baloise.ch | [JJatsch](https://github.com/JJatsch) | 2017.06.06 |
 | Jutta Jerlich | jutta.jerlich@gmail.com |  [jjerlich](https://github.com/jjerlich) | 2017.07.06 |
 | Marina Morawietz | marina.morawietz@fhnw.ch | [mabrimo](https://github.com/mabrimo) | 2017.07.08 |
 | Martin Christen | martin.christen@fhnw.ch | [martinchristen](https://github.com/martinchristen) | 2017.06.16 |  
 | Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 |
 | Michael Wyss | michael.wyss@bs.ch | [michaelwyss](https://github.com/michaelwyss) | 2017.05.29 |
 | Nely Gaulea | nely.gaulea@mail.mcgill.ca | [nelyy](https://github.com/nelyy) | 2017.08.29 |
-| Oliver Fritsch | oliver.fritsch@baloise.ch |  | 2017.05.29 |
+| Oliver Fritsch | oliver.fritsch@baloise.ch | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 |
+| Oliver Reist | oliver.reist@smartgate.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 |
 | Sabine Schneeberger | sabine.schneeberger@bs.ch | [sabinsc](https://github.com/sabinsc) | 2017.08.02 |
+| Sebastian Fix | sebastian.fix@smartgate.ch | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 |
 | Steffi Gerber | stefani.gerber@bluesky-it.ch | [teddybeaker](https://github.com/teddybeaker) | 2017.05.29 |
 | Stephan Jüngling | stephan.juengling@fhnw.ch | [juengls](https://github.com/juengls) | 2017.08.02 |
 | [baselarea.swiss](http://baselarea.swiss) vertreten durch Thomas Brenzikofer | thomas.brenzikofer@baselarea.swiss | [Brenzikofer](https://github.com/Brenzikofer) |  2017.05.29 |
