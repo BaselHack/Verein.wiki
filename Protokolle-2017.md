@@ -3,8 +3,6 @@
 * Discuss Infrastructure (https://github.com/BaselHack/verein/wiki/Infrastructure)
 * Discuss Einsatzplan
 * decision on Hackathon management system(s): github, dridat, moodle, ... => start generating templates, links to tutorials for participants, ...
-* anyone registered us at evensi?
-* "Einsatzplan" für BaselHack-Wochenende?
 
 
 _bitte ergänzen_
