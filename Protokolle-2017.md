@@ -8,7 +8,7 @@
 
 _bitte ergänzen_
 
-next meeting: Mon October 9th 16:00 at FHNW
+next meeting: Mon October 16th 16:00 at ???
 
 # Protokolle
 * [2017.10.09](#20171009)
@@ -44,9 +44,13 @@ Teams
     - We use security vests for staff and coaches
     - Marina and Nadine organized catering for pre-event at FluxDock, currently we have 3 registrations
     - E-mail to participants was sent
-       - -> promote more over other channels (SocialMedia), send reminder 1 week before pre-event
        - possible issue with spam filter -> resend e-mail from a company-address with a disclaimer
        - only 3 registrations for pre-event
+       - -> promote more over other channels (SocialMedia), send reminder 1 week before pre-event
+    - Marina will follow up on security (e.g. Securitas)
+- Sponsoring:
+     - Contacted sponsors, invited to pre-event, asked for coaches, goodies
+
 
 # 2017.10.02
 - updates for Topics (Issue#48)
