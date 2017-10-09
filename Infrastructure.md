@@ -3,3 +3,4 @@
 | Verlängerungskabel | | |
 | Flip-charts | ? | |
 | Sitzgelegenheiten (z.B. aufblasbar) | | |
+| Ergonomische Hardware (Maus, Bildschirm) | | |
