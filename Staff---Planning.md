@@ -10,20 +10,25 @@ Planned need for staff:
 | name | prefers to hack | available as staff (friday / saturday / sunday) | available on pre-event | not available at all |
 | ---- | --------------- | ----------------------------------------------- | ---------------------- | -------------------- | 
 | Andres Gartmann | ( ✅  ) | ( ✅  ) / ✅ / ✅  | ✅ |  |
+| Arinnjay G |  |  |  |   |
 | Benjamin Rüde |  |  |  |   |
 | Brani Siarsky |  |  |  |  |
-| Martin Christen |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
+| Christian Hauck | :white_check_mark: | :x: | ? |  |
+| Christoph Schmid |  |  |  |  |
 | Domink Berger |  |  |  |  |
 | Goran Brodnik |  |  |  |  |
 | Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  :x: |
 | Jutta Jerlich |  |  |  |  |  |
+| Lisa Hinterberger | :x: | :x: / :x: / ✅ | :x: |  |
 | Marina Morawietz | :x: | ✅ / ✅(during day) / ✅ (during day) | ✅  | :x: |
+| Martin Christen |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Matthias Cullmann | :white_check_mark: | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Michel Pfirter | ( ✅  ) | ( ✅ / ✅ / ✅ ) |  |  |
 | Michael Börner |  |  |  |  |
 | Michael Wyss |  |  |  |  |
 | Nely Gaulea | :x: | ✅ / ✅(during day) / ✅ (during day) | ✅  | :x: |
 | Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
+| Oliver Reist |  |  |  |  |
 | Peter Tschudin |  |  |  |  |
 | Rolf Schaub |  |  |  |  |
 | Sabine Schneeberger |  |  |  |  |
@@ -31,5 +36,4 @@ Planned need for staff:
 | Stephan Jüngling | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  | :x: |
 | Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: | ✅   | :x: | 
 | Thomas Brenzikofer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
-| Lisa Hinterberger | :x: | :x: / :x: / ✅ | :x: |  |
 | Vivienne Mayer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: | :white_check_mark: |  |
