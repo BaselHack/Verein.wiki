@@ -39,7 +39,7 @@ The event is getting closer and for more efficient working, we assigned responsi
 |-------|-------|--------|--------|
 | Event management | Catering, Registration, Communication, Location | Marina, Oliver F., Thomas, Nely, Lisa | event@baselhack.ch |
 | Finance and Sponsoring | | Matthias, Thomas, Jonas, Jutta, Steffi | (sponsoring@baselhack.ch, will reach some but not all team members) |
-| Awards, Jury, Coaches | | Andres, Christoph, Sebastian | jury-admin@baselhack.ch |
+| Awards, Jury, Coaches | | Andres, Christoph, Sebastian, Arinnjay G | jury-admin@baselhack.ch |
 | Technical Support, Infrastructure | Network, Tool to track | Sebastian, Oliver F., Andres, Marina, Christian, Arinnjay G | support@baselhack.ch |
 
 ***
