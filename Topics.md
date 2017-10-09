@@ -18,3 +18,5 @@ If you have skills or expertise and you like to contribute as a **technology pro
 * Mobile and wearable technology 
 
 **You are welcome!** The Basel Hack is a great platform to share your creativity and work in cool teams. 
+
+See (https://github.com/BaselHack/BaselHack2017/wiki/Topics)
