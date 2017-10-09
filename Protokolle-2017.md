@@ -1,6 +1,6 @@
 # Traktanden nächste Sitzung
 * Updates of Teams
-* Internet
+* Discuss Infrastructure (https://github.com/BaselHack/verein/wiki/Infrastructure)
 * decision on Hackathon management system(s): github, dridat, moodle, ... => start generating templates, links to tutorials for participants, ...
 * anyone registered us at evensi?
 * "Einsatzplan" für BaselHack-Wochenende?
@@ -11,6 +11,7 @@ _bitte ergänzen_
 next meeting: Mon October 9th 16:00 at FHNW
 
 # Protokolle
+* [2017.10.09](#20171009)
 * [2017.10.02](#20171002)
 * [2017.09.25](#20170925)
 * [2017.09.18](#20170918)
@@ -24,8 +25,28 @@ next meeting: Mon October 9th 16:00 at FHNW
 * [2017.05.29](#20170529)
 * [2017.05.08](#20170508)
 * [2017.04.24](#20170424)
-* [2017.03.13](#20170313)  
+* [2017.03.13](#20170313)
 * [2017.02.06](#20170206)
+
+# 2017.10.09
+Teams
+- Awards, Jury, Coaches:
+    - met Urs Gehrig (sponsor, interested in Blockchain topic)
+    - 2 jury members confirmed
+    - coaches
+       - team will compile list of coaches with their specialty and availability (time)
+       - coaches should not be members of teams
+    - person pitching an idea should be/become member of a team
+- Technical Support, Infrastructure
+    - Network will work, we need no backup plan
+    - team has to make a list what is available (beamer, screens....)
+- Event management:
+    - We use security vests for staff and coaches
+    - Marina and Nadine organized catering for pre-event at FluxDock, currently we have 3 registrations
+    - E-mail to participants was sent
+       - -> promote more over other channels (SocialMedia), send reminder 1 week before pre-event
+       - possible issue with spam filter -> resend e-mail from a company-address with a disclaimer
+       - only 3 registrations for pre-event
 
 # 2017.10.02
 - updates for Topics (Issue#48)
