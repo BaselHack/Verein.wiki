@@ -6,7 +6,6 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Arinnjay G | arinnjay@gmail.com |
 | Benjamin Rüde | benjamin.ruede@bs.ch |
 | Brani Siarsky | branislav.siarsky@baloise.ch |
-| Christen Martin | martin.christen@fhnw.ch |
 | Christian Hauck | christianhauck@christianhauck.net |
 | Christoph Schmid | Christoph-D.Schmid@swissonline.ch | 
 | Domink Berger | dbe@bluesky-it.ch |
@@ -15,6 +14,7 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Jutta Jerlich | jutta.jerlich@gmail.com |
 | Lisa Hinterberger | lisa_andrea.hinterberger@baloise.ch |
 | Marina Morawietz | marina.morawietz@fhnw.ch |
+| Martin Christen | martin.christen@fhnw.ch |
 | Matthias Cullmann | matthias.cullmann@baloise.ch |
 | Michel Pfirter | michel.pfirter@baloise.ch |
 | Michael Börner | michael.boerner@bs.ch |
