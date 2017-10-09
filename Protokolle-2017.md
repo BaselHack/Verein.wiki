@@ -52,6 +52,15 @@ Teams
 - Sponsoring:
      - Contacted sponsors, invited to pre-event, asked for coaches, goodies
 
+Miscellaneous:
+- Einsatzplan will be setup so we can discuss it the next time
+- Media coverage (after the event)
+     - ask Nadine if BaselArea has any media contacts
+     - send texts to media, try if they print it (check with Jutta)
+     - Medienmitteilungen Basel-Stadt
+- Discussion of Awards
+
+
 
 # 2017.10.02
 - updates for Topics (Issue#48)
