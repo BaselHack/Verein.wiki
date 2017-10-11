@@ -13,7 +13,7 @@ Planned need for staff:
 | Arinnjay G |  |  |  |   |
 | Benjamin Rüde |  |  |  |   |
 | Brani Siarsky |  |  |  |  |
-| Christian Hauck | :white_check_mark: | :x: | :white_check_mark: |  |
+| Christian Hauck | :white_check_mark: | if needed | :white_check_mark: |  |
 | Christoph Schmid |  |  |  |  |
 | Domink Berger |  |  |  |  |
 | Goran Brodnik |  |  |  |  |
