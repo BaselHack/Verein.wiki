@@ -17,7 +17,7 @@ Planned need for staff:
 | Christoph Schmid |  |  |  |  |
 | Domink Berger |  |  |  |  |
 | Goran Brodnik |  |  |  |  |
-| Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  :x: |
+| Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :❌: |  |  :x: |
 | Jutta Jerlich |  |  |  |  |  |
 | Lisa Hinterberger | :x: | :x: / :x: / ✅ | :x: |  |
 | Marina Morawietz | :x: | ✅ / ✅(during day) / ✅ (during day) | ✅  | :x: |
