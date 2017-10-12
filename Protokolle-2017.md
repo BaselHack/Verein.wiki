@@ -3,11 +3,12 @@
 * Discuss Infrastructure (https://github.com/BaselHack/verein/wiki/Infrastructure)
 * Discuss Einsatzplan
 * decision on Hackathon management system(s): github, dridat, moodle, ... => start generating templates, links to tutorials for participants, ...
+* Suggestion from Nely to help participants practise their pitch
 
 
 _bitte ergänzen_
 
-next meeting: Mon October 16th 16:00 at ???
+next meeting: Mon October 16th 16:00 at FHNW
 
 # Protokolle
 * [2017.10.09](#20171009)
