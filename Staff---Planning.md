@@ -26,7 +26,7 @@ Planned need for staff:
 | Michel Pfirter | ( ✅  ) | ( ✅ / ✅ / ✅ ) |  |  |
 | Michael Börner |  |  |  |  |
 | Michael Wyss |  |  |  |  |
-| Nely Gaulea | :x: | ✅ / ✅(during day) / ✅ (during day) | ✅  | :x: |
+| Nely Gaulea | :x: | ✅ / ✅(8am to 6pm) / ✅ (8am - end of event) | ✅  | :x: |
 | Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Oliver Reist |  |  |  |  |
 | Peter Tschudin |  |  |  |  |
