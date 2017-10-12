@@ -10,15 +10,15 @@ Planned need for staff:
 | name | prefers to hack | available as staff (friday / saturday / sunday) | available on pre-event | not available at all |
 | ---- | --------------- | ----------------------------------------------- | ---------------------- | -------------------- | 
 | Andres Gartmann | ( ✅  ) | ( ✅  ) / ✅ / ✅  | ✅ |  |
-| Arinnjay G |  |  |  |   |
-| Benjamin Rüde |  |  |  |   |
+| Arinnjay G |  |  |  |  |
+| Benjamin Rüde |  |  |  |  |
 | Brani Siarsky |  |  |  |  |
 | Christian Hauck | :white_check_mark: | if needed, not late Saturday | :white_check_mark: |  |
 | Christoph Schmid |  |  |  |  |
 | Domink Berger |  |  |  |  |
 | Goran Brodnik |  |  |  |  |
-| Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :❌: |  |  :x: |
-| Jutta Jerlich |  |  |  |  |  |
+| Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :x: |  |  :x: |
+| Jutta Jerlich | :x: | :white_check_mark: / :white_check_mark: / :white_check_mark: | :white_check_mark: | :x: | 
 | Lisa Hinterberger | :x: | :x: / :x: / ✅ | :x: |  |
 | Marina Morawietz | :x: | ✅ / ✅(during day) / ✅ (during day) | ✅  | :x: |
 | Martin Christen |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
