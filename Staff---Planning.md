@@ -28,7 +28,7 @@ Planned need for staff:
 | Michael Wyss |  |  |  |  |
 | Nely Gaulea | :x: | ✅ / ✅(8am to 6pm) / ✅ (8am - end of event) | ✅  | :x: |
 | Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
-| Oliver Reist |  |  |  |  |
+| Oliver Reist | ✅  | :x: |  |  |
 | Peter Tschudin |  |  |  |  |
 | Rolf Schaub |  |  |  |  |
 | Sabine Schneeberger |  |  |  |  |
