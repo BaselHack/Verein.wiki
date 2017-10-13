@@ -2,6 +2,7 @@
 * Updates of Teams
 * Discuss Infrastructure (https://github.com/BaselHack/verein/wiki/Infrastructure)
 * Discuss Einsatzplan
+    * daylight savings
 * decision on Hackathon management system(s): github, dridat, moodle, ... => start generating templates, links to tutorials for participants, ...
 * Suggestion from Nely to help participants practise their pitch
 
