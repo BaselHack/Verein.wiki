@@ -37,3 +37,4 @@ Planned need for staff:
 | Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: | ✅   | :x: | 
 | Thomas Brenzikofer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Vivienne Mayer |  | :white_check_mark: / :white_check_mark: / :white_check_mark: | :white_check_mark: |  |
+| Dominik Berger|  (✅ ) |  ✅  / (✅ morning till 10:30h / afternoon after/before Herbstmäss) / (✅ maybe herbstmäss break)  | ✅ |    |
