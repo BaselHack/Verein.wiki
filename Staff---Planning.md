@@ -29,7 +29,7 @@ Planned need for staff:
 | Nely Gaulea | :x: | ✅ / ✅(8am to 6pm) / ✅ (8am - end of event) | ✅  | :x: |
 | Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Oliver Reist | ✅  | :x: |  |  |
-| Peter Tschudin |  |  |  |  |
+| Peter Tschudin | :x: | :x: / :x: / (:white_check_mark: Rückflug am 28.) | :x: | :x: |
 | Rolf Schaub |  |  |  |  |
 | Sabine Schneeberger |  |  |  |  |
 | Sebastian Fix |  ✅  |  ✅  / ✅ / ✅  | ✅ |    |
