@@ -1,6 +1,8 @@
 **Eventmangement**
 - Clarify Catering SV or not
 - Organize Catering together with Nadine
+- Organize Filmer
+- Organize Security (will be organized by HGK!!!) 
 - Make list of what to buy in the Supermarket > organize who is going to get it
 - Infodesk
 - Prepare Name tags (two different colours)
