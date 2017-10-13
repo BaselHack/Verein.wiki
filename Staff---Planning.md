@@ -25,7 +25,7 @@ Planned need for staff:
 | Matthias Cullmann | :white_check_mark: | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Michel Pfirter | ( ✅  ) | ( ✅ / ✅ / ✅ ) |  |  |
 | Michael Börner |  |  |  |  |
-| Michael Wyss |  | :x: / ✅ (12-23) / ✅ (8-Ende) | :x: | :x: |
+| Michael Wyss | :x: | ✅ / ✅ (12-23) / ✅ (8-Ende) | :x: | :x: |
 | Nely Gaulea | :x: | ✅ / ✅(8am to 6pm) / ✅ (8am - end of event) | ✅  | :x: |
 | Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Oliver Reist | ✅  | :x: |  |  |
