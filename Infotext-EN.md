@@ -16,7 +16,7 @@ Do you love to develop ideas together with others? Are you interested in digital
 
 To get productive as quickly as possible, there is an informal get-together one week prior to the hackathon, on October 20th. This is an opportunity to meet other participants and get input into what data will be available at the hackathon.
 
-**Inspiring setting** Refreshments will be available throught the two days. The campus of the Academy of Art and Design at Freilagerplatz offers the perfect setting for creative experiments. We cannot offer places to sleep but there will be quiet places where participants can take short naps in-between. WiFi and electricity will be available, but hardware won't be provided.
+**An inspiring setting** Refreshments will be available throught the two days. The campus of the Academy of Art and Design at Freilagerplatz offers the perfect setting for creative experiments. We cannot offer places to sleep but there will be quiet places where participants can take short naps in-between. WiFi and electricity will be available, but hardware won't be provided.
 
 **On your mark, get set, go! Register now.** We still have a few places left, but the number of participants is limited to 100.
 
