@@ -6,7 +6,7 @@
 
 Do you love to develop ideas together with others? Are you interested in digital technologies? Calling all visionaries, techies, UX/UI cracks, script kids and software engineers in training - BaselHack offers the perfect platform for all creative minds to realize their ideas.
 
-**When? On the weekend October 28th/29th**
+**When? The weekend October 28th/29th**
 
 **Where? Campus FHNW Academy of Art and Design**
 
