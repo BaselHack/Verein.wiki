@@ -26,7 +26,7 @@ Planned need for staff:
 | Michel Pfirter | ( ✅  ) | ( ✅ / ✅ / ✅ ) |  |  |
 | Michael Börner |  |  |  |  |
 | Michael Wyss | :x: | :x: / ✅ (12-23) / ✅ (8-Ende) | :x: | :x: |
-| Nely Gaulea | :x: | ✅ / ✅(8am-6pm) / ✅ (8am-8pm) | :x:  | :x: |
+| Nely Gaulea | :x: | :x: / ✅(8am-6pm) / ✅ (8am-8pm) | :x:  | :x: |
 | Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
 | Oliver Reist | ✅  | :x: |  |  |
 | Peter Tschudin | :x: | :x: / :x: / (:white_check_mark: Rückflug am 28.) | :x: | :x: |
