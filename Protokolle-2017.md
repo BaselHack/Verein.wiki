@@ -1,11 +1,8 @@
 # Traktanden nächste Sitzung
-* Discuss Einsatzplan
-    * daylight savings
-
 
 _bitte ergänzen_
 
-next meeting: Mon October 16th 16:00 at FHNW
+next meeting: Mon October 23rd 16:00 at Baloise
 
 # Protokolle
 * [2017.10.16](#20171016)
