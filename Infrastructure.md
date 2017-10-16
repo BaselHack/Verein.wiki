@@ -1,6 +1,6 @@
 | What | Amount needed | Who brings it |
 |------|---------------|---------------|
-| Extension cables | | |
+| Extension cables | 150 plug spaces | private and Baloise |
 | Flip-charts | ? | |
 | Sitzgelegenheiten (z.B. aufblasbar) | | |
 | Ergonomische Hardware (Maus, Bildschirm) | | |
