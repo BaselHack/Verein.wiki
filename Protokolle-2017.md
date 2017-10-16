@@ -28,7 +28,7 @@ next meeting: Mon October 16th 16:00 at FHNW
 # 2017.10.16
 Teams
 - Events
-    - Got bill for location FHNW (incl. Security)
+    - Got bill for location FHNW (incl. student at the door and ecurity 21pm-9am)
     - Confirmation, that we are free in choosing catering
 - Awards, Jury, Coaches
     - 5 jury members confirmed
@@ -39,10 +39,18 @@ Teams
 - Technical Support, Infrastructure
     - we will get an event account for the WiFi
     - received floorplan (have to tell where we need electricity)
+
+Various
 - close registration at saturday 10 o clock
 - we'll have empty name tags for sponsors
 - team: register for pre-event!
 - we can start setting up on 27th earlier (starting from 16th)
+
+Schedule
+- registration on the first floor
+- opening speech and pitches
+- tables assigned to teams, rearrange room
+
 
 # 2017.10.09
 Teams
