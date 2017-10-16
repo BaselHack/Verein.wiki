@@ -11,5 +11,5 @@
 | Malerklebband | 10 | Basel Area Swiss |
 | Stifte für Flipcharts | mind. 2 pro Team | Basel Area Swiss |
 | Tables | | 45 at HGK for hacking, can we get some "Festbänke"? https://github.com/BaselHack/verein/issues/59 |
-
+| Adapters to connect to beamer | | private |
 
