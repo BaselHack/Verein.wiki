@@ -1,14 +1,6 @@
 # Traktanden nächste Sitzung
-* Updates of Teams
-* Discuss Infrastructure (https://github.com/BaselHack/verein/wiki/Infrastructure)
 * Discuss Einsatzplan
     * daylight savings
-* decision on Hackathon management system(s): github, dridat, moodle, ... => start generating templates, links to tutorials for participants, ...
-* Suggestion from Nely to help participants practise their pitch
-* do we need to close the registration at some point?
-* name tags for sponsors?
-* Pre-Event
-  * registrations of team members and sponsors?
 
 
 _bitte ergänzen_
@@ -32,6 +24,25 @@ next meeting: Mon October 16th 16:00 at FHNW
 * [2017.04.24](#20170424)
 * [2017.03.13](#20170313)
 * [2017.02.06](#20170206)
+
+# 2017.10.16
+Teams
+- Events
+    - Got bill for location FHNW (incl. Security)
+    - Confirmation, that we are free in choosing catering
+- Awards, Jury, Coaches
+    - 5 jury members confirmed
+    - started organizing coaches https://github.com/BaselHack/BaselHack2017/wiki/Coaching
+    - awards in Abklärung
+- Sponsors
+    - are informed, follow-up-email this week
+- Technical Support, Infrastructure
+    - we will get an event account for the WiFi
+    - received floorplan (have to tell where we need electricity)
+- close registration at saturday 10 o clock
+- we'll have empty name tags for sponsors
+- team: register for pre-event!
+- we can start setting up on 27th earlier (starting from 16th)
 
 # 2017.10.09
 Teams
