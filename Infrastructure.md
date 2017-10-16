@@ -10,5 +10,6 @@
 | Papierrolle 60cm breit, lang: Papier flach auf Tische statt auf flipcharts | 1 | Basel Area Swiss |
 | Malerklebband | 10 | Basel Area Swiss |
 | Stifte für Flipcharts | mind. 2 pro Team | Basel Area Swiss |
+| Tables | | 45 at HGK for hacking, can we get some "Festbänke"? https://github.com/BaselHack/verein/issues/59 |
 
 
