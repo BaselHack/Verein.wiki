@@ -31,7 +31,7 @@ Planned need for staff:
 | Oliver Reist | ✅  | :x: |  |  |
 | Peter Tschudin | :x: | :x: / :x: / (:white_check_mark: Rückflug am 28.) | :x: | :x: |
 | Rolf Schaub |  |  |  |  |
-| Sabine Schneeberger |  |  |  |  |
+| Sabine Schneeberger | :x: | :x:/:x:/:x: | :x: | :white_check_mark: |
 | Sebastian Fix |  ✅  |  ✅  / ✅ / ✅  | ✅ |    |
 | Stephan Jüngling | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: |  | :x: |
 | Steffi Gerber | :x: |  :white_check_mark: / :white_check_mark: / :white_check_mark: | ✅   | :x: | 
