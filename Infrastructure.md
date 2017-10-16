@@ -7,8 +7,8 @@
 | Post-Its ohne Kleber für Glaswände | | Matthias / Baloise|
 | Audioverstärkung gross | 1 | Bereits vorhanden an der HGK |
 | Audioverstärkung klein | 2 | kann nicht schaden, Chris bring 2 kleine Comboamps, Mikrofon, 3,5 mm Klinkenanschluss)|
-| Papierrolle 60cm breit, lang: Papier flach auf Tische statt auf flipcharts | 1 | |
+| Papierrolle 60cm breit, lang: Papier flach auf Tische statt auf flipcharts | 1 | Basel Area Swiss |
 | Malerklebband | 10 | Basel Area Swiss |
-| Stifte für Flipcharts | mind. 2 pro Team | |
+| Stifte für Flipcharts | mind. 2 pro Team | Basel Area Swiss |
 
 
