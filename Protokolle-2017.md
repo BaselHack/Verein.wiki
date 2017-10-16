@@ -5,6 +5,8 @@
     * daylight savings
 * decision on Hackathon management system(s): github, dridat, moodle, ... => start generating templates, links to tutorials for participants, ...
 * Suggestion from Nely to help participants practise their pitch
+* do we need to close the registration at some point?
+* name tags for sponsors?
 
 
 _bitte ergänzen_
