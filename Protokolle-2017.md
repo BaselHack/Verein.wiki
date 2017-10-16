@@ -7,6 +7,8 @@
 * Suggestion from Nely to help participants practise their pitch
 * do we need to close the registration at some point?
 * name tags for sponsors?
+* Pre-Event
+  * registrations of team members and sponsors?
 
 
 _bitte ergänzen_
