@@ -1,6 +1,6 @@
 | What | Amount needed | Who brings it |
 |------|---------------|---------------|
-| Verlängerungskabel | | |
+| Extension cables | | |
 | Flip-charts | ? | |
 | Sitzgelegenheiten (z.B. aufblasbar) | | |
 | Ergonomische Hardware (Maus, Bildschirm) | | |
