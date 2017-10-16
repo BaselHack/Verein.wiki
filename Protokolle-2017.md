@@ -8,6 +8,7 @@ _bitte ergänzen_
 next meeting: Mon October 16th 16:00 at FHNW
 
 # Protokolle
+* [2017.10.16](#20171016)
 * [2017.10.09](#20171009)
 * [2017.10.02](#20171002)
 * [2017.09.25](#20170925)
@@ -28,7 +29,7 @@ next meeting: Mon October 16th 16:00 at FHNW
 # 2017.10.16
 Teams
 - Events
-    - Got bill for location FHNW (incl. student at the door and ecurity 21pm-9am)
+    - Got bill for location FHNW (incl. student at the door and security 21pm-9am)
     - Confirmation, that we are free in choosing catering
 - Awards, Jury, Coaches
     - 5 jury members confirmed
@@ -45,6 +46,7 @@ Various
 - we'll have empty name tags for sponsors
 - team: register for pre-event!
 - we can start setting up on 27th earlier (starting from 16th)
+- fill in Einsatzplan until Wednesday night
 
 Schedule
 - registration on the first floor
