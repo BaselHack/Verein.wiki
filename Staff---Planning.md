@@ -13,7 +13,7 @@ Planned need for staff:
 | Arinnjay G |  |  |  |  |
 | Benjamin Rüde |  |  |  |  |
 | Brani Siarsky |  |  |  |  |
-| Christian Hauck | :white_check_mark: | if needed, not late Saturday | :white_check_mark: |  |
+| Christian Hauck | :white_check_mark: | if needed, not late Saturday (not from 20:00 to 8:00) | :white_check_mark: |  |
 | Christoph Schmid | | :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: |  | 
 | Domink Berger |  |  |  |  |
 | Goran Brodnik |  |  |  |  |
