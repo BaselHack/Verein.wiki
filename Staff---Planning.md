@@ -14,7 +14,7 @@ Planned need for staff:
 | Benjamin Rüde |  |  |  |  |
 | Brani Siarsky |  |  |  |  |
 | Christian Hauck | :white_check_mark: | if needed, not late Saturday | :white_check_mark: |  |
-| Christoph Schmid |  |  |  |  |
+| Christoph Schmid | | :white_check_mark: / :white_check_mark: / :white_check_mark: |  :x: |  | 
 | Domink Berger |  |  |  |  |
 | Goran Brodnik |  |  |  |  |
 | Jonas Jatsch | :x: |  :white_check_mark: / :white_check_mark: / :x: |  |  :x: |
