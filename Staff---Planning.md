@@ -28,7 +28,7 @@ Planned need for staff:
 | Michael Wyss | :x: | :x: / ✅ (12-23) / ✅ (8-Ende) | :x: | :x: |
 | Nely Gaulea | :x: | :x: / ✅(8am-6pm) / ✅ (8am-8pm) | :x:  | :x: |
 | Oliver Fritsch |  | :white_check_mark: / :white_check_mark: / :white_check_mark: |  |  |
-| Oliver Reist | ✅  | :x: |  |  |
+| Oliver Reist | :x: | ✅  / ✅ / ✅  |  |  |
 | Peter Tschudin | :x: | :x: / :x: / (:white_check_mark: Rückflug am 28.) | :x: | :x: |
 | Rolf Schaub |  |  |  |  |
 | Sabine Schneeberger | :x: | :x:/:x:/:x: | :x: | :white_check_mark: |
