@@ -9,11 +9,17 @@ Sunday morning: Sutter Beck (Waiting for confirmation)
 Sunday lunch: Fu Asian Food (Waiting for Offer)
 _**DO We need Apero for Sunday after the Hack? Is beer and Chips enough?**_
 
-- Make list of what to buy in the Supermarket > organize who is going to get it
-- Infodesk
-- Prepare Name tags (two different colours)
+**list of what to buy in the Supermarket**
+- Fruit (banana, apples, Grapes, etc.)
+- Coffeetabs (how many)
+- Chips
+- Chocolate bars
+- Energy bars
+
+- Prepare Infodesk material 
+- Prepare Name tags (two different colours --> Lisa)
 - Order tables 
-- Order writing material
+- Order writing material (--> Basel area)
 - Put relevant information on  https://github.com/BaselHack
 
 **Open questions**
