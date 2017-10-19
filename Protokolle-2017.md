@@ -1,5 +1,6 @@
 # Traktanden nächste Sitzung
 * can sponsors also have a pitch at BaselHack?
+
 _bitte ergänzen_
 
 next meeting: Mon October 23rd 16:00 at Baloise
