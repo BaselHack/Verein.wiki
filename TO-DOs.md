@@ -16,9 +16,12 @@ _**DO We need Apero for Sunday after the Hack? Is beer and Chips enough?**_
 - Chocolate bars
 - Energy bars
 
+
+
+
 - Prepare Infodesk material 
 - Prepare Name tags (two different colours --> Lisa)
-- Order tables 
+- Order tables (we need 4 for the Catering, 1 for infodesk and maybe some extras for the participants)
 - Order writing material (--> Basel area)
 - Put relevant information on  https://github.com/BaselHack
 
