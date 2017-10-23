@@ -23,6 +23,7 @@ for breakfast
 - cheese
 - butter 
 - 100 Servietten
+- Plastikmesser, um die Brote zu streichen
 
 - Cups (400 Stück)
 
