@@ -10,7 +10,7 @@ Planned need for staff:
 | name | prefers to hack | available as staff (friday / saturday / sunday) | available on pre-event | not available at all |
 | ---- | --------------- | ----------------------------------------------- | ---------------------- | -------------------- | 
 | Andres Gartmann | ( ✅  ) | ( ✅  ) / ✅ / ✅  | ✅ |  |
-| Arinnjay G |  |   /✅  /✅   |  |  |
+| Arinnjay G |  | :x:  /✅  /✅   |  |  |
 | Benjamin Rüde |  |  |  |  |
 | Brani Siarsky |  |  |  |  |
 | Christian Hauck | :white_check_mark: | if needed, not late Saturday (not from 20:00 to 8:00) | :white_check_mark: |  |
