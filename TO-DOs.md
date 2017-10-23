@@ -22,6 +22,7 @@ for breakfast
 - Nutella
 - cheese
 - butter 
+- 100 Servietten
 
 - Cups (400 Stück)
 
