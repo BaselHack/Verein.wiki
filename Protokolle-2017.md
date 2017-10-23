@@ -1,6 +1,7 @@
 # Traktanden nächste Sitzung
 * can sponsors also have a sneek-peak at BaselHack?
 * Einsatzplan
+* do we need an opt-out for photos?
 
 _bitte ergänzen_
 
