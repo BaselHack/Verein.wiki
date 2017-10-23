@@ -2,6 +2,9 @@
 * can sponsors also have a sneek-peak at BaselHack?
 * Einsatzplan
 * do we need an opt-out for photos?
+* Aktueller Stand Catering / Materialen.
+* do we want a film (Mail Marina)?
+* Debriefing: meeting o questionnaire
 
 _bitte ergänzen_
 
