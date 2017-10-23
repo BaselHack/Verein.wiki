@@ -1,8 +1,8 @@
 | What | Amount needed | Who brings it |
 |------|---------------|---------------|
-| Extension cables | 150 plug spaces | private and Baloise |
+| Extension cables | 150 plug spaces | Baloise and private (Steffi ~3 extension cables, ~4 Stromschienen) |
 | Flip-charts | ? | Marina will check at HGK |
-| Sitzgelegenheiten (z.B. aufblasbar) | 5-10 | Steffi |
+| Sitzgelegenheiten (z.B. aufblasbar) | 5-10 | Marina |
 | Ergonomische Hardware (Maus, Bildschirm) | nice to have | private if we can |
 | Post-Its ohne Kleber für Glaswände | | Matthias / Baloise|
 | Audioverstärkung gross | 1 | Bereits vorhanden an der HGK |
