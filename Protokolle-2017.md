@@ -1,5 +1,6 @@
 # Traktanden nächste Sitzung
-* can sponsors also have a pitch at BaselHack?
+* can sponsors also have a sneek-peak at BaselHack?
+* Einsatzplan
 
 _bitte ergänzen_
 
