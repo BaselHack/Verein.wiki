@@ -5,6 +5,7 @@
 * Aktueller Stand Catering / Materialen.
 * do we want a film (Mail Marina)?
 * Debriefing: meeting o questionnaire
+* name tags (colors)
 
 _bitte ergänzen_
 
