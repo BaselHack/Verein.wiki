@@ -15,8 +15,15 @@ _**DO We need Apero for Sunday after the Hack? Is beer and Chips enough?**_
 - Chips
 - Chocolate bars
 - Energy bars
-- Ornage Juice, cheese etc. for breakfast 
-- Cups (300-400)
+
+for breakfast 
+- Orange Juice
+- jam 
+- Nutella
+- cheese
+- butter 
+
+- Cups (400 Stück)
 
 
 
