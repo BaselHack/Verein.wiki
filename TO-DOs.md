@@ -37,6 +37,7 @@ for breakfast
 - Put relevant information on  https://github.com/BaselHack
 
 **Open questions**
-- Extra fridge?
-- Organize Filmer?
+- Extra fridge? (no, meeting 23.10.)
+- Organize Filmer? (we do it by ourselfes, cutting etc will be done afterwards, meeting 23.10.)
+- coffee? (matthias brings a filtermachine - filters and coffee will be bought by baselhack, meeting 23.10.)
 /BaselHack2017/wiki/Infos-for-Participants
