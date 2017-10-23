@@ -4,7 +4,8 @@
 * do we need an opt-out for photos?
 * Aktueller Stand Catering / Materialen.
 * do we want a film (Mail Marina)?
-* Debriefing: meeting o questionnaire
+* Feedback participants
+* Debriefing: meeting or questionnaire?
 * name tags (colors)
 
 _bitte ergänzen_
