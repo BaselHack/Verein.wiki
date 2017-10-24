@@ -22,7 +22,7 @@ for breakfast
 - Nutella
 - cheese
 - butter 
-- 100 Servietten
+- 400 Servietten (einfache, weiss)
 - Plastikmesser, um die Brote zu streichen
 
 - Cups (400 Stück)
