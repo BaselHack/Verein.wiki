@@ -1,18 +1,13 @@
 # Traktanden nächste Sitzung
-* can sponsors also have a sneek-peak at BaselHack?
-* Einsatzplan
-* do we need an opt-out for photos?
-* Aktueller Stand Catering / Materialen.
-* do we want a film (Mail Marina)?
-* Feedback participants
-* Debriefing: meeting or questionnaire?
-* name tags (colors)
+* looking back at Baselhack 2017
+* what went well, what can we improve next year?
 
 _bitte ergänzen_
 
-next meeting: Mon October 23rd 16:00 at Baloise
+next meeting: date to be doodled, at Basel Area Swiss
 
 # Protokolle
+* [2017.10.23](#20171023)
 * [2017.10.16](#20171016)
 * [2017.10.09](#20171009)
 * [2017.10.02](#20171002)
@@ -30,6 +25,30 @@ next meeting: Mon October 23rd 16:00 at Baloise
 * [2017.04.24](#20170424)
 * [2017.03.13](#20170313)
 * [2017.02.06](#20170206)
+
+# 2017.10.23
+*    sponsors will be interviewed while the jury decides
+*    Fotos
+     *    We don't need an opt-out for photos, since it was asked at signup. Of course we'll remove any photos people ask us to remove.
+     *    Shared folder on google Drive for photos that staff takse
+     *    Participants can share it on facebook using hashtag
+*    Filming:
+     *    Christian will film the pitches
+     *    Sebastian can provide two go-pro's
+     *    who will cut the material?
+*    Feedback from the participants:
+     *    Mood-App (smilies) if possible (Michel will check)
+     *    Wall (written or in Post-its) on the event
+     *    Questionnaire after the event
+     *    Team: everybody writes down what went well and what not, we'll make a
+*    How to organize the pitches
+     *    no registration beforehand
+     *    we'll just number them
+     *    open a github repo for each (-> Sebastian)
+     *    let the participants know beforehand
+*    increase amount for prices -> Vivienne
+*    print certificate for winning team ( -> Baloise)
+
 
 # 2017.10.16
 Teams
