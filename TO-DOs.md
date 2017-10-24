@@ -12,6 +12,8 @@ _**DO We need Apero for Sunday after the Hack? Is beer and Chips enough?**_
 **list of what to buy in the Supermarket**
 - Fruit (banana, apples, Grapes, etc.)
 - Coffeetabs (how many)
+- Coffee and Coffeefilter
+- Cups (for coffee)
 - Chips
 - Chocolate bars
 - Energy bars
@@ -24,6 +26,10 @@ for breakfast
 - butter 
 - 400 Servietten (einfache, weiss)
 - Plastikmesser, um die Brote zu streichen
+- sugar
+- milk
+- spons
+- Küchenrolle
 
 - Cups (400 Stück)
 
