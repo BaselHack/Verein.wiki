@@ -3,6 +3,7 @@
 |------|---------------|---------------|
 | Couches | 5 | get from 6th floor (put back on 5th and 6th floor) |
 | Tables | ~44 | floor ? to ?; two will fit into a lift at a time (put back to the same place) |
+| Fridge | 1 | on 6th floor |
 | Post-Its ohne Kleber für Glaswände | | Matthias / Baloise|
 | Adapters to connect to beamer | | private |
 
