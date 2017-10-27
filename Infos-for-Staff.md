@@ -69,6 +69,8 @@ On the first floor, separated into main room (hacking) and side room (lounge and
 
 # Tasks
 
+If you're on duty, make sure to wear an orange safety jacket so you are visible as working staff. If you leave, leave your jacket at the info desk, we only have 10.
+
 ## Registration
 will be in front of the elevators at start, then be moved to the info desk
 
