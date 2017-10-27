@@ -83,6 +83,7 @@ If you run out of work, you can pick one of these tasks and start working on the
 -   tape off section where no-one is to go with barrier tape (on Infodesk)
 -   add "Staff only"-signs to light panel and stage equipment (Steffi)
 -   food (Oli)
+-   add signs to shower
 
 
 #Cleanup
