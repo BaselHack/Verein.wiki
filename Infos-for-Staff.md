@@ -14,3 +14,6 @@ see https://baselhack.ch/#wann
 -    talk with the Sponsors (Thomas)
 -    awards (Steffi)
 -    closing words (Matthias)
+
+# Room
+![Floor plan](https://github.com/BaselHack/verein/blob/gh-pages/images/floor_plan_hgk_2017.jpg)
