@@ -1,4 +1,4 @@
-_work in progress..._
+Add new points as we go.
 
 Table of contents:
 *   [Schedule](#Schedule)
