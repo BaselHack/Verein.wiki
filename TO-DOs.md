@@ -17,6 +17,8 @@ _**DO We need Apero for Sunday after the Hack? Is beer and Chips enough?**_
 - Chips
 - Chocolate bars
 - Energy bars
+- band-aids (1package, mixed sizes)
+- WC-Reiniger (2x), Küchenreiniger (1 spray, to clean the tables and the sinks)
 
 for breakfast 
 - Orange Juice
