@@ -140,6 +140,7 @@ If you run out of work, you can pick one of these tasks and start working on the
 -   add signs to shower
 -   check if toilet paper and spare towels are available
 -   put up WiFi-instructions
+-   setup registration table
 
 
 # Cleanup
