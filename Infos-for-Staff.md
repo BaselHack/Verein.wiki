@@ -6,11 +6,12 @@ Table of contents:
     *   [Aula](#Aula)
     *   [Toilets/Showers](#toilets-and-showers)
     *   [Entrance](#Entrance)
+    *   [Wifi/LAN](#wifiland)
 *   [Tasks](#Tasks)
     *    [Registration](#Registration)
     *    [Infodesk](#Infodesk)
     *    [Food](#Food)
-    *    [More/optional](#More/Optional)
+    *    [More/optional](#Moreoptional)
 *   [Setup](#Setup)
 *   [Cleanup](#Cleanup)
 
@@ -21,6 +22,8 @@ see https://baselhack.ch/#wann
 -    welcome (Steffi)
 -    rules (Oli)
 -    pitches (Christoph)
+     -    stop time
+     -    record topic
 -    introduction coaches (Christoph)
 -    team building
 -    teams help to move chairs and tables
@@ -44,7 +47,7 @@ On the first floor, separated into main room (hacking) and side room (lounge and
 -    electronic equipment is only to be handled by the staff (that is us). That includes everything on the stage and the light control
 -    next to the food section, there is a _room for the staff_ where we keep provisions
 -    behind the staff room, there is a section where staff and participants have to _keep out_ (marked in red on plan). We'll tape that off with barrier tape
--    the _door might lock from the outside at night_, so make sure to either put something there to keep it open or check from time to time that noone is locked out
+-    the _door might lock from the outside at night_, so make sure to either put something there to keep it open or check from time to time that nobody is locked out
 -    in case of an _emergency_, follow the lights and meet at the meeting point towards the bistro until the firemen arrive
 
 ## Toilets and Showers
@@ -57,16 +60,17 @@ On the first floor, separated into main room (hacking) and side room (lounge and
 -    desk will be manned during daytime from staff from the FHNW
 -    will be guarded by security during night time
 
-## WiFi
+## WiFi/LAN
 -    participants need a mobile phone to authenticate
 -    two devices per mobile phone
 -    instructions are up on the walls (to be put there on Saturday morning)
 -    if someone does not have a mobile phone and can not get a free access token from a team member, we can help them out with the event account (instructions at the info desk). Please use only as a last resort if a team member can not help out.
+-    LAN: there are three switches available for teams that need them (two next to the stage, one by the window close to the lounge). Teams that need LAN should put their tables there
 
 # Tasks
 
 ## Registration
-will be infront of the elevators at start, then be moved to the info desk
+will be in front of the elevators at start, then be moved to the info desk
 
 **no name tag?**
 *   write one by hand (we have a lot of blank ones)
@@ -93,14 +97,33 @@ give them
 Generally, help everyone who comes to you with a question 😄 
 *    registration (will be separate on Saturday morning until the pitches start)
 *    provide pens, paper
+*    look up participants with certain skills if that can't be covered by coaches
+*    refill drinks and snacks
+*    check the toilets every now and then
+     *   refill paper and towels if necessary
+     *   clean if necessary
+
+Documents available (staff only)
+*    participant's list
+*    telephone list of staff members (don't give the numbers to participants, call yourself if needed)
+*    Instructions for WiFi event account. Use as backup only, participants should register with their own phone whenever possible.
 
 ## Food
+*    instruct caterer where to setup (or setup yourself in case of breakfast)
+*    inform participants that food is ready (we do have cymbals for that)
+*    serve food if necessary
+*    stand by for questions
+*    remove used dishes if necessary
+*    keep buffet tidy
+*    look out that nobody takes food to the main room
+*    wipe the tables afterwards
 
 ## More/Optional
 If you run out of work, you can pick one of these tasks and start working on them
 *   cutting video material (see [#65](../issues/65))
 *   write text for press coverage
 *   close issues that are done
+*   remove registration link from website
 
 
 # Setup
@@ -117,7 +140,7 @@ If you run out of work, you can pick one of these tasks and start working on the
 -   put up WiFi-instructions
 
 
-#Cleanup
+# Cleanup
 -   put back tables to the floors above
 -   put back sofas (5th and 6th floor)
 -   put back fridge to 6th floor
