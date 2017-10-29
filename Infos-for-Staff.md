@@ -52,9 +52,9 @@ On the first floor, separated into main room (hacking) and side room (lounge and
 
 ## Toilets and Showers
 -    next to the elevator
--    refill toilet paper and towels are in the main room, if you come in to your right in the corner (to be checked on Saturday, were not yet there on Thursday)
+-    refill toilet paper and towels are in the main room, if you come in to your right in the corner <del>(to be checked on Saturday, were not yet there on Thursday)</del>
 -    don't send people off to other floors unless there really is a shortage in toilets
--    showers are in the basement (U1), plan at the info desk (to be labeled on Saturday)
+-    showers are in the basement (U1), plan at the info desk <del>(to be labeled on Saturday)</del>
 
 ## Entrance
 -    desk will be manned during daytime from staff from the FHNW
@@ -63,7 +63,7 @@ On the first floor, separated into main room (hacking) and side room (lounge and
 ## WiFi/LAN
 -    participants need a mobile phone to authenticate
 -    two devices per mobile phone
--    instructions are up on the walls (to be put there on Saturday morning)
+-    instructions are up on the walls <del>(to be put there on Saturday morning)</del>
 -    if someone does not have a mobile phone and can not get a free access token from a team member, we can help them out with the event account (instructions at the info desk). Please use only as a last resort if a team member can not help out.
 -    LAN: there are three switches available for teams that need them (two next to the stage, one by the window close to the lounge). Teams that need LAN should put their tables there
 
