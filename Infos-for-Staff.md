@@ -124,8 +124,8 @@ Documents available (staff only)
 If you run out of work, you can pick one of these tasks and start working on them
 *   cutting video material (see [#65](../issues/65))
 *   write text for press coverage
-*   close issues that are done
-*   remove registration link from website
+*   <del>close issues that are done</del>
+*   <del>remove registration link from website</del>
 
 
 # Setup
