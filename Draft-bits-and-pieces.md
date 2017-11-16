@@ -7,7 +7,7 @@ YYYYMM	| full team meetings|	big public events|	small public events
  --- | --- | --- | ---
 201901	||| 	
 201812	|||BaselHacklet - locking back to 2 years BaselHack
-201811	|||retro BaselHack2018		
+201811	|retro BaselHack2018||
 201810	||BaselHack2018 |
 201809	|||pre-Event
 201808	|||		
