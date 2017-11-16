@@ -19,7 +19,7 @@ YYYYMM	| full team meetings|	big public events|	small public events
 201802	|||BaselHacklet - what happened to the projects from BaselHack2017?
 201801	|strategy WS||
 201712	|||
-201711	|||retro BaselHack2017	
+201711	|retro BaselHack2017||
 201710	|prep (4)|BaselHack2017|pre-Event
 201709	|prep (3)||
 201708	|prep (2)||
