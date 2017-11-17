@@ -8,6 +8,7 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Brani Siarsky | branislav.siarsky@baloise.ch |
 | Christian Hauck | christianhauck@christianhauck.net |
 | Christoph Schmid | Christoph-D.Schmid@swissonline.ch | 
+| Dario Todaro | dario.todaro@bluesky-it.ch |
 | Domink Berger | dbe@bluesky-it.ch |
 | Goran Brodnik | gbrodnik@adobe.com |
 | Jonas Jatsch | jonas.jatsch@baloise.ch |
