@@ -1,3 +1,20 @@
+# Traktanden Mitgliederversammlung Januar 2018
+
+1) Erhebung Mitgliederbeitrag 2017 CHF 1,-. 
+   Wer noch nicht gezahlt hat bitte den Franken mitbringen.
+1) Genehmigung des Protokolls der letzten Mitgliederversammlung
+1) Genehmigung des Jahresberichts des Vorstands
+1) Genehmigung der Jahresrechnung
+1) Entlastung des Vorstandes
+1) Wahl des Vorstandes
+1) Festsetzung des Mitgliedsbeitrages 
+1) Genehmigung des Jahresbudgets 
+1) Änderung der Statuten
+1) Beschlussfassung über die Auflösung des Vereins und die Verwendung des Liquidationserlöses.
+1) Entscheid über Ausschlüsse von Mitgliedern
+
+_bitte ergänzen_
+
 # Traktanden nächste Sitzung
 * looking back at Baselhack 2017
 * what went well, what can we improve next year?
