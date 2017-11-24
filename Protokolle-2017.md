@@ -2,16 +2,17 @@
 
 1) Erhebung Mitgliederbeitrag 2017 CHF 1,-. 
    Wer noch nicht gezahlt hat bitte den Franken mitbringen.
+1) Wahl der Stimmzähler
 1) Genehmigung des Protokolls der letzten Mitgliederversammlung
 1) Genehmigung des Jahresberichts des Vorstands
-1) Genehmigung der Jahresrechnung
+1) Genehmigung der Jahresrechnung und Revisionsbericht
 1) Entlastung des Vorstandes
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages 
 1) Genehmigung des Jahresbudgets 
-1) Änderung der Statuten
-1) Beschlussfassung über die Auflösung des Vereins und die Verwendung des Liquidationserlöses.
-1) Entscheid über Ausschlüsse von Mitgliedern
+1) [Änderung der Statuten]
+1) [Beschlussfassung über die Auflösung des Vereins und die Verwendung des Liquidationserlöses.]
+1) [Entscheid über Ausschlüsse von Mitgliedern]
 
 _bitte ergänzen_
 
