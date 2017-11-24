@@ -5,15 +5,19 @@
 1) Wahl der Stimmzähler
 1) Genehmigung des Protokolls der letzten Mitgliederversammlung
 1) Genehmigung des Jahresberichts des Vorstands
-1) Genehmigung der Jahresrechnung und Revisionsbericht
+1) Genehmigung der Jahresrechnung 2017
+    1) pevents
+    1) event
+        1) catering
+        1) miete
+        1) technik
+        1) material
+    1) communication (webd design, hosting)
 1) Entlastung des Vorstandes
+1) Genehmigung des Jahresbudgets 2018 
 1) Wahl des Vorstandes
-1) Festsetzung des Mitgliedsbeitrages 
-1) Genehmigung des Jahresbudgets 
-1) [Änderung der Statuten]
-1) [Beschlussfassung über die Auflösung des Vereins und die Verwendung des Liquidationserlöses.]
-1) [Entscheid über Ausschlüsse von Mitgliedern]
-
+1) Festsetzung des Mitgliedsbeitrages
+    1) Antrag: Aufhebung des Miegliederbeitrags für Privatpersonen TBD, Matthias Dokumentieren warum
 
 # Retro Hack 17
 
