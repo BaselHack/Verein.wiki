@@ -14,15 +14,10 @@
 1) [Beschlussfassung über die Auflösung des Vereins und die Verwendung des Liquidationserlöses.]
 1) [Entscheid über Ausschlüsse von Mitgliedern]
 
-_bitte ergänzen_
 
-# Traktanden nächste Sitzung
-* looking back at Baselhack 2017
-* what went well, what can we improve next year?
+# Retro Hack 17
 
-_bitte ergänzen_
-
-next meeting: date to be doodled, at Basel Area Swiss
+TBD : wer hat Photos gemacht ?
 
 # Protokolle
 * [2017.10.23](#20171023)
