@@ -24,9 +24,13 @@ see pictures green / red
 w/o notes
 # Action Items
 ![ai 1](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai1.jpg)
+`->` https://github.com/BaselHack/verein/issues/75  
 ![ai 2](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai2.jpg)
+`->` https://github.com/BaselHack/verein/issues/76  
 ![ai 3](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai3.jpg)
+`->` https://github.com/BaselHack/verein/issues/77  
 ![ai 4](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai4.jpg)
+`->` https://github.com/BaselHack/verein/issues/78  
 ![ai 5](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai5.jpg)
 ![ai 6](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai6.jpg)
 ![ai 7](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai7.jpg)
