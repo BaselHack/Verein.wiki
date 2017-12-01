@@ -31,8 +31,8 @@ w/o notes
 ![ai 6](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai6.jpg)
 ![ai 7](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai7.jpg)
 # Know Your Neighbour
-'->' Discuss w/ left neighbour about your tasks @ the hack
-'->' share w/ group
+`->` Discuss w/ left neighbour about your tasks @ the hack
+`->` share w/ group
 merged into apero ;-)
 
 
