@@ -4,8 +4,8 @@
 Write down your feelings about the baselhack 17 in one single word and present it to the group. You may also explain if you like ...
 ![one word](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/oneword.jpg)
 # Good / Bad
-`->` Green: We did good because ...
-`->` Red: We would have done better ...
+`->` Green: We did good because ...  
+`->` Red: We would have done better ...  
 ## Green: We did good because ...
 ![green 1](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/good1.jpg)
 ![green 2](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/good2.jpg)
@@ -20,7 +20,7 @@ Write down your feelings about the baselhack 17 in one single word and present i
 `->` Vote for the most important topics
 see pictures green / red
 # Discuss & Conquer
-`->` Discuss Topics by prio and develp measures
+`->` Discuss Topics by prio and develp measures  
 w/o notes
 # Action Items
 ![ai 1](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai1.jpg)
@@ -31,8 +31,8 @@ w/o notes
 ![ai 6](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai6.jpg)
 ![ai 7](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai7.jpg)
 # Know Your Neighbour
-`->` Discuss w/ left neighbour about your tasks @ the hack
-`->` share w/ group
+`->` Discuss w/ left neighbour about your tasks @ the hack  
+`->` share w/ group  
 merged into apero ;-)
 
 
