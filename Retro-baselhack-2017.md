@@ -23,16 +23,22 @@ see pictures green / red
 `->` Discuss Topics by prio and develp measures  
 w/o notes
 # Action Items
+## Use existing channels
 ![ai 1](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai1.jpg)
 `->` https://github.com/BaselHack/verein/issues/75  
+## Focused Teams
 ![ai 2](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai5.jpg)
 `->` https://github.com/BaselHack/verein/issues/76  
+## Clean up github
 ![ai 3](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai3.jpg)
 `->` https://github.com/BaselHack/verein/issues/77  
+## Time Schedule
 ![ai 4](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai4.jpg)
 `->` https://github.com/BaselHack/verein/issues/78  
+## Keep the fire burning ...
 ![ai 6](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai6.jpg)
 `->` https://github.com/BaselHack/verein/issues/79  
+## Strategy Workshop
 ![ai 7](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai7.jpg)
 `->` https://github.com/BaselHack/verein/issues/80  
 # Know Your Neighbour
