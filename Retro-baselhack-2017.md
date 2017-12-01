@@ -16,16 +16,20 @@ Write down your feelings about the baselhack 17 in one single word and present i
 ![red 4](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/bad4.jpg)
 ## Thank you's ... :-)
 ![thankyous](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/thankyou.jpg)
-#Prioritize 
+# Prioritize 
 '->' Vote for the most important topics
 see pictures green / red
 # Discuss & Conquer
 '->' Discuss Topics by prio and develp measures
 w/o notes
 # Action Items
-
-
-
+![ai 1](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai1.jpg)
+![ai 2](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai2.jpg)
+![ai 3](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai3.jpg)
+![ai 4](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai4.jpg)
+![ai 5](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai5.jpg)
+![ai 6](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai6.jpg)
+![ai 7](https://github.com/BaselHack/verein/blob/gh-pages/images/retro/ai7.jpg)
 # Know Your Neighbour
 '->' Discuss w/ left neighbour about your tasks @ the hack
 '->' share w/ group
