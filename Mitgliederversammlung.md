@@ -51,40 +51,38 @@ Tina Crameri: Ankit Bharthan: Nicolas Barbé: Victor Parmar : Célia Bel
 Blink hat zum Ziel, Personen mit Einschränkungen zu verbinden mit Freiwilligen, die kurzfristig Mitfahrgelegenheiten anbieten. Dies überbrückt die Lücke zu den offiziellen Fahrangeboten, die drei Tage im voraus gebucht werden müssen. Die Idee für die App kam von einer Stiftung im Kanton Solothurn und  die App wird dort bald live gehen.
 
 ##### PubTransViz
-Alexander Timmermans : David Barrat . Dominik Stankowski
+Alexander Timmermans : David Barrat : Dominik Stankowski
 Die Verbindungen zwischen Adressen in Basel zu visialisieren - ein nützliches Hilfsmittel wenn man von einem zu mehreren anderen Orten reisen muss.
 Die Applikation ist hilfreich für Stadtplaner um zu sehen, wie eine neue Bus- oder Tramlinie die Verbindungen in Basel verändern wird. Sie hilft auch dabei, neue Standorte zu finden, die gewisse Bedingungen bezüglich Erreichbarkeit erfüllen müssen. Das Produktkonzept wurde aufgrund von Daten von opendata.Swiss und BVB erstellt.
 
-<TODO Steffi continue here>
-
 ##### Smart Contacts
 Alexander Boll : Sebastian Fix : Oliver Reist : Thiago Perrini : Richard Strnad : Thomas Baer
-Missing data in contact details of smart phones, databases of companies and organizations. Sure that none of us really liking to do the necessary updates, the app makes it very easy and fast, a couple of seconds, and updates become automatic, pushed from the data owner to all of his or her network contacts. The group used design thinking as basics for their team work and started into prototyping only after all parameters were clear. 
+Fehlende Kontaktdaten auf dem Smartphone oder in der Datenbank von Firmen und Organisatoren mag niemand. Diese App ermöglicht es, seine eigenen Adressdaten  innerhalb weniger Sekunden zu aktualisieren und seinem Netzwerk zur Verfügung zu stellen. Die Gruppe hat Design Thinking verwendet und hat mit dem Prototyping erst begonnen, als alle Rahmenbedingungen klar waren.
 
 ##### Illumina
 Anders Bott : Nuno Soares
-The idea was born while cooking: Controlling lights with hand gestures without touching anything and making it dirty. And yes, it is not just about an on and off switch but adjustment of brightness as well. This project idea is different than all others because it was hardware based and actually touchable. The application finds its market in home automation or can also be used in public places, as well as in specific situations where touching is not allowed.
+Die Idee entstand beim Kochen: Das Licht rein mit Gesten steuern können und somit nichts durch Anfassen dreckig machen. Licht soll nicht nur an- und abgeschaltet werden können sondern auch die Helligkeit soll verstellt werden können. Diese Projektidee unterscheidet sich von allen anderen weil sie aus Hardware besteht und tatsächlich angefasst werden kann. Ihr Anwendungsfeld ist im Bereich Home Automation, aber auch an öffentlichen Orten und speziell in Situationen, wo das Berühren von Schaltern nicht erlaubt ist.
 
 ##### Clockchain
 Dietrich Rordorf : Roland Brand : Priska Burkard : Clemens Bachmair
-Exchanging your work for receiving time - Saving the Swiss Retirement System. You could also name it the time stock exchange. The demonstration shows how easy it is to secure transactions between two parties using blockchain technology. But of course, it all takes time. ☺ 
+Tausche geleistete Arbeit gegen Zeitgutschriften - Rettung für das Schweizer Altersvorsorgesystem. Es kann auch als die Zeitbörse bezeichnet werden. Die Schlusspräsentation hat gezeigt, wie einfach Transaktionen mithilfe von Blockchain zwischen zwei Parateien abgewickelt werden können.
 
 ##### Whitchway
 Matthias Cullmann : David Zimmerli : Joel Zimmerli : Christian Hauck
-An easy question every day that may sound easy to solve: which way can you get home faster? This app helps you decide in a split second which tram. Real time data is used from SBB BVB. 
+Eine einfache Frage aus dem Alltag: auf welchem Weg komme ich am schnellsten von der Arbeit nach Hause? Diese App hilft dir, dich sofort zwischen zwei Trams zu entscheiden. Dazu verwendet sie Realtime Daten von der SBB und BVB.
 
 ##### Visual Fish
 Christopher Zimmermann : Jen Stehlik : Alen Klaric : Michael Mell : Dirk Dresch
-It started with the question on how to automized experiences = Visualizing chat – a fun thing to do! The market for this application is much bigger than you think. Visualizing content created in conferences or innovative event formats could be just as interesting as using it for your entertainment.
+Es begann mit der Frage, wie Inhalte automatisiert visualisiert werden können. Das Projekt visualisiert einen Chat. Der Markt für solche Anwendungen ist grösser als man sich das vorstellt: visualisierte Konferenzen, innovative Veranstaltungsformate oder reine Unterhaltung.
 
 ##### Basel Inside
 Fabrizio Parrillo : Quentin Garnier : Galia Shai : Nicolas Mauchle : Denis Augsburger : Denise Baumann
-Visualizing data from different open data sources to browse in a fun way
-The society, the people living in Basel, should have access to this data. Browsing the data in an interactive way plays an important role for all stakeholders.
+Visualisierung von verschiedenen Opendataquellen, damit diese au unterhaltsame Art durchsucht werden können.
+Die Einwohner von Basel sollten Zugang zu diesen Daten haben. Diese auf eine interaktive Art durchsuchen zu können ist für alle Stakeholder wichtig.
 
 ##### My side effect
 Philip Pisa : Misgana Negassi : Moritz Freidank : Moritz Rocholl : Tomas Jezek : Abhimanyu Verma : Felix Karg : Monica Ticlla-Ccenhua : Maximilian Roth : Pranika Singh
-Web Application and app that allow you to browse the huge medical database about side effects of medicines for your personal characteristics. Like that you can decide which of the side effects you prefer. Actually this problem is the same for doctors. 
+Eine Webapplikation und App, die es ermöglicht die riesige Datenbank über Nebenwirkungen von Medikamenten zu durchsuchen, angepasst auf die persönlichen Umstände. So kann jeder entscheiden, welche Nebenwirkungen er lieber in Kauf nimmt. Auch für Ärzte ist diese Anwendung hilfreich.
  
 
 ## Protokoll
