@@ -26,7 +26,7 @@ Ihm Rahmen unserer Vereinsaktivität haben wir 2017 den BaselHack und zwei vorge
 
 ### Announcing «BaselHack» bei Webilea (14. Juni 2017)
 
-[Webilea](https://www.meetup.com/webilea/events/240107170/) hat uns die Plattform geboten, den BaselHack einem lokal verwurzelten Publikum vorzustellen. Gleichzeitig hatten wir die Gelegenheit Inputs zu erhalten, was sich andere unter einem Hackathon vorstellen und wo sie Verbesserungsvorschläge an unserem Grobkonzept sehen. Auch konnten wir bei diesem Anlass weitere Mitstreiter für das Oranisationsteam gewinnen.
+[Webilea](https://www.meetup.com/webilea/events/240107170/) hat uns die Plattform geboten, den BaselHack einem lokal verwurzelten Publikum vorzustellen. Gleichzeitig hatten wir die Gelegenheit, Inputs zu erhalten, was sich andere unter einem Hackathon vorstellen und wo sie Verbesserungsvorschläge an unserem Grobkonzept sehen. Auch konnten wir bei diesem Anlass weitere Mitstreiter für das Oranisationsteam gewinnen.
 
 ### Pre-Event BaselHack (20. Oktober 2017)
 
