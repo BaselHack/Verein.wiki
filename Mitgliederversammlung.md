@@ -27,10 +27,12 @@ Ihm Rahmen unserer Vereinsaktivität haben wir 2017 den BaselHack und zwei vorge
 ### Announcing «BaselHack» bei Webilea (14. Juni 2017)
 
 [Webilea](https://www.meetup.com/webilea/events/240107170/) hat uns die Plattform geboten, den BaselHack einem lokal verwurzelten Publikum vorzustellen. Gleichzeitig hatten wir die Gelegenheit, Inputs zu erhalten, was sich andere unter einem Hackathon vorstellen und wo sie Verbesserungsvorschläge an unserem Grobkonzept sehen. Auch konnten wir bei diesem Anlass weitere Mitstreiter für das Oranisationsteam gewinnen.
+<img src="https://github.com/BaselHack/verein/blob/gh-pages/images/jahresbericht/20170614_Webilea.jpg" alt="Announcing «BaselHack» bei Webilea" width="50%" height="50%">
 
 ### Pre-Event BaselHack (20. Oktober 2017)
 
 Der Pre-Event fand eine Woche vor dem BaselHack in den Räumlichkeiten von Fluxdock statt und richtete sich an (potentielle) Teilnehmer vom BaselHack. Es wurden mögliche Themen für den Hack vorgestellt und die Teilnehmer hatten die Gelegenheit, sich später beim Apéro gegenseitig kennenzulernen. Wir konnten nochmals über den Ablauf informieren und Fragen beantworten. Auch unsere Sponsoren kamen zu Wort und konnten so ihre Motivation, den BaselHack zu unterstützen, kundtun.
+<img src="https://github.com/BaselHack/verein/blob/gh-pages/images/jahresbericht/20171020_Pre-Event.jpg" alt="Pre-Event BaselHack" width="50%" height="50%">
 
 ### BaselHack (28./29. Oktober 2017)
 
