@@ -36,7 +36,7 @@ Der Pre-Event fand eine Woche vor dem BaselHack in den Räumlichkeiten von Fluxd
 
 Die Vorbereitungen begannen am Donnerstagnachmittag mit dem Einrichten der Aula an der HGK Dreispitz. <Foto hier>. Am Samstagmorgen trafen wir noch die letzten Vorbereitungen, bevor die ersten Teilnehmer eintrafen. Um 9Uhr haben wir gestartet und sind nach Begrüssung und Informationsblock direkt zu den Pitches übergegangen. Die 55 Teilnehmer haben 14 Projektideen gepitcht, davon wurden 10 dann auch tatsächlich umgesetzt. Nachdem sich die Gruppen gebildet hatten, haben die Teams gestartet. Wir vom Organisationsteam haben sie unterstützt mit Coaching und Mahlzeiten. Die Teams haben die Zeit bis Sonntag um 16Uhr gut genutzt und wir konnten beeindruckende Schlusspräsentationen der Projekte sehen. Die Jury kürte drei Gewinnerteams. Bei dem anschliessenden Apéro liessen wir den Anlass ausklingen.
 
-Wir haben viel positives Feedback erhalten, sowohl die Teilnehmer als auch wir Organisatoren hatten Freude an dem Anlass. Verbesserungspotential für ein nächstes Jahr haben wir diskutiert und festgehalten.
+Wir haben viel positives Feedback erhalten, sowohl die Teilnehmer als auch wir Organisatoren hatten Freude an dem Anlass. Verbesserungspotential für ein nächstes Jahr haben wir diskutiert und festgehalten [[Retro baselhack 2017]].
 
 #### Die Projekte
 
