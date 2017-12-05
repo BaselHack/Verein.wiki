@@ -6,7 +6,7 @@
    Wer noch nicht gezahlt hat bitte den Franken mitbringen.
 1) Wahl der Stimmzähler
 1) Genehmigung des Protokolls der letzten Mitgliederversammlung
-1) Genehmigung des [Jahresberichts](#Jahresbericht) des Vorstands
+1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
 1) Genehmigung der Jahresrechnung 2017
     1) pevents
     1) event
