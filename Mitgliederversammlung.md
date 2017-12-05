@@ -47,6 +47,8 @@ Die Vorbereitungen begannen am Donnerstagnachmittag mit dem Einrichten der Aula 
 
 <img src="https://github.com/BaselHack/verein/blob/gh-pages/images/jahresbericht/20171028_Hacking.jpg" alt="Die Teams fleissig am werk" width="40%" height="40%" hspace="10px">
 
+Mehr eindrücke auf [Facebook](https://www.facebook.com/BaselHackathon/) und [Twitter](https://twitter.com/BaselHack)
+
 Wir haben viel positives Feedback erhalten, sowohl die Teilnehmer als auch wir Organisatoren hatten Freude an dem Anlass. Verbesserungspotential für ein nächstes Jahr haben wir diskutiert und festgehalten [[Retro baselhack 2017]].
 
 #### Die Projekte
