@@ -1,10 +1,7 @@
 moved Traktanden of Mitgliederversammlung to [[Mitgliederversammlung]]
 
-# Retro Hack 17
-
-TBD : wer hat Photos gemacht ?
-
 # Protokolle
+* [2017.11.14](#20171114-retro)
 * [2017.10.23](#20171023)
 * [2017.10.16](#20171016)
 * [2017.10.09](#20171009)
@@ -23,6 +20,9 @@ TBD : wer hat Photos gemacht ?
 * [2017.04.24](#20170424)
 * [2017.03.13](#20170313)
 * [2017.02.06](#20170206)
+
+# 2017.11.14 Retro
+see [[Retro baselhack 2017]]
 
 # 2017.10.23
 *    sponsors will be interviewed while the jury decides
