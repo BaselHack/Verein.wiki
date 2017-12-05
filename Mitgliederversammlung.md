@@ -21,7 +21,7 @@
 1) Festsetzung des Mitgliedsbeitrages
     1) Antrag: Aufhebung des Miegliederbeitrags für Privatpersonen TBD, Matthias Dokumentieren warum
 
-## Jahresbericht (in Arbeit)
+## Jahresbericht
 Ihm Rahmen unserer Vereinsaktivität haben wir 2017 den BaselHack und zwei vorgelagerte Veranstaltungen organisiert und durchgeführt.
 
 ### Announcing «BaselHack» bei Webilea (14. Juni 2017)
