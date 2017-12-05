@@ -34,7 +34,7 @@ Der Pre-Event fand eine Woche vor dem BaselHack in den Räumlichkeiten von Fluxd
 
 ### BaselHack (28./29. Oktober 2017)
 
-Die Vorbereitungen begannen am Donnerstagnachmittag mit dem Einrichten der Aula an der HGK Dreispitz. <Foto hier>. Am Samstagmorgen trafen wir noch die letzten Vorbereitungen, die ersten Teilnehmer eintrafen. Um 9Uhr haben wir gestartet und sind nach Begrüssung und Informationsblock direkt zu den Pitches übergegangen. Die 55 Teilnehmer haben 14 Projektideen gepitcht, davon wurden 10 dann auch tatsächlich umgesetzt. Nachdem sich die Gruppen gebildet hatten, haben die Teams gestartet. Wir vom Organisationsteam haben sie unterstützt mit Coaching und Mahlzeiten. Die Teams haben die Zeit bis Sonntag um 16Uhr gut genutzt und wir konnten beeindruckende Schlusspräsentationen der Projekte sehen. Die Jury kürte drei Gewinnerteams. Bei dem anschliessenden Apéro liessen wir den Anlass ausklingen.
+Die Vorbereitungen begannen am Donnerstagnachmittag mit dem Einrichten der Aula an der HGK Dreispitz. <Foto hier>. Am Samstagmorgen trafen wir noch die letzten Vorbereitungen, bevor die ersten Teilnehmer eintrafen. Um 9Uhr haben wir gestartet und sind nach Begrüssung und Informationsblock direkt zu den Pitches übergegangen. Die 55 Teilnehmer haben 14 Projektideen gepitcht, davon wurden 10 dann auch tatsächlich umgesetzt. Nachdem sich die Gruppen gebildet hatten, haben die Teams gestartet. Wir vom Organisationsteam haben sie unterstützt mit Coaching und Mahlzeiten. Die Teams haben die Zeit bis Sonntag um 16Uhr gut genutzt und wir konnten beeindruckende Schlusspräsentationen der Projekte sehen. Die Jury kürte drei Gewinnerteams. Bei dem anschliessenden Apéro liessen wir den Anlass ausklingen.
 
 Wir haben viel positives Feedback erhalten, sowohl die Teilnehmer als auch wir Organisatoren hatten Freude an dem Anlass. Verbesserungspotential für ein nächstes Jahr haben wir diskutiert und festgehalten.
 
@@ -42,49 +42,60 @@ Wir haben viel positives Feedback erhalten, sowohl die Teilnehmer als auch wir O
 
 ##### Traffic Squad 
 Robin Freyburger : Gaël Tugler : Vincent Perrin : Carlo Field : Vivienne Mayer
-Das Team verwendete Radardaten des Kantons Baselstadt, um eine Karte zu erstellen, auf der die Gefahr von rasenden Autos angezeigt wird. Eine nützliche Anwendung, wenn man sich in die Lage von Eltern versetzt, die einen sicheren Schulweg für ihre Kinder suchen. Die Webseite ist nun fertig, obwohl dafür 16 Millionen Dateneinträge verarbeitet werden mussten (was mehrere Stunden dauerte) und das Team den Verlust eines Frontend Entwickler überwinden musste.
+
+Das Team verwendete Radardaten des Kantons Baselstadt, um eine Karte zu erstellen, auf der die Gefahr von rasenden Autos angezeigt wird. Eine nützliche Anwendung, wenn man sich in die Lage von Eltern versetzt, die einen sicheren Schulweg für ihre Kinder suchen. Die Webseite ist nun fertig, obwohl dafür 16 Millionen Dateneinträge verarbeitet werden mussten (was mehrere Stunden dauerte) und das Team den Verlust eines Frontend Entwickler verkraften musste.
 
 ##### Beervelopers
 Difan Lin : Tobias Würsch : Biraveenmaks Ponnu : Björn Pfoster : Simon Drabert
-Das Team visualisierte den Bierverbrauch von einem Zapfhahn, der durch Adobe zur Verfügung gestellt wurde. Die Anforderung war, eine einfach zu bedienende App zu erstellen. Eine graphische Darstellung des eigenen Bierkonsums zu sehen wäre eine spannende Erfahrung z.B. am nächsten Basler Biermarkt.
+
+Das Team visualisierte den Bierverbrauch von einem Zapfhahn, der durch Adobe zur Verfügung gestellt wurde. Die Anforderung war, eine einfach zu bedienende App zu erstellen. Eine graphische Darstellung des eigenen Bierkonsums zu sehen ist eine spannende Erfahrung.
 
 #### Blink
 Tina Crameri: Ankit Bharthan: Nicolas Barbé: Victor Parmar : Célia Bel
+
 Blink hat zum Ziel, Personen mit Einschränkungen zu verbinden mit Freiwilligen, die kurzfristig Mitfahrgelegenheiten anbieten. Dies überbrückt die Lücke zu den offiziellen Fahrangeboten, die drei Tage im voraus gebucht werden müssen. Die Idee für die App kam von einer Stiftung im Kanton Solothurn und  die App wird dort bald live gehen.
 
 ##### PubTransViz
 Alexander Timmermans : David Barrat : Dominik Stankowski
-Die Verbindungen zwischen Adressen in Basel zu visialisieren - ein nützliches Hilfsmittel wenn man von einem zu mehreren anderen Orten reisen muss.
+
+Die Verbindungen zwischen Standorten in Basel zu visialisieren - ein nützliches Hilfsmittel wenn man von einem zu mehreren anderen Orten reisen muss.
 Die Applikation ist hilfreich für Stadtplaner um zu sehen, wie eine neue Bus- oder Tramlinie die Verbindungen in Basel verändern wird. Sie hilft auch dabei, neue Standorte zu finden, die gewisse Bedingungen bezüglich Erreichbarkeit erfüllen müssen. Das Produktkonzept wurde aufgrund von Daten von opendata.Swiss und BVB erstellt.
 
 ##### Smart Contacts
 Alexander Boll : Sebastian Fix : Oliver Reist : Thiago Perrini : Richard Strnad : Thomas Baer
-Fehlende Kontaktdaten auf dem Smartphone oder in der Datenbank von Firmen und Organisatoren mag niemand. Diese App ermöglicht es, seine eigenen Adressdaten  innerhalb weniger Sekunden zu aktualisieren und seinem Netzwerk zur Verfügung zu stellen. Die Gruppe hat Design Thinking verwendet und hat mit dem Prototyping erst begonnen, als alle Rahmenbedingungen klar waren.
+
+Fehlende Kontaktdaten auf dem Smartphone oder in der Datenbank von Firmen und Organisatoren ist ein weitverbreitetes Problem. Diese App ermöglicht es, seine eigenen Adressdaten  innerhalb weniger Sekunden zu aktualisieren und seinem Netzwerk zur Verfügung zu stellen. Die Gruppe hat Design Thinking verwendet und hat mit dem Prototyping erst begonnen, als alle Rahmenbedingungen klar waren.
 
 ##### Illumina
 Anders Bott : Nuno Soares
-Die Idee entstand beim Kochen: Das Licht rein mit Gesten steuern können und somit nichts durch Anfassen dreckig machen. Licht soll nicht nur an- und abgeschaltet werden können sondern auch die Helligkeit soll verstellt werden können. Diese Projektidee unterscheidet sich von allen anderen weil sie aus Hardware besteht und tatsächlich angefasst werden kann. Ihr Anwendungsfeld ist im Bereich Home Automation, aber auch an öffentlichen Orten und speziell in Situationen, wo das Berühren von Schaltern nicht erlaubt ist.
+
+Die Idee entstand beim Kochen: Das Licht rein mit Gesten steuern zu können und somit nichts durch Anfassen dreckig machen. Licht soll nicht nur an- und abgeschaltet werden können sondern auch die Helligkeit soll verändert werden können. Diese Projektidee unterscheidet sich von allen anderen weil sie aus Hardware besteht und tatsächlich angefasst werden kann. Ihr Anwendungsfeld ist im Bereich Home Automation, aber auch an öffentlichen Orten und speziell in Situationen, wo das Berühren von Schaltern nicht erlaubt ist.
 
 ##### Clockchain
 Dietrich Rordorf : Roland Brand : Priska Burkard : Clemens Bachmair
-Tausche geleistete Arbeit gegen Zeitgutschriften - Rettung für das Schweizer Altersvorsorgesystem. Es kann auch als die Zeitbörse bezeichnet werden. Die Schlusspräsentation hat gezeigt, wie einfach Transaktionen mithilfe von Blockchain zwischen zwei Parateien abgewickelt werden können.
+
+Tausche geleistete Arbeit gegen Zeitgutschriften - die Rettung für das Schweizer Altersvorsorgesystem. Es kann auch als die Zeitbörse bezeichnet werden. Die Schlusspräsentation hat gezeigt, wie einfach Transaktionen mithilfe von Blockchain zwischen zwei Parteien abgewickelt werden können.
 
 ##### Whitchway
 Matthias Cullmann : David Zimmerli : Joel Zimmerli : Christian Hauck
+
 Eine einfache Frage aus dem Alltag: auf welchem Weg komme ich am schnellsten von der Arbeit nach Hause? Diese App hilft dir, dich sofort zwischen zwei Trams zu entscheiden. Dazu verwendet sie Realtime Daten von der SBB und BVB.
 
 ##### Visual Fish
 Christopher Zimmermann : Jen Stehlik : Alen Klaric : Michael Mell : Dirk Dresch
+
 Es begann mit der Frage, wie Inhalte automatisiert visualisiert werden können. Das Projekt visualisiert einen Chat. Der Markt für solche Anwendungen ist grösser als man sich das vorstellt: visualisierte Konferenzen, innovative Veranstaltungsformate oder reine Unterhaltung.
 
 ##### Basel Inside
 Fabrizio Parrillo : Quentin Garnier : Galia Shai : Nicolas Mauchle : Denis Augsburger : Denise Baumann
-Visualisierung von verschiedenen Opendataquellen, damit diese au unterhaltsame Art durchsucht werden können.
+
+Visualisierung von verschiedenen Opendataquellen, damit diese auf unterhaltsame Art durchsucht werden können.
 Die Einwohner von Basel sollten Zugang zu diesen Daten haben. Diese auf eine interaktive Art durchsuchen zu können ist für alle Stakeholder wichtig.
 
 ##### My side effect
 Philip Pisa : Misgana Negassi : Moritz Freidank : Moritz Rocholl : Tomas Jezek : Abhimanyu Verma : Felix Karg : Monica Ticlla-Ccenhua : Maximilian Roth : Pranika Singh
-Eine Webapplikation und App, die es ermöglicht die riesige Datenbank über Nebenwirkungen von Medikamenten zu durchsuchen, angepasst auf die persönlichen Umstände. So kann jeder entscheiden, welche Nebenwirkungen er lieber in Kauf nimmt. Auch für Ärzte ist diese Anwendung hilfreich.
+
+Eine Webapplikation und App, die es ermöglicht die riesige Datenbank über Nebenwirkungen von Medikamenten zu durchsuchen und auf die persönlichen Umstände anzupassen. So kann jeder entscheiden, welche Nebenwirkungen er lieber in Kauf nimmt. Auch für Ärzte ist diese Anwendung hilfreich.
  
 
 ## Protokoll
