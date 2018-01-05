@@ -12,3 +12,11 @@
 * Agile Breakfast Basel
 * FHNW Informatik Basel
 * Rolf Schaub Lehrlinge für Informatik
+* Swiss made Software
+* Züri Hack
+* Bern Hack
+* Baloise Hack
+* Lausanne Hack, EPFL Hack?
+* Eth Hack?
+* CERN Hack
+
