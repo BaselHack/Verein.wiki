@@ -8,7 +8,7 @@
 * Basel.js
 * Angular Meetup
 * Reinventing Organisation Meetup Basel
-* Reinventing Org Basel
+* ResponsiveOrg Basel Basel
 * Agile Breakfast Basel
 * FHNW Informatik Basel
 * Rolf Schaub Lehrlinge für Informatik
