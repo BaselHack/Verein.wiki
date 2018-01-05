@@ -28,3 +28,4 @@
 * Women++, https://www.meetup.com/de-DE/womenplusplus/ - Jutta Jerlich - Email ergänzen --> Zürich??
 * Startup Wednesday Basel, https://www.meetup.com/de-DE/Startup-Wednesday-Basel - Jutta Jerlich - Email ergänzen 
 * “France voisine” --> Thomas Benzikofer, was ist dies?? bitte ergänzen
+* Women in Digital Basel, https://www.meetup.com/de-DE/Women-in-Digital-Basel/ - Jutta Jerlich - Email ergänzen 
