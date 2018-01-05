@@ -23,3 +23,4 @@
 * Reinventing Organisation Meetup Basel
 * ResponsiveOrg Basel Basel
 * FuckUp Nights Basel, xxx - Jutta Jerlich - Email ergänzen
+* HUB Basel, https://www.meetup.com/de-DE/Hubbasel - Jutta Jerlich - Email ergänzen 
