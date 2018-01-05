@@ -5,7 +5,7 @@
 * Webilea
 * Javascript Meetup Basel
 * Basel.js
-* Angular Meetup
+* Angular Meetup, https://www.meetup.com/Angular-Basel/ - sge@bluesky-it.ch
 * FHNW Informatik Basel
 * Rolf Schaub Lehrlinge für Informatik
 * Züri Hack
