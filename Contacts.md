@@ -32,5 +32,5 @@
 
 # Consulting Firmen
 * Venturelab (Consulting für Jungunternehmen philip.hassler@venturelab.ch, stefan.steiner@venturelab.ch )
-
+* "Computational-Methods-for-Research-Community" mailing, Nick Kelley - Christoph, bitte hier noch die Email angeben
 
