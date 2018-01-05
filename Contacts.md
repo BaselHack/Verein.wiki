@@ -24,3 +24,6 @@
 * ResponsiveOrg Basel Basel
 * FuckUp Nights Basel, xxx - Jutta Jerlich - Email ergänzen
 * HUB Basel, https://www.meetup.com/de-DE/Hubbasel - Jutta Jerlich - Email ergänzen 
+* Women++, https://www.meetup.com/de-DE/womenplusplus/ - Jutta Jerlich - Email ergänzen --> Zürich??
+* Startup Wednesday Basel, https://www.meetup.com/de-DE/Startup-Wednesday-Basel - Jutta Jerlich - Email ergänzen 
+* “France voisine” --> Thomas Benzikofer, was ist dies?? bitte ergänzen
