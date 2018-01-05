@@ -14,7 +14,8 @@
 * Lausanne Hack, EPFL Hack?
 * Eth Hack?
 * CERN Hack
-* IoT Basel, https://www.meetup.com/de-DE/IoT-Basel/ - Lukas Haas, wer hat kontakt?
+* IoT Basel, https://www.meetup.com/de-DE/IoT-Basel/ - Lukas Haas, wer hat Kontakt?
+* bc2_geeks@maillist.unibas.ch, Kontakt von Thomas Benzikofer
 
 # Other Contacts
 * BaselArea.swiss, https://www.baselarea.swiss/de/baselarea-swiss/ueber-baselarea-swiss/Geschaeftsleitung.html - thomas.brenzikofer@baselarea.swiss
