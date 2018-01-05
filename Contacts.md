@@ -22,3 +22,4 @@
 * Swiss made Software
 * Reinventing Organisation Meetup Basel
 * ResponsiveOrg Basel Basel
+* FuckUp Nights Basel, xxx - Jutta Jerlich - Email ergänzen
