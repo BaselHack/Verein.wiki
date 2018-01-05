@@ -1,3 +1,4 @@
+# Development Relevant Contacts 
 * Java User Group Schweiz, www.jug.ch - dominik.berger@jug.ch 
 * Basel One, www.baselone.ch - dominik@baselone.ch
 * Hackergarden - 
@@ -19,4 +20,6 @@
 * Lausanne Hack, EPFL Hack?
 * Eth Hack?
 * CERN Hack
+
+# Other Contacts
 
