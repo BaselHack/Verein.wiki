@@ -7,16 +7,9 @@
 1) Wahl der Stimmzähler
 1) Genehmigung des Protokolls der letzten Mitgliederversammlung
 1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
-1) Genehmigung der Jahresrechnung 2017
-    1) pre-events
-    1) event
-        1) catering
-        1) miete
-        1) technik
-        1) material
-    1) communication (webd design, hosting)
+1) [Jahresbericht Finanzen](https://drive.google.com/drive/u/0/folders/0BwYmOJdMXmpidWgycWdLQ1RCbUU) und Genehmigung der [Jahresrechnung 2017](https://docs.google.com/spreadsheets/d/1U1-yJ9nfRmAeAnmu7sRTxoIwlp5xU3DgEaZrFHNmQdg)
 1) Entlastung des Vorstandes
-1) Genehmigung des Jahresbudgets 2018 
+1) Genehmigung des [Jahresbudgets 2018](https://docs.google.com/spreadsheets/d/15YWRdXOPJfQYrqqyruk_BJRd91SQ4gyrAz1ssDzL9ZM) 
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
     1) Antrag: Aufhebung des Miegliederbeitrags für Privatpersonen TBD, Matthias Dokumentieren warum
