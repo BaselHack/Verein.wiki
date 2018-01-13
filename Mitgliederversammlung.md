@@ -12,7 +12,7 @@
 1) Genehmigung des [Jahresbudgets 2018](https://docs.google.com/spreadsheets/d/15YWRdXOPJfQYrqqyruk_BJRd91SQ4gyrAz1ssDzL9ZM) 
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
-    1) Antrag: Aufhebung des Miegliederbeitrags für Privatpersonen TBD, Matthias Dokumentieren warum
+    1) Antrag: [Aufhebung des Miegliederbeitrags](https://github.com/BaselHack/verein/wiki/Begr%C3%BCndung-Aufhebung-des-Miegliederbeitrags)
 
 ## Jahresbericht
 Ihm Rahmen unserer Vereinsaktivität haben wir 2017 den BaselHack und zwei vorgelagerte Veranstaltungen organisiert und durchgeführt.
