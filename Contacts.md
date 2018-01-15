@@ -6,6 +6,7 @@
 * Javascript Meetup Basel
 * Basel.js
 * Angular Meetup, https://www.meetup.com/Angular-Basel/ - sge@bluesky-it.ch
+* Basel Computational Methods for Research Community [Meetup](https://www.meetup.com/Basel-Computational-Methods-for-Research-Community-BCMRC) - elizaveta.p.semenova@gmail.com
 * FHNW Informatik Basel
 * Rolf Schaub Lehrlinge für Informatik
 * Züri Hack
@@ -34,5 +35,4 @@
 
 # Consulting Firmen
 * Venturelab (Consulting für Jungunternehmen philip.hassler@venturelab.ch, stefan.steiner@venturelab.ch )
-* "Computational-Methods-for-Research-Community" mailing, Nick Kelley - Christoph, bitte hier noch die Email angeben
 
