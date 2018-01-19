@@ -13,3 +13,10 @@ Food Hack?
 All year? https://fintech-games.com/ - possible partner ship
 
 http://www.f10.ch/
+
+## Events in Basel
+- Basler school holidays summer 30.06. - 11.08.2018
+- Basler school holidays autumn 29.09. - 13.10.2018
+- Swiss Indoors 20.10. - 28.10.2018
+- Herbstmesse Basel (Basel fair) 27.10. - 11.11.2018
+- Basler school holidays xmas / new year 22.12.2018 - 05.01.2019
