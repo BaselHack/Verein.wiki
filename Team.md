@@ -35,14 +35,15 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 
 ***
 # Groups
-The event is getting closer and for more efficient working, we assigned responsibilities. Anyone is free to join more groups.
+As defined at the GV, please enter your names where you want to contribute in 2018.
 
 | Group | Tasks | Member | E-Mail |
 |-------|-------|--------|--------|
-| Event management | Catering, Registration, Communication, Location | Marina, Oliver F., Thomas, Nely, Lisa, Michel | event@baselhack.ch |
-| Finance and Sponsoring | | Matthias, Thomas, Jonas, Jutta, Steffi | (sponsoring@baselhack.ch, will reach some but not all team members) |
-| Awards, Jury, Coaches | | Andres, Christoph, Sebastian, Arinnjay G, Jutta | jury-admin@baselhack.ch |
-| Technical Support, Infrastructure | Network, Tool to track | Sebastian, Oliver F., Andres, Marina, Christian, Arinnjay G | support@baselhack.ch |
+| Event management | Catering, Registration, Communication, Location, technical stuff at location| Oliver F.| event@baselhack.ch |
+| Finance| | Dario|  |
+| THE EVENT - Awards, Jury, Coaches, Data, Technical Support | | Vivienne | jury-admin@baselhack.ch |
+| Communications | Website, Social Media, Public Relations, Texting| Sebastian | support@baselhack.ch |
+| Sponsoring | | Jonas| sponsoring@baselhack.ch |
 
 ***
 
