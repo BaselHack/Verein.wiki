@@ -5,6 +5,8 @@ Which other event are relevant for BaselHack?
 
 Food Hack?
 
+[Climathon](https://climathon.climate-kic.org/) on 26th October - Organisation team of Impact Hub Basel very open to cooperate with us. 
+
 
 [Open Cultural Data Hackathon](http://make.opendata.ch/wiki/event:2017-09) - will there be a 2018 edition?
 
