@@ -44,7 +44,8 @@ As defined at the GV, please enter your names where you want to contribute in 20
 | THE EVENT | Awards, Jury, Coaches, Data, Technical Support | Vivienne, Andres | (jury-admin@baselhack.ch)* |
 | Communications | Website, Social Media, Public Relations, Texting| Sebastian, Christian Hauck | (support@baselhack.ch)* |
 | Sponsoring | | Jonas| (sponsoring@baselhack.ch)* |
-* E-Mails are not yet updated, will be done after Kick-Off meeting
+
+(*) E-Mails are not yet updated, will be done after Kick-Off meeting
 
 ***
 
