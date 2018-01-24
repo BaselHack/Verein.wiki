@@ -1,7 +1,6 @@
-Time: 16:00 - 18:30
-Location: we are meeting at FHNW (Peter Merian Haus 86, Basel).
-The room number is 5.02 and will also be announced at the monitor in the entrance hall.
+**BASEL HACK VISION**
 
-We prepared a few tasks for you, you don’t have to prepare anything except the answer to the following two questions:
-- What is your motivation to be part of the BaselHack organisation team?
-- What skills can and do you actually want to bring in?
+“BaselHack is more than a Hackathon –  we connect people, take fun seriously and grow open innovation” 
+
+**And more results**
+
