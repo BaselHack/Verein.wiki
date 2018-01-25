@@ -4,5 +4,5 @@
 
 **More results**
 
-[Strategy_Workshop_Results.pptx](/attachments/Strategy_Workshop_Results.pptx)
+[Strategy_Workshop_Results.pptx](../attachments/Strategy_Workshop_Results.pptx)
 
