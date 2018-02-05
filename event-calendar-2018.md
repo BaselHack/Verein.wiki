@@ -10,6 +10,9 @@ Food Hack?
 
 [Open Cultural Data Hackathon](http://make.opendata.ch/wiki/event:2017-09) - will there be a 2018 edition?
 
+Hack Zurich 14-16th September
+
+
 ## Other events / organizations of interest
 
 All year? https://fintech-games.com/ - possible partner ship
