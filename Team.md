@@ -39,13 +39,15 @@ As defined at the GV, please enter your names where you want to contribute in 20
 
 | Group | Tasks | Member | E-Mail |
 |-------|-------|--------|--------|
-| Event management | Catering, Registration, Communication, Location, technical stuff at location| Oliver F., Christian Hauck| (event@baselhack.ch)* |
-| Finance| | Dario|  |
-| THE EVENT | Awards, Jury, Coaches, Data, Technical Support | Vivienne, Andres, Dominik, Christoph | (jury-admin@baselhack.ch)* |
-| Communications | Website, Social Media, Public Relations, Texting| Sebastian, Christian Hauck, Arinnjay Gautam| (support@baselhack.ch)* |
-| Sponsoring | | Jonas| (sponsoring@baselhack.ch)* |
+| Event management | Catering, Registration, Communication, Location, technical stuff at location| Oliver F., Christian Hauck, Marina | (organisation@baselhack.ch)* |
+| Finance| | Dario, Oliver R., (Matthias)| coins@baselhack.ch |
+| THE EVENT | Awards, Jury, Coaches, Data, Technical Support | Vivienne, Andres, Dominik, Christoph, Michel | (event@baselhack.ch)* |
+| Communications | Website, Social Media, Public Relations, Texting| Sebastian, Christian Hauck, Arinnjay Gautam, Jutta, Nely | (contact@baselhack.ch)* |
+| Sponsoring | | Jonas, Stephan, Jutta | (sponsoring@baselhack.ch)* |
 
 (*) E-Mails are not yet updated, will be done after Kick-Off meeting
+
+If any team needs addtional temporary support, please call for help --> team@baselhack.ch
 
 ***
 
