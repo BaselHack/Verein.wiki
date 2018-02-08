@@ -4,7 +4,7 @@
 | Christoph Schmid | Christoph-D.Schmid@swissonline.ch |  [schmidchr](https://github.com/schmidchr) | 2017.08.17 |  |
 | Dario Todaro | dario.todaro@bluesky-it.ch | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Finanzen |
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 | |
-| Jonas Jatsch | jonas.jatsch@baloise.ch | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | |
+| Jonas Jatsch | jonas.jatsch@baloise.ch | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | Sponsoring |
 | Jutta Jerlich | jutta.jerlich@gmail.com |  [jjerlich](https://github.com/jjerlich) | 2017.07.06 | |
 | Marina Morawietz | marina.morawietz@fhnw.ch | [mabrimo](https://github.com/mabrimo) | 2017.07.08 | |
 | Martin Christen | martin.christen@fhnw.ch | [martinchristen](https://github.com/martinchristen) | 2017.06.16 |   |
