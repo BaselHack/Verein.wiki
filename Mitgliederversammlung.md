@@ -148,3 +148,5 @@ Diverse Thema
 - Als Sprache festgelegt wird für Vereinsangelegenheiten Deutsch, für externe Kommunikation sowie Veransaltungen Englisch
 
 Es wird ein Kick-Off Meeting für BaselHack 2018 geben: Matthias Cullmann lädt zum Doodle ein.
+
+[Anwesenheitsliste](attachments/VV_20180118_Praesenzliste.pdf)
