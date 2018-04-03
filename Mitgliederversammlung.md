@@ -105,3 +105,46 @@ Eine Webapplikation und App, die es ermöglicht die riesige Datenbank über Nebe
  
 
 ## Protokoll
+
+Das Protokoll führt Thomas Brenzikofer
+Als Stimmenzähler wird Sebastian Fix gewählt, einstimmig.
+
+Dario Todaro wird als Neumitglied aufgenommen.
+
+Es wird eine Präsenzliste erstellt, die Vereinsversammlung ist beschlussfähig.
+
+Protokoll der vergangenen Vereinsversammlung vom XX: wird genehmigt, einstimmig.
+
+Der Jahresbericht wird genehmigt, einstimmig.
+
+Matthias Cullmann legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, einstimmig.
+
+Vorstand wird entlastet, 12 dafür, 3 Enthaltungen 
+
+Budget 2018  
+- Diskussion, Budget wird als eher konservativ befunden.
+- Beschluss: Budget wird genehmigt, einstimmig, es soll aber unter dem Jahr sobald abgepasst werden, sobald Einnahmensituation geklärt ist.
+
+Wahl Vorstand
+- Folgende Ressorts werden gebildet: Kommunikation, Eventmanagement, Finanzen, Sponsoring, Hackaton (Prozesse, Award, Jury & Coaches), Aktuar, Präsidium, Aktuar
+- Jedes Ressort soll von einem Vorstandsmitglied geleitet werden
+- In den Vorstand gewählt und mit der Leitung des jeweiligen Ressorts betraut werden:
+	- Matthias Cullmann, einstimmig, Präsidium
+	- Sebastien Fix, einstimmig, Kommunikation
+	- Oliver Fritsch, einstimmig, Eventmanagement
+	- Dario Todaro, einstimmig, Finanzen
+	- Vivienne Mayer, einstimmig, Hackaton
+	- Jonas Jatsch, einstimmig, Sponsoring
+	- Thomas Brenzikofer, einstimmig, Aktuar
+
+Mitgliederbeitrag
+- Thema Beschlussfähigkeit muss statutarisch neu festgelegt werden, Vorschlag für nächste Vereinsversammlung
+- Beschluss Beitrag wird abgeschafft, einstimmig
+
+Diverse Thema
+- Fusion mit BaselOne, frühestens auf 2019
+- Partnerschaften mit anderen Hackatons sind anzustreben
+- Hackaton als Dienstleistung für Firmen als neues Angebot zu prüfen
+- Als Sprache festgelegt wird für Vereinsangelegenheiten Deutsch, für externe Kommunikation sowie Veransaltungen Englisch
+
+Es wird ein Kick-Off Meeting für BaselHack 2018 geben: Matthias Cullmann lädt zum Doodle ein.
