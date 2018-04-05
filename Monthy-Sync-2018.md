@@ -1,5 +1,23 @@
 # 05.04.
 
+## Beschluss
+
+**Budget**
+* Für Domain & Webhosting -> 100.-CHF
+* Für Filehosting -> 100.- CHF
+* Für externe Kommunikation -> 5000.- CHF
+
+**Design-Vorlage**
+* https://webpixels.github.io/boomerang-ui-kit/
+
+**Sitzung mit externer Kommunikation**
+* Konzept / Leistung / Rechnungsstellung
+
+**Event-Location**
+* Entscheid über die Location folgt via E-Mail, nach der Offerte von Marina (06.04.2018)
+
+
+## Traktanden
 1. Who writes the minutes?
 1. [Board](https://waffle.io/BaselHack/verein)
 1. Important topics / decisions
@@ -9,10 +27,10 @@
   * Kostenvorschlag E-Mail
   * Kostenvorschlag OwnCloud
 
+### Teilnehmer
 
-## Minutes
+Thomas, Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver
 
-Attendees ...
 
 # 08.03.
 1. [Board](https://waffle.io/BaselHack/verein)
