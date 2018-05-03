@@ -1,3 +1,24 @@
+# 03.05.
+
+## Beschluss
+
+...
+
+## Traktanden
+1. Who writes the minutes?
+1. [Board](https://waffle.io/BaselHack/verein)
+1. Important topics / decisions
+  * Stand Datum / Location
+  * Stand Sponsoring
+  * Stand Webseite
+
+
+### Teilnehmer
+
+Anwesend : Thomas, Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver
+Abwesend : 
+
+
 # 05.04.
 
 ## Beschluss
@@ -36,7 +57,3 @@ Thomas, Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver
 1. [Board](https://waffle.io/BaselHack/verein)
 1. Important topics / decisions
   * Mandate Jutta for communication
-
-## Minutes
-
-Attendees ...
