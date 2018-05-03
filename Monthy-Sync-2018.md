@@ -1,8 +1,25 @@
+# 03.06.
+
+## Beschluss
+
+
+## Traktanden
+1. Who writes the minutes?
+1. [Board](https://waffle.io/BaselHack/verein)
+1. Important topics / decisions
+  * ICT Event 26.06. Future Trends of Software Engineering
+
+
+### Teilnehmer
+
+Anwesend : Thomas, Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver
+Abwesend : 
+
 # 03.05.
 
 ## Beschluss
 
-...
+Der BaselHack 2018 findet am 24 / 25 November an der FHNW Dreispitz statt.
 
 ## Traktanden
 1. Who writes the minutes?
