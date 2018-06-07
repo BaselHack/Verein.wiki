@@ -1,3 +1,23 @@
+# next meeting
+
+## Beschluss
+
+
+## Traktanden
+1. Who writes the minutes?
+1. [Board](https://waffle.io/BaselHack/verein)
+1. Important topics / decisions
+  * ICT Event 26.06. Future Trends of Software Engineering
+  * Event registration 
+
+
+### Teilnehmer
+
+Anwesend : Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver
+
+Abwesend : Thomas,
+
+
 # 07.06.
 
 ## Beschluss
@@ -8,12 +28,20 @@
 1. [Board](https://waffle.io/BaselHack/verein)
 1. Important topics / decisions
   * ICT Event 26.06. Future Trends of Software Engineering
+  ** inform members
+  ** Jonas represents BaselHack
+  * Event registration
+  * website
+  * sponsoring 
+  * grill party
+  * jury
 
 
 ### Teilnehmer
 
-Anwesend : Thomas, Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver
-Abwesend : 
+Anwesend : Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver
+
+Abwesend : Thomas,
 
 # 03.05.
 
