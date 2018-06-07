@@ -1,7 +1,7 @@
 # next meeting
 
 ## Beschluss
-
+https://github.com/BaselHack/verein/issues/136 einstimmig angenommen
 
 ## Traktanden
 1. Who writes the minutes?
