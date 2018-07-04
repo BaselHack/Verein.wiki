@@ -5,7 +5,7 @@ Which other event are relevant for BaselHack?
 
 <br>
 Open Food Data meets Smart Kitchen Hackdays
-[https://food.opendata.ch/#hackdays](https://food.opendata.ch/#hackdays)
+[Open Food Hack](https://food.opendata.ch/#hackdays)
 
 7th - 9th of September in Zug 
 
