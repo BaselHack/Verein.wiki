@@ -2,16 +2,19 @@ Which other event are relevant for BaselHack?
 ## Possible partnerships / avoid date conflicts.
 
 **Oct 17 / 18**  - http://baselone.ch/ 
-
+<br>
 Open Food Data meets Smart Kitchen Hackdays
+<br>
 [https://food.opendata.ch/#hackdays](https://food.opendata.ch/#hackdays)
+<br>
 7th - 9th of September in Zug 
 
 [Climathon](https://climathon.climate-kic.org/) on 26th October - Organisation team of Impact Hub Basel very open to cooperate with us. 
 
 
 [Open Cultural Data Hackathon](http://make.opendata.ch/wiki/event:2018-10)
-6-28 October 2018 at the Swiss National Museum in Zurich 
+26-28 October 2018 at the Swiss National Museum in Zurich 
+https://www.eventbrite.co.uk/e/swiss-open-cultural-data-hackathon-2018-registration-46606413036
 
 Hack Zurich 14-16th September
 
