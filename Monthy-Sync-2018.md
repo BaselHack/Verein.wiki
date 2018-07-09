@@ -1,5 +1,15 @@
 # next meeting
 
+Agenda:
+
+Proposal: Special FuckUp Nights Basel - Software Development Failures
+          *was man schon immer versucht hat und nie geklappt hat 
+Zwei Termine stehen zur Auswahl (Location: Launchlabs)
+- August 23.8.2018 
+- September 22.9.2018
+
+
+
 ## Beschluss
 https://github.com/BaselHack/verein/issues/136 einstimmig angenommen
 
