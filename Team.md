@@ -47,7 +47,7 @@ As defined at the GV, please enter your names where you want to contribute in 20
 
 (*) E-Mails are not yet updated, will be done after Kick-Off meeting
 
-If any team needs addtional temporary support, please call for help --> team@baselhack.ch
+If any team needs addtional temporary support, please call for help --> info@baselhack.ch
 
 ***
 
