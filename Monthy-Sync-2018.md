@@ -10,6 +10,34 @@ Zwei Termine stehen zur Auswahl (Location: Launchlabs)
 - 11.10.2018
 
 
+## Beschluss
+...
+
+## Traktanden
+1. Who writes the minutes?
+1. [Board](https://waffle.io/BaselHack/verein)
+1. Important topics / decisions
+  * ..  
+  * ..
+
+### Teilnehmer
+
+Anwesend : Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver, Thomas
+
+Abwesend : 
+
+# 05.07. 2018
+
+Agenda:
+
+Proposal: Special FuckUp Nights Basel - Software Development Failures
+          *was man schon immer versucht hat und nie geklappt hat*
+ 
+Zwei Termine stehen zur Auswahl (Location: Launchlabs)
+- 23.8.2018 
+- 11.10.2018
+
+
 
 ## Beschluss
 https://github.com/BaselHack/verein/issues/136 einstimmig angenommen
