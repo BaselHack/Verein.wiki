@@ -12,6 +12,9 @@
   * Zwei Termine stehen zur Auswahl (Location: Launchlabs)
     *  23.8.2018 
     * 11.10.2018
+2. Sponsoring
+3. Cooperation with Powercoders / Pre-Workshop with letsboot
+
 
 ### Teilnehmer
 
