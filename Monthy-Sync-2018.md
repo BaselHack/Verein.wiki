@@ -1,15 +1,5 @@
 # 06. 08. 2018
 
-Agenda:
-
-Proposal: Special FuckUp Nights Basel - Software Development Failures
-          *was man schon immer versucht hat und nie geklappt hat*
- 
-Zwei Termine stehen zur Auswahl (Location: Launchlabs)
-- 23.8.2018 
-- 11.10.2018
-
-
 ## Beschluss
 ...
 
@@ -18,7 +8,10 @@ Zwei Termine stehen zur Auswahl (Location: Launchlabs)
 1. [Board](https://waffle.io/BaselHack/verein)
 1. Important topics / decisions
   * Offerte Catering Migros
-  * ..
+  * Proposal: Special FuckUp Nights Basel - Software Development *was man schon immer versucht hat und nie geklappt hat*
+  * Zwei Termine stehen zur Auswahl (Location: Launchlabs)
+    *  23.8.2018 
+    * 11.10.2018
 
 ### Teilnehmer
 
@@ -27,17 +20,6 @@ Anwesend : Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver, Thomas
 Abwesend : 
 
 # 05.07. 2018
-
-Agenda:
-
-Proposal: Special FuckUp Nights Basel - Software Development Failures
-          *was man schon immer versucht hat und nie geklappt hat*
- 
-Zwei Termine stehen zur Auswahl (Location: Launchlabs)
-- 23.8.2018 
-- 11.10.2018
-
-
 
 ## Beschluss
 https://github.com/BaselHack/verein/issues/136 einstimmig angenommen
@@ -48,7 +30,6 @@ https://github.com/BaselHack/verein/issues/136 einstimmig angenommen
 1. Important topics / decisions
   * ICT Event 26.06. Future Trends of Software Engineering
   * Event registration 
-
 
 ### Teilnehmer
 
