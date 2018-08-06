@@ -1,4 +1,4 @@
-# next meeting
+# 06. 08. 2018
 
 Agenda:
 
@@ -17,7 +17,7 @@ Zwei Termine stehen zur Auswahl (Location: Launchlabs)
 1. Who writes the minutes?
 1. [Board](https://waffle.io/BaselHack/verein)
 1. Important topics / decisions
-  * ..  
+  * Offerte Catering Migros
   * ..
 
 ### Teilnehmer
