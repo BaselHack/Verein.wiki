@@ -12,8 +12,15 @@
   * Zwei Termine stehen zur Auswahl (Location: Launchlabs)
     *  23.8.2018 
     * 11.10.2018
-2. Sponsoring
-3. Cooperation with Powercoders / Pre-Workshop with letsboot
+  * Sponsoring
+  * Partnerschaften
+    * [letsboot Deployment Workshop Baselhack](https://www.letsboot.com/baselhack-deployment)
+    * [Powercoders](https://powercoders.org/)
+      * powercoders puts baselhack banner on powercoders.org
+      * powercoders promotes the event to all alumnis (slack/Newsletter)
+      * baselhack links to powercoders basel page
+      * baselhack sends the [coach-sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSd5_r_4a-AuGSUr_U2_eOwk4jc-wv16lXZKgvylQ3sFf_0NTQ/viewform) to all their contacts
+    * swiss made software - [list as partner](https://www.swissmadesoftware.org/partners.html)
 
 
 ### Teilnehmer
