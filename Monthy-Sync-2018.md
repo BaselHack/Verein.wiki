@@ -1,17 +1,26 @@
+# 06. 09. 2018
+
+  * Proposal: Special FuckUp Nights Basel - Software Development *was man schon immer versucht hat und nie geklappt hat*
+  * Zwei Termine stehen zur Auswahl (Location: Launchlabs)
+    *  23.8.2018 
+    * 11.10.2018
+
 # 06. 08. 2018
 
 ## Beschluss
-...
+
+1. Partnerschaften s.u. für dieses Jahr OK. Werden seperat con dden Sponsoren auf Webseite aufgeführt
+1. Offerte Catering Migros OK
+1. Have a Beer -> Olli findet Termin
+1. Webseite -> CMS funktionalität? Mehrere Authoren, damit wir beim Content unterstützen können
+
 
 ## Traktanden
 1. Who writes the minutes?
 1. [Board](https://waffle.io/BaselHack/verein)
 1. Important topics / decisions
   * Offerte Catering Migros
-  * Proposal: Special FuckUp Nights Basel - Software Development *was man schon immer versucht hat und nie geklappt hat*
-  * Zwei Termine stehen zur Auswahl (Location: Launchlabs)
-    *  23.8.2018 
-    * 11.10.2018
+
   * Sponsoring
   * Partnerschaften
     * [letsboot Deployment Workshop Baselhack](https://www.letsboot.com/baselhack-deployment)
@@ -21,6 +30,7 @@
       * baselhack links to powercoders basel page
       * baselhack sends the [coach-sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSd5_r_4a-AuGSUr_U2_eOwk4jc-wv16lXZKgvylQ3sFf_0NTQ/viewform) to all their contacts
     * swiss made software - [list as partner](https://www.swissmadesoftware.org/partners.html)
+    * Rockstar.jobs - bieten Weerbung in ihrem Netzwerk. Böchten CV-Check am Hack anbieten.
 
 
 ### Teilnehmer
