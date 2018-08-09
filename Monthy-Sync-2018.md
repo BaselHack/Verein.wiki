@@ -13,6 +13,7 @@
 1. Offerte Catering Migros OK
 1. Have a Beer -> Olli findet Termin
 1. Webseite -> CMS funktionalität? Mehrere Authoren, damit wir beim Content unterstützen können
+1. Member #138 OK
 
 
 ## Traktanden
