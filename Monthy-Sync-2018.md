@@ -25,9 +25,9 @@
 
 ### Teilnehmer
 
-Anwesend : Vivienne, Matthias, Sebastian, Dario, Jonas, Oliver, Thomas
+Anwesend : Matthias, , Dario, Jonas, Oliver
 
-Abwesend : 
+Abwesend : Vivienne, Thomas, Sebastian
 
 # 05.07. 2018
 
