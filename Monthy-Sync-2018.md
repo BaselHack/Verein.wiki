@@ -4,6 +4,7 @@
   * Zwei Termine stehen zur Auswahl (Location: Launchlabs)
     *  23.8.2018 
     * 11.10.2018
+  * Zu diskutieren: Wo sollen sich die Coaches/Mentoren anmelden? Auch über die Webseite? Wir haben bereits erste Anfragen.
 
 # 06. 08. 2018
 
