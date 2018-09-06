@@ -35,7 +35,7 @@ sponsoring@baselhack.ch | ?
     * um den Pizzalieferanten kümmert sich Oliver nach seinem Urlaub
  * Proposal: Special FuckUp Nights Basel - Software Development *was man schon immer versucht hat und nie geklappt hat*
   * 11.10.2018, Launchlabs
-  * Bereits auf der Suche nach Sprechern
+  * Bereits auf der Suche nach Sprechern - Can we do a joint: Call for tech fails
 * Zu diskutieren: Wo sollen sich die Coaches/Mentoren anmelden? Auch über die Webseite? Wir haben bereits erste Anfragen.
 
 # 06. 08. 2018
