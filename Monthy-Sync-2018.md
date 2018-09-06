@@ -3,31 +3,44 @@
 # 06. 09. 2018
 ### Teilnehmer
 
-Anwesend : Matthias, Dario, Jonas, Oliver, Jutta, Vivienne, Thomas, Sebastian
+Anwesend : Matthias,  Jonas, Oliver, Jutta, Vivienne, Thomas, Sebastian
 
-Abwesend : Oliver
+Abwesend : Oliver, Dario, 
 
 ## Beschluss
+* Confirmation email for registered users
+* Coach registration via https://www.baselhack.ch/event/sign-up
+* replace type drop down with text field for comments ( "i can be a mentor" ) 
+* start communication asap to get participants
+* FinTech cluster activities OK
+* alle Helfer einladen zu den kommenden syncs (Matthias), https://zoom.us anbieten
+
 
 * Email workflow 
 
+Create FAQ from emails
+
 E-Mail | Reader 
 --- | ---
-event@baselhack.ch | ?
-info@baselhack.ch | ?
-sponsoring@baselhack.ch | ?
+event@baselhack.ch | vivienne +1
+info@baselhack.ch | sebastian, jutta
+sponsoring@baselhack.ch | jonas, jutta
 
 
 ## Traktanden
 1. Who writes the minutes?
 1. [Board](https://waffle.io/BaselHack/verein)
 1. Important topics / decisions
+ * Partnerschaft FinTech Cluster activities
+   * Vorschlag : FinTech Ideation workshop im November als input für BaselHack
+   * Auftritt / Feedback im Januar an FinTech event
+   * Anfrage an BaselHack team ob jemand den Design Thinking workshop moderieren kann
  * Feedback Get Together 23rd Aug
  * Email workflow who is who
  * Anfragen
-   * (IR) Do I need to register as mentor or coach? If so, How?
-   * (MF) Is there already a possibility to register for the event?
-   * (AvB) Is it possible to sleep there?
+   * (IR) Do I need to register as mentor or coach? If so, How? -> VM register as participant with a comment
+   * (MF) Is there already a possibility to register for the event? -> JJ follows up
+   * (AvB) Is it possible to sleep there?  -> VM
  * Info Catering (Oliver)
     * Catering mit Migros ist bestätigt, die exakte Teilnehmerzahl kann noch bis zu 3-4 Tage vor der 
       Veranstaltung angepasst werden
