@@ -3,9 +3,9 @@
 # 06. 09. 2018
 ### Teilnehmer
 
-Anwesend : Matthias,  Jonas, Oliver, Jutta, Vivienne, Thomas, Sebastian
+Anwesend : Matthias, Jonas, Jutta, Thomas
 
-Abwesend : Oliver, Dario, 
+Abwesend : Oliver, Dario, Oliver, Vivienne, Sebastian
 
 ## Beschluss
 * Confirmation email for registered users
