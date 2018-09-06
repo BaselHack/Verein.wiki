@@ -8,7 +8,7 @@ Anwesend : Matthias, Jonas, Jutta, Thomas
 Abwesend : Oliver, Dario, Oliver, Vivienne, Sebastian
 
 ## Beschluss
-* Confirmation email for registered users
+* Confirmation email for registered users -> include link to [letsboot Deployment Workshop Baselhack](https://www.letsboot.com/baselhack-deployment) registration
 * Coach registration via https://www.baselhack.ch/event/sign-up
 * replace type drop down with text field for comments ( "i can be a mentor" ) 
 * start communication asap to get participants
