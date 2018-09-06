@@ -1,6 +1,7 @@
 | Name  | Email | Github | Eintrittsdatum | Vorstand |
 | ------| ----- | ------ | -------------- |------------------ |
-| Andres Gartmann | andres.gartmann@gmx.ch | [andgart](https://github.com/andgart) | 2017.06.16 | |
+| Andres Gartmann | andres.gartmann@gmx.ch | [andgart](https://github.com/andgart) | 2018.09.08 | |
+| Alexander Timmermans | alexander@timmermans.ch | [sjoerd222888](https://github.com/sjoerd222888) | 2017.06.16 | |
 | Christoph Schmid | Christoph-D.Schmid@swissonline.ch |  [schmidchr](https://github.com/schmidchr) | 2017.08.17 |  |
 | Dario Todaro | dario.todaro@bluesky-it.ch | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Finanzen |
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 | |
