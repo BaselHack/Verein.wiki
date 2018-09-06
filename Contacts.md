@@ -1,4 +1,5 @@
 # Development Relevant Contacts 
+* Blockchain summit
 * Java User Group Schweiz, www.jug.ch - dominik.berger@jug.ch 
 * Basel One, www.baselone.ch - dominik@baselone.ch
 * Hackergarden - 
