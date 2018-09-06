@@ -3,6 +3,7 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Name  | Email |
 | ------| ----- |
 | Andres Gartmann | andres.gartmann@gmx.ch |
+| Alexander Timmermans | alexander@timmermans.ch |
 | Arinnjay G | arinnjay@gmail.com |
 | Benjamin Rüde | benjamin.ruede@bs.ch |
 | Brani Siarsky | branislav.siarsky@baloise.ch |
