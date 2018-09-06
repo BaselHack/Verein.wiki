@@ -1,6 +1,33 @@
-# 06. 09. 2018
+# next meeting
 
-  * Proposal: Special FuckUp Nights Basel - Software Development *was man schon immer versucht hat und nie geklappt hat*
+# 06. 09. 2018
+### Teilnehmer
+
+Anwesend : Matthias, Dario, Jonas, Oliver, Jutta, Vivienne, Thomas, Sebastian
+
+Abwesend : Oliver
+
+## Beschluss
+
+* Email workflow 
+
+E-Mail | Reader 
+--- | ---
+event@baselhack.ch | ?
+info@baselhack.ch | ?
+sponsoring@baselhack.ch | ?
+
+
+## Traktanden
+1. Who writes the minutes?
+1. [Board](https://waffle.io/BaselHack/verein)
+1. Important topics / decisions
+ * Email workflow who is who
+ * Info Catering (Oliver)
+    * Catering mit Migros ist bestätigt, die exakte Teilnehmerzahl kann noch bis zu 3-4 Tage vor der Veranstaltung angepasst werden
+    * Festlegung auf Getränkelieferanten noch nicht erfolgt; Oliver warte noch auf eine Offerte
+    * um den Pizzalieferanten kümmert sich Oliver nach seinem Urlaub
+ * Proposal: Special FuckUp Nights Basel - Software Development *was man schon immer versucht hat und nie geklappt hat*
   * Zwei Termine stehen zur Auswahl (Location: Launchlabs)
     *  23.8.2018 
     * 11.10.2018
