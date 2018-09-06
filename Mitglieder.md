@@ -36,4 +36,3 @@ See https://github.com/orgs/BaselHack/teams/vereinsmitglieder/members
 # Admin: add new Vereinsmitglied
 - all points from [Team](Team#admin-add-a-new-team-member)
 - add person to this list
-- add to team "vereinsmitglieder" (https://github.com/orgs/BaselHack/people)
