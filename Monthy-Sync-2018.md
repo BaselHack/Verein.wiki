@@ -29,14 +29,14 @@ sponsoring@baselhack.ch | ?
    * (MF) Is there already a possibility to register for the event?
    * (AvB) Is it possible to sleep there?
  * Info Catering (Oliver)
-    * Catering mit Migros ist bestätigt, die exakte Teilnehmerzahl kann noch bis zu 3-4 Tage vor der Veranstaltung angepasst werden
+    * Catering mit Migros ist bestätigt, die exakte Teilnehmerzahl kann noch bis zu 3-4 Tage vor der 
+      Veranstaltung angepasst werden
     * Festlegung auf Getränkelieferanten noch nicht erfolgt; Oliver warte noch auf eine Offerte
     * um den Pizzalieferanten kümmert sich Oliver nach seinem Urlaub
  * Proposal: Special FuckUp Nights Basel - Software Development *was man schon immer versucht hat und nie geklappt hat*
-  * Zwei Termine stehen zur Auswahl (Location: Launchlabs)
-    *  23.8.2018 
-    * 11.10.2018
-  * Zu diskutieren: Wo sollen sich die Coaches/Mentoren anmelden? Auch über die Webseite? Wir haben bereits erste Anfragen.
+  * 11.10.2018, Launchlabs
+  * Bereits auf der Suche nach Sprechern
+* Zu diskutieren: Wo sollen sich die Coaches/Mentoren anmelden? Auch über die Webseite? Wir haben bereits erste Anfragen.
 
 # 06. 08. 2018
 
