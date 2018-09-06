@@ -22,7 +22,12 @@ sponsoring@baselhack.ch | ?
 1. Who writes the minutes?
 1. [Board](https://waffle.io/BaselHack/verein)
 1. Important topics / decisions
+ * Feedback Get Together 23rd Aug
  * Email workflow who is who
+ * Anfragen
+   * (IR) Do I need to register as mentor or coach? If so, How?
+   * (MF) Is there already a possibility to register for the event?
+   * (AvB) Is it possible to sleep there?
  * Info Catering (Oliver)
     * Catering mit Migros ist bestätigt, die exakte Teilnehmerzahl kann noch bis zu 3-4 Tage vor der Veranstaltung angepasst werden
     * Festlegung auf Getränkelieferanten noch nicht erfolgt; Oliver warte noch auf eine Offerte
