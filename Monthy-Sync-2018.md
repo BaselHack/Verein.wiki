@@ -9,10 +9,10 @@ Abwesend : Oliver, Dario, Oliver, Vivienne, Sebastian
 
 ## Beschluss
 * Confirmation email for registered users -> include link to [letsboot Deployment Workshop Baselhack](https://www.letsboot.com/baselhack-deployment) registration
-* Coach registration via https://www.baselhack.ch/contact
-* replace type drop down with text field for comments ( "i can be a mentor" ) 
+* Coach registration via https://www.baselhack.ch/contact, drop down will have "coach" in the list  
 * start communication asap to get participants
 * FinTech cluster activities OK
+* Special BaselHack Edition Fuckup Nights Basel OK
 * alle Helfer einladen zu den kommenden syncs (Matthias), https://zoom.us anbieten
 
 
