@@ -28,7 +28,7 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Peter Tschudin | pt@petertschudin.ch |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch |
 | Sabine Schneeberger | sabine.schneeberger@bs.ch |
-| Sebastian Fix | sebastian.fix@smartgate.ch |
+| Sebastian Fix | sebastian.fix@csoul.ch |
 | Stephan Jüngling | stephan.juengling@fhnw.ch |
 | Steffi Gerber | stefani.gerber@bluesky-it.ch |
 | Thomas Brenzikofer | thomas.brenzikofer@baselarea.swiss |
