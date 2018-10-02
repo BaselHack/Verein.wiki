@@ -26,6 +26,8 @@ All year? https://fintech-games.com/ - possible partner ship
 
 http://www.f10.ch/
 
+http://make.opendata.ch/wiki/event:2018-10
+
 ## Events in Basel
 - Basler school holidays summer 30.06. - 11.08.2018
 - Basler school holidays autumn 29.09. - 13.10.2018
