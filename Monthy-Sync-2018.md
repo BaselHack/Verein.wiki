@@ -1,4 +1,20 @@
 # next meeting
+# 04. 10. 2018
+### Teilnehmer
+
+Anwesend : Matthias, Jonas, Jutta, Thomas, Oliver, Dario, Oliver, Vivienne, Sebastian
+
+Abwesend : 
+
+## Beschluss
+* ...
+
+## Traktanden
+1. Who writes the minutes?
+1. [Board](https://waffle.io/BaselHack/verein)
+1. Important topics / decisions
+ * 
+
 
 # 06. 09. 2018
 ### Teilnehmer
