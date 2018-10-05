@@ -7,4 +7,4 @@ Falls du noch keinen Github-Account hast, mach am besten einen. Er kostet nichts
 Bei Fragen wende dich einfach an info@baselhack.ch oder an ein [[Mitglied|Mitglieder]].
 
 # Wieviel
-Der Mitgliedsbeitrag beträgt aktuell 1CHF pro Jahr und wird jedes Jahr von der Mitgliederversammlung festgesetzt.
+Der Mitgliedsbeitrag beträgt aktuell 0CHF pro Jahr und wird jedes Jahr von der Mitgliederversammlung festgesetzt.
