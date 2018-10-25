@@ -1,4 +1,17 @@
 # next meeting
+# 25. 10. 2018
+### Teilnehmer
+
+Anwesend : Matthias, Marina, Vivienne
+
+## Traktanden
+1. Einsatzplanung (staff planning)
+2. Sponsors: The money has not yet been transferred
+3. Spread the word
+4. technical requirements (wlan, electricity - power strips)
+
+
+
 # 04. 10. 2018
 ### Teilnehmer
 
