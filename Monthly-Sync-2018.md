@@ -2,10 +2,15 @@
 # 25. 10. 2018
 ### Teilnehmer
 
-Anwesend : Matthias, Marina, Thomas, Vivienne
+Anwesend : Matthias, Marina, Thomas, Vivienne, Jonas
 
 ## Beschluss
-* ...
+* Einsatzplanung verschicken (Link), nach ca. 1 Woche Reminder und dann weiterschauen wie viele am Event teilnehmen
+* Juta anfragen bzgl. englischer Einladung
+* 10 Min. Beratung vor Verkündung des Gewinners zu "wie könnte es weiter gehen- Startupgründung"
+* Jury sollte bald besetzt werden: zugehen auf versch. Kontakte bzgl. Jury (Thomas)
+** Steffi als Jurymitglied anfragen
+
 
 ## Traktanden
 1. Einsatzplanung (staff planning)
