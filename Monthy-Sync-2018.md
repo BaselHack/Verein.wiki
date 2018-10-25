@@ -4,6 +4,9 @@
 
 Anwesend : Matthias, Marina, Vivienne
 
+## Beschluss
+* ...
+
 ## Traktanden
 1. Einsatzplanung (staff planning)
 2. Sponsors: The money has not yet been transferred
