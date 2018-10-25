@@ -2,7 +2,7 @@
 # 25. 10. 2018
 ### Teilnehmer
 
-Anwesend : Matthias, Marina, Vivienne
+Anwesend : Matthias, Marina, Thomas, Vivienne
 
 ## Beschluss
 * ...
