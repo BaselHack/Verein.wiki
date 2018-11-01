@@ -9,19 +9,19 @@ Anwesend : Jutta, Oliver Reist, Thomas, Jonas, Dario
 
 ## Traktanden
 * Zusammenfassung von Jonas
-** Newsletter für Mitglieder, da sie grösstenteils uninformiert waren
-** Rund 100 Anmeldung
-** Keine thematische Einschränkung von Themen für die Teilnehmer
-** Pre-Event eine Woche vor Event bei Trivadis
-** Partnerschaft mit Powercoders, (Jonas Felix bietet als Dank noch einen Workshop an mit Thema Deployment)
-** überbrückung der Stunde der Jury (Motivational Talk, ...)
+ * Newsletter für Mitglieder, da sie grösstenteils uninformiert waren
+ * Rund 100 Anmeldung
+ * Keine thematische Einschränkung von Themen für die Teilnehmer
+ * Pre-Event eine Woche vor Event bei Trivadis
+ * Partnerschaft mit Powercoders, (Jonas Felix bietet als Dank noch einen Workshop an mit Thema Deployment)
+ * überbrückung der Stunde der Jury (Motivational Talk, ...)
 
-** Feedback Runde soll besser werden (Moderiert, Feedback von den Hacker, Fragen untereinander,...)
-** Medien informieren? Telebasel..
+ * Feedback Runde soll besser werden (Moderiert, Feedback von den Hacker, Fragen untereinander,...)
+ * Medien informieren? Telebasel..
 
-** Jury soll mehr "Techies" enthalten, technische Originalität soll als Kriterium aufgenommen werden
-*** Instant Jury (A la Eiskunstlauf A und B note (A technische, B künstlerische Darstellung))
-*** Wahl der Challenge, technische Originalität, Welche Signalwirkung gibt die Wahl des Siegers 
+ * Jury soll mehr "Techies" enthalten, technische Originalität soll als Kriterium aufgenommen werden
+  * Instant Jury (A la Eiskunstlauf A und B note (A technische, B künstlerische Darstellung))
+  * Wahl der Challenge, technische Originalität, Welche Signalwirkung gibt die Wahl des Siegers 
 
 
 
