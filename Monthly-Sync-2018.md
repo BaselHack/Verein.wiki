@@ -1,7 +1,7 @@
 # 01. 11. 2018
 ### Teilnehmer
 
-Anwesend : Jutta, Oliver Reist, Andres, Christof, Thomas, Jonas, Dario
+Anwesend : Jutta, Oliver Reist, Andres, Christoph, Thomas, Jonas, Dario
 
 
 ## Beschluss
@@ -23,6 +23,16 @@ Anwesend : Jutta, Oliver Reist, Andres, Christof, Thomas, Jonas, Dario
      * Instant Jury (A la Eiskunstlauf A und B note (A technische, B künstlerische Darstellung))
      * Wahl der Challenge, technische Originalität, Welche Signalwirkung gibt die Wahl des Siegers 
 
+   * propositions to update criteria for evaluation:
+     * live immediately after pitch with publicly visible card boards (scale 1-5):
+       A) how big is the challenge; does it solve a real problem? 
+       B) is the presentation appealing; 
+
+     * hidden, for discussion within jury (40 min):
+       C) more detailed technical originality and innovative aspects, societal impact
+
+
+    * jury to be constituted; 5 people, at least 1 woman
 
 
 # 25. 10. 2018
