@@ -1,7 +1,7 @@
 # 01. 11. 2018
 ### Teilnehmer
 
-Anwesend : Jutta, Oliver Reist, Thomas, Jonas, Dario
+Anwesend : Jutta, Oliver Reist,  Thomas, Jonas, Dario
 
 
 ## Beschluss
