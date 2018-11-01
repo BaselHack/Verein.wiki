@@ -8,7 +8,7 @@ Anwesend : Jutta, Oliver Reist, Thomas, Jonas, Dario
 
 
 ## Traktanden
-1. Zusammenfassung von Jonas
+* Zusammenfassung von Jonas
 ** Newsletter für Mitglieder, da sie grösstenteils uninformiert waren
 ** Rund 100 Anmeldung
 ** Keine thematische Einschränkung von Themen für die Teilnehmer
