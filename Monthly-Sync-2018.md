@@ -42,7 +42,7 @@ Anwesend : Matthias, Marina, Thomas, Vivienne, Jonas
 
 ## Beschluss
 * Einsatzplanung verschicken (Link), nach ca. 1 Woche Reminder und dann weiterschauen wie viele am Event teilnehmen
-* Juta anfragen bzgl. englischer Einladung
+* Jutta anfragen bzgl. [Text Blocks for everyone to use to promote BaselHack](https://drive.google.com/drive/folders/1JZ3jeesOAsNPKcuhZlHjF6ZXgdQJ_ujT?ogsrc=32)
 * 10 Min. Beratung vor Verkündung des Gewinners zu "wie könnte es weiter gehen- Startupgründung"
 * Jury sollte bald besetzt werden: zugehen auf versch. Kontakte bzgl. Jury (Thomas)
 ** Steffi als Jurymitglied anfragen
