@@ -21,7 +21,6 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Michel Pfirter | michel.pfirter@baloise.ch |
 | Michael Börner | michael.boerner@bs.ch |
 | Michael Wyss | michael.wyss@bs.ch |
-| Nely Gaulea | nely.gaulea@mail.mcgill.ca |
 | Oliver Fritsch | oliver.fritsch@baloise.ch |
 | Oliver Reist | oliver.reist@smartgate.ch |
 | Pascal Stucki | pascal.stucki@bs.ch |
