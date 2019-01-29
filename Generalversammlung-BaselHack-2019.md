@@ -12,6 +12,11 @@
 1) Festsetzung des Mitgliedsbeitrages
 
 ## Jahresbericht
+### Veranstaltung
+
+### Vereinsleben
+
+### Kommunikation
 
 ## Protokoll
 
