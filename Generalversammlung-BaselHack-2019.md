@@ -18,6 +18,9 @@
 
 ### Kommunikation
 
+### Ausblick
+Kickoff
+
 ## Protokoll
 
 ## Anwesenheitsliste
