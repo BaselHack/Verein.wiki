@@ -2,6 +2,7 @@
 
 ## Traktanden
 
+1) Vorstellung Vorstand
 1) Wahl der Stimmzähler
 1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung#protokoll) der letzten Mitgliederversammlung
 1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
@@ -14,12 +15,53 @@
 ## Jahresbericht
 ### Veranstaltung
 
+Pre- und Side Events
+
+Innovation und Organisation in der digitalen Finanzwelt
+F#ck #p night
+The future of software engineering
+
+BaselHack
+
+
+
+### Partnerschaften
+
+F#ck #p nights Basel
+POWER.CODERS
+swiss made software
+Amt für Wirtschaft und Arbeit
+University of Basel
+
 ### Vereinsleben
+
+An der letzen GV haben wir die sieben Ressorts geschaffen und den Vorstand entsprechend von 3 auf 7 Mitgliedern erweitert. Die Ressorts sind
+1. Finanzen
+1. Sponsoring
+1. Präsident
+1. Eventmanagement - Technik & Catering
+1. Kommunikation
+1. Aktuar
+1. Inhalt, Jury, Coaches, Award 
+
+Siehe [Mitgliederliste](https://github.com/BaselHack/verein/wiki/Mitglieder)
+
+Dies mit dem Ziel die Arbeit, welche vorher als grosse Gruppe aller Helfer und Mitglieder selbsorganisiert geleistet wurde effizienter zu Gestalten und zu strukturieren.
+
+Rückblickend können wir festhalten, dass 
+1. einige Ressorts keine Arbeitsgruppen ausserhalb des Vorstandes gebildet haben
+1. die Kommunikation mit den Vereinsmitgleidern gelitten hat und in Folge dessen das Engament / die Zufriedenheit bei einigen Mitgliedern abgenommen hat
+
+Wir möchten die Organisation für das kommende Jahr bei KickOff am 19.02. besprechen und beschliessen.
 
 ### Kommunikation
 
+Neue Website, Design, Implementierung, Backend
+
 ### Ausblick
+
 Kickoff
+Datum BaselHack 2019 - vorschlag? Beschluss?
 
 ## Protokoll
 
