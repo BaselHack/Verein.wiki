@@ -41,7 +41,7 @@ Das finale Pitching und die Kür der Gewinner war dieses Jahr ein echtes Highlig
 
 Auch unsere Jury hat mit einer hochkarätigen Besetzung und einem spontan gehacken Pizza-Karton-Live-Feedback-Device einen merklich wichtigeren Platz eingenommen.
 
-Vielen Dank an alle Hacker, Helfer, Jury-Mitglieder, Partnern und Sponsoren!
+Vielen Dank an [alle Hacker, Helfer, Jury-Mitglieder, Partnern und Sponsoren](https://github.com/BaselHack/Data/wiki/BaselHack-2018-Teams-&-Jury)!
 
 ## Partnerschaften
 
