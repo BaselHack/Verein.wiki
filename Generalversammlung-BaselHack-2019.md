@@ -17,9 +17,9 @@
 
 Pre- und Side Events
 
-Innovation und Organisation in der digitalen Finanzwelt
-F#ck #p night
-The future of software engineering
+* Innovation und Organisation in der digitalen Finanzwelt
+* F#ck #p night
+* The future of software engineering
 
 BaselHack
 
@@ -27,11 +27,11 @@ BaselHack
 
 ### Partnerschaften
 
-F#ck #p nights Basel
-POWER.CODERS
-swiss made software
-Amt für Wirtschaft und Arbeit
-University of Basel
+* F#ck #p nights Basel
+* POWER.CODERS
+* swiss made software
+* Amt für Wirtschaft und Arbeit
+* University of Basel
 
 ### Vereinsleben
 
