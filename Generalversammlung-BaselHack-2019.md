@@ -6,9 +6,9 @@
 1) Wahl der Stimmzähler
 1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung#protokoll) der letzten Mitgliederversammlung
 1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
-1) Jahresbericht Finanzen und Genehmigung der Jahresrechnung 2018
+1) [Jahresbericht Finanzen](https://drive.google.com/drive/u/0/folders/1nlvNXblG8__Wrx40qHvntJt7FCoozG68) und Genehmigung der [Jahresrechnung 2018](https://drive.google.com/drive/u/0/folders/1nlvNXblG8__Wrx40qHvntJt7FCoozG68)
 1) Entlastung des Vorstandes
-1) Genehmigung des Jahresbudgets 2019
+1) Genehmigung des [Jahresbudgets 2019](https://drive.google.com/drive/u/0/folders/17l8qA7cCczcWIKnpPnN4VxrZj9i1SZYy)
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 
