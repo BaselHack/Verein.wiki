@@ -16,30 +16,30 @@
 
 ## Veranstaltung
 
-Pre- und Side Events
+### Pre- und Side Events
 
-Im vergangen Vereinsjahr war der BaselHack an zahlreichen Event vertreten, u.a. an
+Im vergangen Vereinsjahr war der BaselHack an zahlreichen Events vertreten, u.a. an
 
 * Innovation und Organisation in der digitalen Finanzwelt
 * F#ck #p night
 * The future of software engineering
 * Generalversammlung Smart City Basel
 
-BaselHack 24/25. November 2018
+### BaselHack 24/25. November 2018
 
 Mit 60 Teilnehmern (+5), 12 Pitches (-2) und 9 Umgesetzen Projekten (-1) ist dem BaselHack 2018 eine Festigung des Erfolgs des Vorjahres gelungen. Die etwas grösseren Teams haben sich sehr schnell gefunden und organisiert und konzentriert gehackt. 
 
 Gewonnen hat TBD
 
-Das finale Pitching und die Kürungen der Gewinner war dieses Jahr ein echtes Highlight, neu mit viel Anteilnahme der Teilnehmer sei es den Pitches von [Gialale-Party](https://github.com/BaselHack/gialale-party) und [hackaparty](https://github.com/BaselHack/hackaparty) sei es beim Voting des Publikums. 
+Das finale Pitching und die Kür der Gewinner war dieses Jahr ein echtes Highlight, neu mit viel Anteilnahme der Teilnehmer sei es den Pitches von [Gialale-Party](https://github.com/BaselHack/gialale-party) und [hackaparty](https://github.com/BaselHack/hackaparty) sei es beim Voting des Publikums. 
 
 Auch unsere Jury hat mit einer hochkarätigen Besetzung und einem spontan gehacken Pizza-Karton-Live-Feedback-Device einen merklich wichtigeren Platz eingenommen.
 
-Vielen Dank an alle Hacker, Helfer, Jurymitglieder, Partnern und Sponsoren!
+Vielen Dank an alle Hacker, Helfer, Jury-Mitglieder, Partnern und Sponsoren!
 
 ## Partnerschaften
 
-Der Hack entwicklet sich in Basel in Symbiose mit lokalen Partnern. Dieses Jahr haben wir mit folgenden Partner zusammengearbeitet.
+Der Hack entwickelt sich in Basel in Symbiose mit lokalen Partnern. Dieses Jahr haben wir mit folgenden Partner zusammengearbeitet.
 
 * F#ck #p nights Basel
 * POWER.CODERS
@@ -49,7 +49,7 @@ Der Hack entwicklet sich in Basel in Symbiose mit lokalen Partnern. Dieses Jahr 
 
 ## Vereinsleben
 
-An der letzen GV haben wir sieben Ressorts geschaffen und den Vorstand entsprechend von 3 auf 7 Mitgliedern erweitert. Die Ressorts sind
+An der letzten GV haben wir sieben Ressorts geschaffen und den Vorstand entsprechend von 3 auf 7 Mitgliedern erweitert. Die Ressorts sind
 1. Finanzen
 1. Sponsoring
 1. Präsident
@@ -64,7 +64,7 @@ Dies mit dem Ziel die Arbeit, welche vorher als grosse Gruppe aller Helfer und M
 
 Rückblickend können wir festhalten, dass 
 1. einige Ressorts keine Arbeitsgruppen ausserhalb des Vorstandes gebildet haben
-1. die Kommunikation mit den Vereinsmitgleidern gelitten hat und in Folge dessen das Engament / die Zufriedenheit bei einigen Mitgliedern abgenommen hat
+1. die Kommunikation mit den Vereinsmitgliedern gelitten hat und in Folge dessen das Engagement / die Zufriedenheit bei einigen Mitgliedern abgenommen hat
 
 Wir möchten die Organisation für das kommende Jahr bei KickOff am 19.02. besprechen und beschliessen.
 
@@ -72,11 +72,11 @@ Herzlich begrüssen wir die neuen Vereinsmitglieder TDB
 
 ## Kommunikation
 
-Neben der Zusammenarbeit mit unseren Partnern und den Social Media und Event- Präsenzen möchten wir besonders das Re-Design der Webseite hervorheben. Zusätzlich zum neuen Look erhielt die Seite ein Back-End mit Verwatlung der Emal-Listen und integration in Mail-Chimp und z.B. den Etikettendruck.
+Neben der Zusammenarbeit mit unseren Partnern und den Social Media und Event- Präsenzen möchten wir besonders das Re-Design der Webseite hervorheben. Zusätzlich zum neuen Look erhielt die Seite ein Back-End mit Verwaltung der Email-Listen und Integration in Mail-Chimp und z.B. den Etikettendruck.
 
 Ein Punkt den wir verbessern sollten ist der Umgang mit unseren Sponsoren. Sie fühlten sich zum Teil zu spät und zu wenig informiert und unangemessen beworben.
 
-Insgesamt haben wir auch in der Kommunikation einen grossen Schritt vorwärts gemacht, es bleibt aber auch noch viel zu tun - Danke ans Com-Team und wer mag noch mithelfen?
+Insgesamt haben wir auch in der Kommunikation einen grossen Schritt vorwärts gemacht, es bleibt aber auch noch viel zu tun - Danke ans Comm-Team und wer mag noch mithelfen?
 
 ## Ausblick
 
