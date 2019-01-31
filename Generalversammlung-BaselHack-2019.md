@@ -1,6 +1,6 @@
 # 2018 02 05
 
-## Traktanden
+# Traktanden
 
 1) Vorstellung Vorstand
 1) Wahl der Stimmzähler
@@ -12,8 +12,9 @@
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 
-## Jahresbericht
-### Veranstaltung
+# Jahresbericht
+
+## Veranstaltung
 
 Pre- und Side Events
 
@@ -36,7 +37,7 @@ Auch unsere Jury hat mit einer hochkarätigen Besetzung und einem spontan gehack
 
 Vielen Dank an alle Hacker, Helfer, Jurymitglieder, Partnern und Sponsoren!
 
-### Partnerschaften
+## Partnerschaften
 
 Der Hack entwicklet sich in Basel in Symbiose mit lokalen Partnern. Dieses Jahr haben wir mit folgenden Partner zusammengearbeitet.
 
@@ -46,7 +47,7 @@ Der Hack entwicklet sich in Basel in Symbiose mit lokalen Partnern. Dieses Jahr 
 * Amt für Wirtschaft und Arbeit
 * University of Basel
 
-### Vereinsleben
+## Vereinsleben
 
 An der letzen GV haben wir sieben Ressorts geschaffen und den Vorstand entsprechend von 3 auf 7 Mitgliedern erweitert. Die Ressorts sind
 1. Finanzen
@@ -67,15 +68,15 @@ Rückblickend können wir festhalten, dass
 
 Wir möchten die Organisation für das kommende Jahr bei KickOff am 19.02. besprechen und beschliessen.
 
-### Kommunikation
+## Kommunikation
 
 Neue Website, Design, Implementierung, Backend
 
-### Ausblick
+## Ausblick
 
 Kickoff
 Datum BaselHack 2019 - vorschlag? Beschluss?
 
-## Protokoll
+# Protokoll
 
-## Anwesenheitsliste
+# Anwesenheitsliste
