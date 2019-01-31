@@ -20,10 +20,15 @@ Pre- und Side Events
 * Innovation und Organisation in der digitalen Finanzwelt
 * F#ck #p night
 * The future of software engineering
+* Generalversammlung Smart City Basel
 
-BaselHack
+BaselHack 24/25. November 2018
 
+Mit 60 Teilnehmern (+5), 12 Pitches (-2) und 9 Umgesetzen Projekten (-1) ist der BaselHack 2018 eine Festigung des Erfolgs des Vorjahres. Die etwas grösseren Teams haben sich sehr schnell gefunden und organisiert und konzentriert gehackt. 
 
+Gewonnen hat  
+
+Das finale Pitching und die Gewinnerkürung war dieses Jahr ein echtes Highlight, neu mit Voting der Teilnehmer 
 
 ### Partnerschaften
 
