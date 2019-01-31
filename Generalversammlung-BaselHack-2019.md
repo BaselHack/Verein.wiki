@@ -29,7 +29,13 @@ Im vergangen Vereinsjahr war der BaselHack an zahlreichen Events vertreten, u.a.
 
 Mit 60 Teilnehmern (+5), 12 Pitches (-2) und 9 Umgesetzen Projekten (-1) ist dem BaselHack 2018 eine Festigung des Erfolgs des Vorjahres gelungen. Die etwas grösseren Teams haben sich sehr schnell gefunden und organisiert und konzentriert gehackt. 
 
-Gewonnen hat TBD
+🥇 Gewonnen hat 2019 das Team [U.Cable](https://github.com/BaselHack/U.Cable) (Alexander Boll, Ilija Bralic, Matthias Gey, Timo Reist) mit seiner innovativen Lösung welche die Lebensdauer von Milliarden von Smartphone-Batterien deutlich erhöhen kann.
+
+🥈 Der zweite Platz ging an Team Hippokrates (Diego Saldana, Florence Meier, Maxime Letellier, Moritz Freidank, Pablo Vergés) mit ihrem [semantic search engine](https://github.com/BaselHack/sse) - ein für Basel als Medizin- und Forschungs- und Universitätsstadt speziell relevanten Thema.
+
+🥉 Den dritten Platz erhackte sich Team [Reflector](https://github.com/BaselHack/MakeMirrorsGreatAgain) (Biraveenmaks Ponnu, Cao Tri Do,  Jonathan Hanhart, Klaus Fuchs, Mirella Haldimann, Olga Chivilgina, Reto Probst, Sabrina Scherzinger) mit ihrem grossartigen magischen Spiegel.
+
+Und natürlich haben alle Teilnehmer an Wissen und Bekanntschaften gewonnen und hoffentlich ein tolles Wochenende gehabt.
 
 Das finale Pitching und die Kür der Gewinner war dieses Jahr ein echtes Highlight, neu mit viel Anteilnahme der Teilnehmer sei es den Pitches von [Gialale-Party](https://github.com/BaselHack/gialale-party) und [hackaparty](https://github.com/BaselHack/hackaparty) sei es beim Voting des Publikums. 
 
@@ -48,6 +54,8 @@ Der Hack entwickelt sich in Basel in Symbiose mit lokalen Partnern. Dieses Jahr 
 * University of Basel
 
 ## Vereinsleben
+
+Herzlich willkommen allen neuen Mitgliedern die im Laufe des Jahres zu uns gestoßen sind.
 
 An der letzten GV haben wir sieben Ressorts geschaffen und den Vorstand entsprechend von 3 auf 7 Mitgliedern erweitert. Die Ressorts sind
 1. Finanzen
@@ -68,7 +76,6 @@ Rückblickend können wir festhalten, dass
 
 Wir möchten die Organisation für das kommende Jahr bei KickOff am 19.02. besprechen und beschliessen.
 
-Herzlich begrüssen wir die neuen Vereinsmitglieder TDB
 
 ## Kommunikation
 
