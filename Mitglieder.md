@@ -17,7 +17,6 @@
 | Oliver Reist | oliver.reist@smartgate.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
 | Pascal Stucki | pascal.stucki@bs.ch | [stupas](https://github.com/stupas) | 2017.10.18 | |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 | |
-| Sabine Schneeberger | sabine.schneeberger@bs.ch | [sabinsc](https://github.com/sabinsc) | 2017.08.02 | |
 | Sebastian Fix | sebastian.fix@csoul.ch | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | Kommunikation |
 | Steffi Gerber | stefani.gerber@bluesky-it.ch | [teddybeaker](https://github.com/teddybeaker) | 2017.05.29 | |
 | Stephan Jüngling | stephan.juengling@fhnw.ch | [juengls](https://github.com/juengls) | 2017.08.02 | |
