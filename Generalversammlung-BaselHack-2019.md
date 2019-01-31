@@ -17,6 +17,8 @@
 
 Pre- und Side Events
 
+Im vergangen Vereinsjahr war der BaselHack an zahlreichen Event vertreten, u.a. an
+
 * Innovation und Organisation in der digitalen Finanzwelt
 * F#ck #p night
 * The future of software engineering
@@ -24,13 +26,19 @@ Pre- und Side Events
 
 BaselHack 24/25. November 2018
 
-Mit 60 Teilnehmern (+5), 12 Pitches (-2) und 9 Umgesetzen Projekten (-1) ist der BaselHack 2018 eine Festigung des Erfolgs des Vorjahres. Die etwas grösseren Teams haben sich sehr schnell gefunden und organisiert und konzentriert gehackt. 
+Mit 60 Teilnehmern (+5), 12 Pitches (-2) und 9 Umgesetzen Projekten (-1) ist dem BaselHack 2018 eine Festigung des Erfolgs des Vorjahres gelungen. Die etwas grösseren Teams haben sich sehr schnell gefunden und organisiert und konzentriert gehackt. 
 
-Gewonnen hat  
+Gewonnen hat 
 
-Das finale Pitching und die Gewinnerkürung war dieses Jahr ein echtes Highlight, neu mit Voting der Teilnehmer 
+Das finale Pitching und die Kürungen der Gewinner war dieses Jahr ein echtes Highlight, neu mit viel Anteilnahme der Teilnehmer sei es den Pitches von [Gialale-Party](https://github.com/BaselHack/gialale-party) und [hackaparty](https://github.com/BaselHack/hackaparty) sei es beim Voting des Publikums. 
+
+Auch unsere Jury hat mit einer hochkarätigen Besetzung und einem spontan gehacken Pizza-Karton-Live-Feedback-Device einen merklich wichtigeren Platz eingenommen.
+
+Vielen Dank an alle Hacker, Helfer, Jurymitglieder, Partnern und Sponsoren!
 
 ### Partnerschaften
+
+Der Hack entwicklet sich in Basel in Symbiose mit lokalen Partnern. Dieses Jahr haben wir mit folgenden Partner zusammengearbeitet.
 
 * F#ck #p nights Basel
 * POWER.CODERS
@@ -40,7 +48,7 @@ Das finale Pitching und die Gewinnerkürung war dieses Jahr ein echtes Highlight
 
 ### Vereinsleben
 
-An der letzen GV haben wir die sieben Ressorts geschaffen und den Vorstand entsprechend von 3 auf 7 Mitgliedern erweitert. Die Ressorts sind
+An der letzen GV haben wir sieben Ressorts geschaffen und den Vorstand entsprechend von 3 auf 7 Mitgliedern erweitert. Die Ressorts sind
 1. Finanzen
 1. Sponsoring
 1. Präsident
