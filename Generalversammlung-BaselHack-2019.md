@@ -29,7 +29,7 @@ BaselHack 24/25. November 2018
 
 Mit 60 Teilnehmern (+5), 12 Pitches (-2) und 9 Umgesetzen Projekten (-1) ist dem BaselHack 2018 eine Festigung des Erfolgs des Vorjahres gelungen. Die etwas grösseren Teams haben sich sehr schnell gefunden und organisiert und konzentriert gehackt. 
 
-Gewonnen hat 
+Gewonnen hat TBD
 
 Das finale Pitching und die Kürungen der Gewinner war dieses Jahr ein echtes Highlight, neu mit viel Anteilnahme der Teilnehmer sei es den Pitches von [Gialale-Party](https://github.com/BaselHack/gialale-party) und [hackaparty](https://github.com/BaselHack/hackaparty) sei es beim Voting des Publikums. 
 
@@ -68,14 +68,19 @@ Rückblickend können wir festhalten, dass
 
 Wir möchten die Organisation für das kommende Jahr bei KickOff am 19.02. besprechen und beschliessen.
 
+Herzlich begrüssen wir die neuen Vereinsmitglieder TDB
+
 ## Kommunikation
 
-Neue Website, Design, Implementierung, Backend
+Neben der Zusammenarbeit mit unseren Partnern und den Social Media und Event- Präsenzen möchten wir besonders das Re-Design der Webseite hervorheben. Zusätzlich zum neuen Look erhielt die Seite ein Back-End mit Verwatlung der Emal-Listen und integration in Mail-Chimp und z.B. den Etikettendruck.
+
+Ein Punkt den wir verbessern sollten ist der Umgang mit unseren Sponsoren. Sie fühlten sich zum Teil zu spät und zu wenig informiert und unangemessen beworben.
+
+Insgesamt haben wir auch in der Kommunikation einen grossen Schritt vorwärts gemacht, es bleibt aber auch noch viel zu tun - Danke ans Com-Team und wer mag noch mithelfen?
 
 ## Ausblick
 
-Kickoff
-Datum BaselHack 2019 - vorschlag? Beschluss?
+Das nächste wichtige Event ist unser [Kickoff](https://github.com/BaselHack/Verein/issues/163) am 19.02.19.00h an dem wir das Datum des nächsten Hacks und unsere Form der Zusammenarbeit für das kommende Vereinsjahr 2019 festlegen werden.
 
 # Protokoll
 
