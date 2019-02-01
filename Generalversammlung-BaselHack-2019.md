@@ -63,6 +63,8 @@ Der Hack entwickelt sich in Basel in Symbiose mit lokalen Partnern. Dieses Jahr 
 * POWER.CODERS
 * swiss made software
 * Amt für Wirtschaft und Arbeit
+* Wirtschaftsförderung BaselLand
+* Baselarea.swiss
 * University of Basel
 
 ## Vereinsleben
