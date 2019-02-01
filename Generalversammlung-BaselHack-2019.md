@@ -91,7 +91,7 @@ Wir möchten die Organisation für das kommende Jahr bei KickOff am 19.02. bespr
 
 ## Kommunikation
 
-Neben der Zusammenarbeit mit unseren Partnern und den Social Media und Event- Präsenzen möchten wir besonders das Re-Design der Webseite hervorheben. Zusätzlich zum neuen Look erhielt die Seite ein Back-End mit Verwaltung der Email-Listen und Integration in Mail-Chimp und z.B. den Etikettendruck.
+Neben der Zusammenarbeit mit unseren Partnern und den Social Media und Event- Präsenzen möchten wir besonders das Re-Design der [Webseite](https://www.baselhack.ch/) hervorheben. Zusätzlich zum neuen Look erhielt die Seite ein Back-End mit Verwaltung der Email-Listen und Integration in Mail-Chimp und z.B. den Etikettendruck.
 
 Ein Punkt den wir verbessern sollten ist der Umgang mit unseren Sponsoren. Sie fühlten sich zum Teil zu spät und zu wenig informiert und unangemessen beworben.
 
