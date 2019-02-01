@@ -22,10 +22,13 @@
 
 Im vergangen Vereinsjahr war der BaselHack an zahlreichen Events vertreten, u.a. an
 
-* Innovation und Organisation in der digitalen Finanzwelt
-* F#ck #p night
+* Innovation und Organisation in der digitalen Finanzwelt 22.1.2019
+* F#ck#p Nights Basel Special Edition 11.10.2018 https://fuckupnights.com/blog/fun-basel-vol-xv-baselhack-edition/
 * The future of software engineering
 * Generalversammlung Smart City Basel
+* Ideation Workshop Standortförderung Kanton Basel Stadt 23.11.2018
+* Pre-Event Get Together 16.11.2018
+* Deployment Workshop Basel 16.11.2018
 
 ### BaselHack 24/25. November 2018
 
