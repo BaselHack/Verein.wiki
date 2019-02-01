@@ -32,7 +32,7 @@ Im vergangen Vereinsjahr war der BaselHack an zahlreichen Events vertreten, u.a.
 
 ### BaselHack 24/25. November 2018
 
-Mit 60 Teilnehmern (+5), 12 Pitches (-2) und 9 Umgesetzen Projekten (-1) ist dem BaselHack 2018 eine Festigung des Erfolgs des Vorjahres gelungen. Die etwas grösseren Teams haben sich sehr schnell gefunden und organisiert und konzentriert gehackt. 
+Mit 60 Teilnehmern (+5), 12 Pitches (-2) und 9 Umgesetzen Projekten (-1) ist dem BaselHack 2018 eine Festigung des Erfolgs des Vorjahres gelungen. Die etwas grösseren Teams haben sich sehr schnell gefunden und organisiert und konzentriert gehackt. [Team & Jury](https://github.com/BaselHack/Data/wiki/BaselHack-2018-Teams-&-Jury)
 
 <table><tr><td valign="top">
 🥇 Gewonnen hat 2019 das Team <a href="https://github.com/BaselHack/U.Cable">U.Cable</a> (Alexander Boll, Ilija Bralic, Matthias Gey, Timo Reist) mit seiner innovativen Lösung welche die Lebensdauer von Milliarden von Smartphone-Batterien deutlich erhöhen kann.</td><td>
