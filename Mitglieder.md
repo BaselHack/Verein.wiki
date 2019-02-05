@@ -4,6 +4,7 @@
 | Alexander Timmermans | alexander@timmermans.ch | [sjoerd222888](https://github.com/sjoerd222888) | 2017.06.16 | |
 | Christoph Schmid | Christoph-D.Schmid@swissonline.ch |  [schmidchr](https://github.com/schmidchr) | 2017.08.17 |  |
 | Dario Todaro | dario.todaro@bluesky-it.ch | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Finanzen |
+| Dietrich Rordorf | [drordorf@gmail.com](mailto:drordorf@gmail.com) | [rordi](https://github.com/rordi) | GV2019 | |
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 | |
 | Jonas Jatsch | jonas.jatsch@baloise.ch | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | Sponsoring |
 | Jutta Jerlich | jutta.jerlich@gmail.com |  [jjerlich](https://github.com/jjerlich) | 2017.07.06 | |
@@ -16,7 +17,7 @@
 | Oliver Fritsch | oliver_fritsch@yahoo.de | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 | Eventmanagement, Technik & Catering |
 | Oliver Reist | oliver.reist@smartgate.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
 | Pascal Stucki | pascal.stucki@bs.ch | [stupas](https://github.com/stupas) | 2017.10.18 | |
-| Patrick Strittmatter | patrick.strittmatter@actemium.ch | [strittmatter](https://github.com/strittmatter) | ANTRAG| |
+| Patrick Strittmatter | patrick.strittmatter@actemium.ch | [strittmatter](https://github.com/strittmatter) | GV2019 | |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 | |
 | Sebastian Fix | sebastian.fix@csoul.ch | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | Kommunikation |
 | Steffi Gerber | stefani.gerber@bluesky-it.ch | [teddybeaker](https://github.com/teddybeaker) | 2017.05.29 | |
