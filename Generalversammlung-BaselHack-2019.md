@@ -1,6 +1,10 @@
 <img src="https://baselhack.github.io/Verein/images/jahrebericht2019/baselhack_black.png" align="right" width="30%" height="30%">
 
-# 2018 02 05
+# 2019 02 05
+
+* Date: 5. Februar 2019
+* Time: 19:00 - 21:00
+* Location: BaselArea.swiss, Dufourstrasse 11, Basel; Raum Erasmus
 
 # Traktanden
 
