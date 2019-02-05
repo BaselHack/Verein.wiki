@@ -22,7 +22,7 @@
 | Sebastian Fix | sebastian.fix@csoul.ch | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | Kommunikation |
 | Stephan Jüngling | stephan.juengling@fhnw.ch | [juengls](https://github.com/juengls) | 2017.08.02 | |
 | [baselarea.swiss](http://baselarea.swiss) vertreten durch Thomas Brenzikofer | thomas.brenzikofer@baselarea.swiss | [Brenzikofer](https://github.com/Brenzikofer) |  2017.05.29 | Aktuar |
-| Vivienne Mayer | vivienne.mayer@bs.ch | [mayvi](https://github.com/mayvi) | 2017.05.29 | Inhalt, Jury, Coaches, Award |
+| Vivienne Mayer | vivienne.aimee.mayer@gmail.com | [mayvi](https://github.com/mayvi) | 2017.05.29 | Inhalt, Jury, Coaches, Award |
 
 
 Willst du auch **[[Mitglied werden]]**?
