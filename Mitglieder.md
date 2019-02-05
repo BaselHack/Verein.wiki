@@ -16,7 +16,7 @@
 | Oliver Fritsch | oliver_fritsch@yahoo.de | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 | Eventmanagement, Technik & Catering |
 | Oliver Reist | oliver.reist@smartgate.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
 | Pascal Stucki | pascal.stucki@bs.ch | [stupas](https://github.com/stupas) | 2017.10.18 | |
-| Patrick Strittmatter | patrick.strittmatter@actemium.ch | [JJatsch](https://github.com/strittmatter) | ANTRAG| |
+| Patrick Strittmatter | patrick.strittmatter@actemium.ch | [strittmatter](https://github.com/strittmatter) | ANTRAG| |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 | |
 | Sebastian Fix | sebastian.fix@csoul.ch | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | Kommunikation |
 | Steffi Gerber | stefani.gerber@bluesky-it.ch | [teddybeaker](https://github.com/teddybeaker) | 2017.05.29 | |
