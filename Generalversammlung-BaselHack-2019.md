@@ -95,8 +95,7 @@ Rückblickend können wir festhalten, dass
 1. einige Ressorts keine Arbeitsgruppen ausserhalb des Vorstandes gebildet haben
 1. die Kommunikation mit den Vereinsmitgliedern gelitten hat und in Folge dessen das Engagement / die Zufriedenheit bei einigen Mitgliedern abgenommen hat
 
-Wir möchten die Organisation für das kommende Jahr bei KickOff am 19.02. besprechen und beschliessen.
-
+Der Verein, welcher ursprünglich nur finanzieller Träger war, ist so zum inhaltlichen Organisator geworden und hat die freiwilligen Helfer, welche nicht Vereinsmitglieder sind abgehängt. Dies ist nicht im Sinn des Vorstands und wird möchten den Kontakt zu den Hackern und Helfern im kommenden Jahr wieder herstellen und pflegen. 
 
 ## Kommunikation
 
