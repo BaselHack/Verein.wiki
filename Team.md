@@ -28,7 +28,6 @@ Personen, die am BaselHack mitarbeiten, unabhängig davon, ob sie [[Mitglieder]]
 | Rolf Schaub | rolf.schaub@ict-scouts.ch |
 | Sebastian Fix | sebastian.fix@csoul.ch |
 | Stephan Jüngling | stephan.juengling@fhnw.ch |
-| Steffi Gerber | stefani.gerber@bluesky-it.ch |
 | Thomas Brenzikofer | thomas.brenzikofer@baselarea.swiss |
 | Vivienne Mayer | vivienne.mayer@bs.ch |
 
