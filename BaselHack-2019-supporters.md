@@ -4,8 +4,8 @@ _food_ includes reception, distribution of food & clean up
 
 We should have at least 2 supporters per slot
 
-| Day| Time | [culmat](https://github.com/culmat) | [Jonas](https://github.com/JJatsch)
-| :--- | :--- | :--- |
+| Day| Time | [culmat](https://github.com/culmat) | [Jonas](https://github.com/JJatsch) |
+| :--- | :--- | :--- |  :--- |
 |**Fri**| **18.00 - 20.00** preparation| :heavy_check_mark: | :heavy_check_mark: |
 |**Sat**| **08.00 - 09.00** preparation| :heavy_check_mark: | :heavy_check_mark: |
 |       | **09.00 - 12.00** support| :heavy_check_mark: | :heavy_check_mark: |
