@@ -1,3 +1,5 @@
+# Supporters
+
 _support_ includes reception & info desk & restroom duty & occasional clean up
 
 _food_ includes reception, distribution of food & clean up
@@ -22,5 +24,9 @@ We should have at least 2 supporters per slot
 |       | **17.00 - 18.30** food :tropical_drink:|  |  | :heavy_check_mark: |
 |       | **18.30 - end** cleaning up| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
-
-
+# Catering 🍛 🍕 ☕️ 🍝 🍹 
+Catering-SPOC: [Patrick](https://github.com/strittmatter) 🖖 
+- Drinks are requested (via RUPP Getränke AG)
+- 1x Gipfelis (Sa), 1x Breakfast (Su) & 2x Lunch (Sa+Su) are requested (via Migros Catering).
+- 50x Pizza (Sa evening) will be announced/pre-ordered today (via dieci).
+- Snacks (fruits/candies) will be organized on Friday afternoon/evening just on time before the event.
