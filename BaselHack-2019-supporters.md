@@ -8,7 +8,8 @@ We should have at least 2 supporters per slot
 
 | Day| Time | [culmat](https://github.com/culmat) | [Jonas](https://github.com/JJatsch) | [Patrick](https://github.com/strittmatter) |
 | :--- | :--- | :--- |  :--- | :--- |
-|**Fri**| **18.00 - 20.00** preparation| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+|**Fri**| **14.00 - 14.30** delivery 🚚 |  |  | :heavy_check_mark: |
+|       | **18.00 - 20.00** preparation| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 |**Sat**| **08.00 - 09.00** preparation| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 |       | **09.00 - 12.00** support| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 |       | **11.30 - 14.00** food :curry:|  |  | :heavy_check_mark: |
@@ -23,27 +24,29 @@ We should have at least 2 supporters per slot
 |       | **14.30 - 16.00** support| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 |       | **17.00 - 18.30** food :tropical_drink:|  |  | :heavy_check_mark: |
 |       | **18.30 - end** cleaning up| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+|**Mon**| **TBA** pick up leftovers 🚚 |  |  | :heavy_check_mark: |
 
 # Catering 🍛 🍕 ☕️ 🍝 🍹 
 Catering-SPOC: [Patrick](https://github.com/strittmatter) 🖖 
 
 ## Catering plan
 **Friday 1st November 2019**
-- :heavy_check_mark: drinks will be delivered by RUPP Getränke AG during the afternoon (time will be annouced, asap)
-- :heavy_check_mark: snacks (fruits/candies) will be bought during the late afternoon (time will be annouced, asap)
+- 🚚 **14.00** delivery of drinks by RUPP Getränke AG
+- 🛒 **18.00** snacks (fruits/candies) will be bought @ Migros
 
 **Saturday 2nd November 2019**
-- :grey_question: breakfast / 90x gipfeli -> Sutter Begg was requested, Feedback expected on Tuesday
-- :grey_question: lunch for 90 people -> JobFactory was requested, Feedback expected on Tuesday
-- :heavy_check_mark: dinner: 50x pizzas are announced and can be ordered online: https://webshop.dieci.ch (add payment note in the comments)
+- 🚚 **09.00** delivery of 90x gipfeli by Sutter Begg
+- :grey_question: **12.00** lunch for 90 people -> JobFactory was requested, Feedback expected on Tuesday
+- 💻 **14.00** place pizza order online: https://webshop.dieci.ch (add payment note in the comments)
+- 🚚 **19.00** delivery of 50x pizzas by dieci.ch
 
 **Sunday 3rd November 2019**
-- :grey_question: breakfast for 90 people -> Sutter Begg was requested, Feedback expected on Tuesday
-- :grey_question: lunch for 90 people -> JobFactory was requested, Feedback expected on Tuesday
-- :heavy_check_mark: apero: beer will be delivered on Friday, also snacks will be bought on Friday
+- :grey_question: **08.00** breakfast for 90 people -> Sutter Begg was requested, Feedback expected on Tuesday
+- :grey_question: **12.00** lunch for 90 people -> JobFactory was requested, Feedback expected on Tuesday
+- 🍺 **17.00** apero (beer and snacks, everything organized on Friday)
 
 **Monday 4th November 2019**
-- :heavy_check_mark: left-over drinks will be picked up by RUPP Getränke AG during the morning (time will be annouced, asap)  
+- 🚚 **TBA** left-over drinks will be picked up by RUPP Getränke AG during the morning (time will be annouced, asap)  
 
 
 ## Catering suppliers
@@ -55,11 +58,11 @@ Contact: Fr. Burger, +41764292909
 🍺 **Rupp Getränke AG**  (:heavy_check_mark: confirmed)  
 Contact: Hr. Oskar Rupp, info@rupp-metzerlen.ch, +41617311504
 
-🥐 **Sutter Begg** (:grey_question: requested, Feedback expected on Tuesday)  
-Contact: empfang@sutterbegg.ch, +41616859696
+🥐 **Sutter Begg** (:heavy_check_mark: confirmed)  
+Contact: Beat Stohler, b.stohler@sutterbegg.ch / empfang@sutterbegg.ch, +41616859696
 
 🍝 **JobFactory** (:grey_question: requested, Feedback expected on Tuesday)  
 Contact: Fr. Katja Kelm, +41615600183, restaurant@jobfactory.ch  
 
-_Migros Catering_  (❌ request was rejected / overbooked.)  
+_Migros Catering_  (❌ request was rejected / overbooked)  
 Contact: catering-services@migrosbasel.ch
