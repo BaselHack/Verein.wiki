@@ -66,3 +66,16 @@ Contact: Fr. Katja Kelm, +41615600183, restaurant@jobfactory.ch
 
 _Migros Catering_  (❌ request was rejected / overbooked)  
 Contact: catering-services@migrosbasel.ch
+
+# Shopping list
+- coffee
+- weisse tischdecke
+- candy
+- fruits
+- chips / nuts ...
+
+# Hunting list
+- post it
+- tape
+- scissors
+
