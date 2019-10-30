@@ -36,13 +36,13 @@ Catering-SPOC: [Patrick](https://github.com/strittmatter) 🖖
 
 **Saturday 2nd November 2019**
 - 🚚 **09.00** delivery of 90x gipfeli by Sutter Begg
-- :grey_question: **12.00** lunch for 90 people -> JobFactory was requested, Feedback expected on Tuesday
+- 🚚 **11.45** delivery of lunch for 90 persons by JobFactory
 - 💻 **14.00** place pizza order online: https://webshop.dieci.ch (add payment note in the comments)
 - 🚚 **19.00** delivery of 50x pizzas by dieci.ch
 
 **Sunday 3rd November 2019**
-- :grey_question: **08.00** breakfast for 90 people -> Sutter Begg was requested, Feedback expected on Tuesday
-- :grey_question: **12.00** lunch for 90 people -> JobFactory was requested, Feedback expected on Tuesday
+- 🚚 **08.00** delivery of breakfast for 90 persons by Sutter Begg
+- 🚚 **11.45** delivery of lunch for 90 persons by JobFactory
 - 🍺 **17.00** apero (beer and snacks, everything organized on Friday)
 
 **Monday 4th November 2019**
@@ -59,10 +59,10 @@ Contact: Fr. Burger, +41764292909
 Contact: Hr. Oskar Rupp, info@rupp-metzerlen.ch, +41617311504
 
 🥐 **Sutter Begg** (:heavy_check_mark: confirmed)  
-Contact: Beat Stohler, b.stohler@sutterbegg.ch / empfang@sutterbegg.ch, +41616859696
+Contact: Hr. Beat Stohler, b.stohler@sutterbegg.ch / empfang@sutterbegg.ch, +41616859696
 
-🍝 **JobFactory** (:grey_question: requested, Feedback expected on Tuesday)  
-Contact: Fr. Katja Kelm, +41615600183, restaurant@jobfactory.ch  
+🍝 **JobFactory** (:heavy_check_mark: confirmed)  
+Contact: Fr. Katja Kelm, restaurant@jobfactory.ch, +41615600183  
 
 _Migros Catering_  (❌ request was rejected / overbooked)  
 Contact: catering-services@migrosbasel.ch
