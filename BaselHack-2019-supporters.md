@@ -32,7 +32,7 @@ Catering-SPOC: [Patrick](https://github.com/strittmatter) 🖖
 ## Catering plan
 **Friday 1st November 2019**
 - 🚚 **14.00** delivery of drinks by RUPP Getränke AG
-- 🛒 **18.00** snacks (fruits/candies) will be bought @ Migros
+- 🛒 **18.00** shopping tour - see our [shopping list](https://github.com/BaselHack/Verein/wiki/BaselHack-2019-supporters#shopping-list)
 
 **Saturday 2nd November 2019**
 - 🚚 **09.00** delivery of 90x gipfeli by Sutter Begg
@@ -62,7 +62,8 @@ Contact: Hr. Oskar Rupp, info@rupp-metzerlen.ch, +41617311504
 Contact: Hr. Beat Stohler, b.stohler@sutterbegg.ch / empfang@sutterbegg.ch, +41616859696
 
 🍝 **JobFactory** (:heavy_check_mark: confirmed)  
-Contact: Fr. Katja Kelm, restaurant@jobfactory.ch, +41615600183  
+Contact (office): Fr. Katja Kelm, restaurant@jobfactory.ch, +41615600183  
+Contact (restaurant): +41615600181 (<- use this one for reaching JobFactory during the Hack / on the weekend)
 
 _Migros Catering_  (❌ request was rejected / overbooked)  
 Contact: catering-services@migrosbasel.ch
