@@ -20,7 +20,7 @@ We should have at least 2 supporters per slot
 |**Sun**| **00.00 - 08.00** support|  |  | | |
 |       | **07.30 - 10.00** food :coffee:|  |  | (on demand) | | |
 |       | **10.00 - 12.00** support|  |  | (on demand) | | |
-|       | **12.30 - 14.30** food :spaghetti:| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | |  |:heavy_check_mark: |
+|       | **12.30 - 14.30** food :spaghetti:| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | |:heavy_check_mark: |
 |       | **14.30 - 16.00** support| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: |
 |       | **17.00 - 18.30** food :tropical_drink:|  |  | :heavy_check_mark: | | :heavy_check_mark: |
 |       | **18.30 - end** cleaning up| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: |
