@@ -13,7 +13,6 @@
 | Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 | Präsident |
 | Michael Wyss | michael.wyss@bs.ch | [michaelwyss](https://github.com/michaelwyss) | 2017.05.29 | |
 | Michel Pfirter | michel.pfirter@lonza.com | [michelpfirter](https://github.com/michelpfirter) | 2017.08.11 | |
-| Nely Gaulea | nely.gaulea@mail.mcgill.ca | [nelyy](https://github.com/nelyy) | 2017.08.29 | |
 | Oliver Fritsch | oliver_fritsch@yahoo.de | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 | Eventmanagement, Technik & Catering |
 | Oliver Reist | oliver.reist@smartgate.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
 | Pascal Stucki | pascal.stucki@bs.ch | [stupas](https://github.com/stupas) | 2017.10.18 | |
