@@ -11,8 +11,8 @@
     - [2019](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2019)
     - [2017](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2017)
   - Workshop
-    - [Strategy 2018](https://github.com/BaselHack/Verein/wiki/Strategy-Workshop-Tuesday-2018-01-09)
     - [Kickoff 2020](https://github.com/BaselHack/Verein/wiki/Kickoff-2020)
+    - [Strategy 2018](https://github.com/BaselHack/Verein/wiki/Strategy-Workshop-Tuesday-2018-01-09)
 - **People**
   - [Members](https://github.com/BaselHack/Verein/wiki/Mitglieder)
     - [Join us](https://github.com/BaselHack/Verein/wiki/Mitglied-werden)
