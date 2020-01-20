@@ -1,36 +1,37 @@
 - **Meeting minutes**
   - Mitgliederversammlung
-    - [Mitgliederversammlung BaselHack 2020](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2020)
-    - [Mitgliederversammlung BaselHack 2019](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2019)
-    - [Mitgliederversammlung BaselHack 2018](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2018)
+    - [2020](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2020)
+    - [2019](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2019)
+    - [2018](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2018)
   - Sync
-    - [Sync 2019](https://github.com/BaselHack/Verein/wiki/Monthly-Sync-2019)
-    - [Monthly Sync 2018](https://github.com/BaselHack/Verein/wiki/Monthly-Sync-2018)
-    - [Protokolle 2017](https://github.com/BaselHack/Verein/wiki/Protokolle-2017)
+    - [2019](https://github.com/BaselHack/Verein/wiki/Monthly-Sync-2019)
+    - [2018](https://github.com/BaselHack/Verein/wiki/Monthly-Sync-2018)
+    - [2017](https://github.com/BaselHack/Verein/wiki/Protokolle-2017)
   - Retro
-    - [Retro BaselHack 2019](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2019)
-    - [Retro BaselHack 2017](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2017)
+    - [2019](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2019)
+    - [2017](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2017)
   - Workshop
-    - [Strategy Workshop Tuesday 2018 01 09](https://github.com/BaselHack/Verein/wiki/Strategy-Workshop-Tuesday-2018-01-09)
+    - [Strategy 2018](https://github.com/BaselHack/Verein/wiki/Strategy-Workshop-Tuesday-2018-01-09)
 - **People**
   - [Members](https://github.com/BaselHack/Verein/wiki/Mitglieder)
-    - [Become a member](https://github.com/BaselHack/Verein/wiki/Mitglied-werden)
+    - [Join us](https://github.com/BaselHack/Verein/wiki/Mitglied-werden)
   - [Team](https://github.com/BaselHack/Verein/wiki/Team)
-  - [BaselHack 2019 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2019-supporters)
+  - [2019 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2019-supporters)
+  - [2017 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2017-supporters)
   - [Contacts](https://github.com/BaselHack/Verein/wiki/Contacts)
 - **Calendar**
   - [TeamUp](https://teamup.com/ks7c8r4p229bjszgu8)
     - [ics](https://ics.teamup.com/feed/ks7c8r4p229bjszgu8/6158216.ics)
-  - [event calendar 2018](https://github.com/BaselHack/Verein/wiki/event-calendar-2018)
+  - [Events 2018](https://github.com/BaselHack/Verein/wiki/event-calendar-2018)
 - **Event**
   - [Rules](https://github.com/BaselHack/Verein/wiki/Rules)
   - [Code of Conduct](https://github.com/BaselHack/Verein/wiki/Code-of-Conduct-(Verhaltenskodex))
   - [Evaluation criteria](https://github.com/BaselHack/Verein/wiki/Evaluation-criteria)
   - [Topics](https://github.com/BaselHack/Verein/wiki/Topics)
-  - [Event Schedule 2018](https://github.com/BaselHack/Verein/wiki/Event-Schedule-2018)
+  - [Schedule 2018](https://github.com/BaselHack/Verein/wiki/Event-Schedule-2018)
   - [Infos for Staff](https://github.com/BaselHack/Verein/wiki/Infos-for-Staff)
-  - [BaselHack 2019 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2019-supporters)
-  - [BaselHack 2017 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2017-supporters)
+  - [2019 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2019-supporters)
+  - [2017 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2017-supporters)
 - **Communication**
   - [Infotext EN](https://github.com/BaselHack/Verein/wiki/Infotext-EN)
   - [Infotext](https://github.com/BaselHack/Verein/wiki/Infotext)
