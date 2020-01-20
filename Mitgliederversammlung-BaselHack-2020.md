@@ -14,7 +14,7 @@
 1) Jahresbericht Finanzen und Genehmigung der Jahresrechnung 2019 :exclamation: TBD links
 1) Entlastung des Vorstandes
 1) Genehmigung des Jahresbudgets 2020 :exclamation: TBD links
-1) Anpassung Statuten
+1) Anpassung Statuten :exclamation: TBD link
    1) Adresse
    1) Befristete Mitgliedschaft
 1) Wahl des Vorstandes 
