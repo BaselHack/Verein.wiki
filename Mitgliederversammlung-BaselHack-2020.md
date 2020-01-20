@@ -9,7 +9,7 @@
 
 1) Vorstellung Vorstand
 1) Wahl der Stimmzähler
-1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2019#protokoll) der letzten Mitgliederversammlung
+1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2019#protokoll) der letzten Mitgliederversammlung :exclamation: upload file
 1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
 1) Jahresbericht Finanzen und Genehmigung der Jahresrechnung 2019 :exclamation: TBD links
 1) Entlastung des Vorstandes
