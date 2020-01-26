@@ -28,4 +28,12 @@ Vorteile bei einem Vereinssitz im ImpactHub:
 
 # Tools
 
+Verein moven auf Webseite / Sharepoint --> github repo archivieren
+
+Data github repo archivieren
+Events nach wie vor auf github. --> Template repo und eine Instanz pro Jahr
+
+
+Sharepoint / Emails bei Microsoft --> 400 CHF im Budget einplanen
+
 # Lunch together from ~ 12.30h
