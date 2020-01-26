@@ -11,8 +11,18 @@ Vorteile bei einem Vereinssitz im ImpactHub:
    - Wir können den BaselHack aktiv bei anderen CoWorking Members promoten und auch von dem Netzwerk des ImpactHubs profitieren.
    - Wir unterstützen mit commitment auch den ImpactHub in Basel und intensivieren unsere Partnerschaft
 
-Unterstützung Sabrina S. / Grafik & Design
+# Unterstützung Sabrina S. / Grafik & Design
 
 # Vorbereitung [Mitgliederversammlung](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2020)
+
+# Monthly Sync
+
+# Website Update
+
+# Sponsoring
+
+# Hack 2020
+
+# Tools
 
 # Lunch together from ~ 12.30h
