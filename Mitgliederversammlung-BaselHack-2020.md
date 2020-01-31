@@ -7,6 +7,7 @@
 
 # Traktanden
 
+1) Wahl Protokollführer
 1) Vorstellung Vorstand
 1) Wahl der Stimmzähler
 1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2019#protokoll) der letzten Mitgliederversammlung :exclamation: upload file
@@ -24,7 +25,25 @@
 :exclamation: TBD
 
 # Protokoll
+
 :exclamation: TBC during assembly
+
+Das Protokoll führt 
+Als Stimmenzähler wird ... , einstimmig.
+
+Die Vereinsversammlung ist beschlussfähig.
+
+[Protokoll der vergangenen Vereinsversammlung ](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2019#protokoll): wird genehmigt, einstimmig.
+
+Der Jahresbericht wird genehmigt, einstimmig.
+
+... legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, einstimmig.
+
+Vorstand wird entlastet.
+
+Wahl Vorstand
+
+....
 
 # Anwesenheitsliste
 :exclamation: TBC link
