@@ -111,4 +111,27 @@ Das nächste wichtige Event ist unser [Kickoff](https://github.com/BaselHack/Ver
 
 # Protokoll
 
-# Anwesenheitsliste
+Das Protokoll führt Thomas Brenzikofer
+Als Stimmenzähler wird Sebastian Fix gewählt, einstimmig.
+
+Die Vereinsversammlung ist beschlussfähig.
+
+[Protokoll der vergangenen Vereinsversammlung vom 2018 01 18](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2018#protokoll): wird genehmigt, einstimmig.
+
+Der Jahresbericht wird genehmigt, einstimmig.
+
+Dario Torado legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, einstimmig.
+
+Vorstand wird entlastet.
+
+Wahl Vorstand
+- Folgende Ressorts werden gebildet: Kommunikation, Eventmanagement, Finanzen, Sponsoring, Hackaton (Prozesse, Award, Jury & Coaches), Aktuar, Präsidium, Aktuar
+- Jedes Ressort soll von einem Vorstandsmitglied geleitet werden
+- In den Vorstand gewählt und mit der Leitung des jeweiligen Ressorts betraut werden:
+	- Matthias Cullmann, einstimmig, Präsidium
+	- Sebastien Fix, einstimmig, Kommunikation
+	- Oliver Fritsch, einstimmig, Eventmanagement
+	- Dario Todaro, einstimmig, Finanzen
+	- Vivienne Mayer, einstimmig, Hackaton
+	- Jonas Jatsch, einstimmig, Sponsoring
+	- Thomas Brenzikofer, einstimmig, Aktuar
