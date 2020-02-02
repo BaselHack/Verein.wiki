@@ -44,6 +44,8 @@ Vorstand wird entlastet.
 
 Wahl Vorstand
 
+Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig.
+
 ....
 
 # Anwesenheitsliste
