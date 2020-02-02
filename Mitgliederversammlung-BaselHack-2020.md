@@ -3,7 +3,7 @@
 # 2020 02 04
 
 * Time: 19:15 - 22:15
-* Location: Dornacherstrasse 192, 4053 Basel
+* Location: ImpactHub, Münchensteinerstrasse 274a, CH-4053 Basel
 
 # Traktanden
 
@@ -18,7 +18,7 @@
 1) Anpassung Statuten :exclamation: TBD link
    1) Adresse
    1) Befristete Mitgliedschaft
-1) Wahl des Vorstandes 
+1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 
 # Jahresbericht
@@ -28,7 +28,7 @@
 
 :exclamation: TBC during assembly
 
-Das Protokoll führt 
+Das Protokoll führt
 Als Stimmenzähler wird ... , einstimmig.
 
 Die Vereinsversammlung ist beschlussfähig.
