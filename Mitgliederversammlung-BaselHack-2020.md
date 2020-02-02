@@ -41,14 +41,14 @@ Darüber hinaus war der Hack auch im letzten Jahr an der [Fuckup Night und weite
 Mit :exclamation: TBC Teilnehmern (+ XY vorjahr 60), 12 Umgesetzen Projekten (13) ist der BaselHack 2019 erneut gewachsen.
 
 <table><tr><td valign="top">
-🥇 Gewonnen hat 2019 das Team <a href="https://github.com/davejm95/deeplastify2">Deeplastify</a> (Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel Racz) mit seiner innovativen Community Platform zur Ermittlung und Verbesserung deines Plastik-Footprints.</td><td>
-</td></tr><tr><td valign="top">
+🥇 Gewonnen hat 2019 das Team <a href="https://github.com/davejm95/deeplastify2">Deeplastify</a> (Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel Racz) mit seiner innovativen Community Platform zur Ermittlung und Verbesserung deines Plastik-Footprints.</td></tr>
+<tr><td valign="top">
 🥈 Der zweite Platz ging an Team <a href="https://github.com/fyodordev/fourier-game">Fourier Game</a> (Jonas Meier : Pascal Noser : Fedor Perejoguine : Sajanth Subramaniam) welches Mathemathik auf spielerische Weise zugänglich macht.
-</td><td>
-</td></tr><tr><td valign="top">
+</td>
+</tr><tr><td valign="top">
 🥉 Den dritten Platz erhackte sich Team <a href="https://github.com/BaselHack/chezma">ChezMa</a> (Tobias Beck : Oskar Dörfler : Jane Parani : Cathrine Pauli : Patrick Winkler) das gesundes Endes mit geringem Karbon-Footprint in 21ste Jahrhundert und zu dir bringt.
-</td><td>
-</td></tr></table>
+</td>
+</tr></table>
 
 Allen Gewinnern herzlichen Glückwunsch ...
 
