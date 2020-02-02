@@ -64,7 +64,6 @@ Grossen Anklang fand auch die neue Location. Zum ersten Mal fand der Hack im [Im
 
 ![all19](attachments/empty19.jpg)
 ![all19](attachments/ihub19.jpg)
-![all19](attachments/mick19.jpg)
 
 Danke an alle Hacker, Helfer, Juroren, Sponsoren, Partner ... ihr machts möglich!
 
