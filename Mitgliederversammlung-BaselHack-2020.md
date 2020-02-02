@@ -63,6 +63,7 @@ Die [Jury](https://gitpitch.com/BaselHack/Verein/gh-pages?p=event#/7) (Anne-Clai
 Grossen Anklang fand auch die neue Location. Zum ersten Mal fand der Hack im [Impact Hub Basel](https://basel.impacthub.net/) nur wenige hundert Meter vom bisherigen Austragungsort statt. Raum- und Soundangebot, Küche und Cosyness waren den Teams ein tolles Arbeitsumfeld. Merci ImpactHub.
 
 ![all19](attachments/ihub19.jpg)
+![all19](attachments/empty19.jpg)
 ![all19](attachments/mick19.jpg)
 
 Danke an alle Hacker, Helfer, Juroren, Sponsoren, Partner ... ihr machts möglich!
