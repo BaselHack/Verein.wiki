@@ -23,7 +23,54 @@
 1) Festsetzung des Mitgliedsbeitrages
 
 # Jahresbericht
-:exclamation: TBD
+
+## Veranstaltung
+
+### Pre- und Side Events
+
+In der Woche vor dem lezten BaselHack fanden zwei Ideation Workshops statt...
+
+1) *23. 10.* [Smart Grid Innovators wanted](https://www.facebook.com/events/525399641548177/)
+1) *24. 10.* [Health Hack Lab](https://www.facebook.com/events/2909992289028943/)
+
+Darüber hinaus war der Hack auch im letzten Jahr an der [Fuckup Night und weiteren Networking Events vertreten](https://twitter.com/BaselHack).
+
+
+### BaselHack 02/03. November 2019
+
+Mit :exclamation: TBC Teilnehmern (+ XY vorjahr 60), 12 Umgesetzen Projekten (13) ist der BaselHack 2019 erneut gewachsen.
+
+<table><tr><td valign="top">
+🥇 Gewonnen hat 2019 das Team <a href="https://github.com/davejm95/deeplastify2">Deeplastify</a> (Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel Racz) mit seiner innovativen Community Platform zur Ermittlung und Verbesserung deines Plastik-Footprints.</td><td>
+</td></tr><tr><td valign="top">
+🥈 Der zweite Platz ging an Team <a href="https://github.com/fyodordev/fourier-game">Fourier Game</a> (Jonas Meier : Pascal Noser : Fedor Perejoguine : Sajanth Subramaniam) welches Mathemathik auf spielerische Weise zugänglich macht.
+</td><td>
+</td></tr><tr><td valign="top">
+🥉 Den dritten Platz erhackte sich Team <a href="https://github.com/BaselHack/chezma">ChezMa</a> (Tobias Beck : Oskar Dörfler : Jane Parani : Cathrine Pauli : Patrick Winkler) das gesundes Endes mit geringem Karbon-Footprint in 21ste Jahrhundert und zu dir bringt.
+</td><td>
+</td></tr></table>
+
+Allen Gewinnern herzlichen Glückwunsch ...
+
+![Winners 19](attachments/winners2019.jpg)
+
+und ein grosses Danke an [alle HackerInnen](https://github.com/BaselHack/Data/wiki/Baselhack-2019).
+
+![all19](attachments/all2019.jpg)
+
+Die [Jury](https://gitpitch.com/BaselHack/Verein/gh-pages?p=event#/7) (Anne-Claire Pliska, Luc Haldimann, Patrick olivier Zbinden, Ixcjel Ruiz, Dominick Boyle) wurde auch dieses Jahr durch ein Publikumsvotum abgerundet.
+
+Grossen Anklang fand auch die neue Location. Zum ersten Mal fand der Hack im [Impact Hub Basel](https://basel.impacthub.net/) nur wenige hundert Meter vom bisherigen Austragungsort statt. Raum- und Soundangebot, Küche und Cosyness waren den Teams ein tolles Arbeitsumfeld. Merci ImpactHub.
+
+![all19](attachments/ihub19.jpg)
+![all19](attachments/mick19.jpg)
+
+Danke an alle Hacker, Helfer, Juroren, Sponsoren, Partner ... ihr machts möglich!
+
+
+## Ausblick
+
+Wir freuen uns auf den BaselHack 2020 mit euch, same place - more fun!
 
 # Protokoll
 
