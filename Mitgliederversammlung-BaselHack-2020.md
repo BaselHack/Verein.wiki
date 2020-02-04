@@ -58,12 +58,14 @@ und ein grosses Danke an [alle HackerInnen](https://github.com/BaselHack/Data/wi
 
 ![all19](attachments/all2019.jpg)
 
-Die [Jury](https://gitpitch.com/BaselHack/Verein/gh-pages?p=event#/7) (Anne-Claire Pliska, Luc Haldimann, Patrick Olivier Zbinden, Ixcjel Ruiz, Dominick Boyle) wurde auch dieses Jahr durch ein Publikumsvotum abgerundet.
+Die [Jury](https://gitpitch.com/BaselHack/Verein/gh-pages?p=event#/7) (Anne-Claire Pliska, Luc Haldimann, Patrick Olivier Zbinden, Ixchel Ruiz, Dominick Boyle) wurde auch dieses Jahr durch ein Publikumsvotum abgerundet.
 
 Grossen Anklang fand auch die neue Location. Zum ersten Mal fand der Hack im [Impact Hub Basel](https://basel.impacthub.net/) nur wenige hundert Meter vom bisherigen Austragungsort statt. Raum- und Soundangebot, Küche und Cosyness waren den Teams ein tolles Arbeitsumfeld. Merci ImpactHub.
 
 ![all19](attachments/empty19.jpg)
 ![all19](attachments/ihub19.jpg)
+
+Wir haben uns entschieden, den BaselHack auch 2020 weiterhin im Impacthub Basel statt finden zu lassen.
 
 Danke an alle Hacker, Helfer, Juroren, Sponsoren, Partner ... ihr machts möglich!
 
@@ -87,9 +89,13 @@ Die Vereinsversammlung ist beschlussfähig.
 
 Der Jahresbericht wird genehmigt, einstimmig.
 
-... legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, einstimmig.
+Dario legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, einstimmig.
+Es wird auch der Plan für 2020 besprochen.
 
-Vorstand wird entlastet.
+Vorstand wird entlastet, einstimmig.
+
+Vorschlag Statutenanpassung in 3 Bereichen
+
 
 Wahl Vorstand
 
