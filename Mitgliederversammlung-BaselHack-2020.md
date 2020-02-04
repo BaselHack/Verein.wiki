@@ -76,8 +76,10 @@ Wir freuen uns auf den BaselHack 2020 mit euch, same place - more fun!
 
 :exclamation: TBC during assembly
 
-Das Protokoll führt
-Als Stimmenzähler wird ... , einstimmig.
+Das Protokoll führt Jutta Jerlich.
+Verleihung der BaselHack Primel an Dario - er hat letzten Samstag geheiratet.
+
+Als Stimmenzähler wird Oliver Reist einstimmig (11) gewählt.
 
 Die Vereinsversammlung ist beschlussfähig.
 
