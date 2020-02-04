@@ -106,12 +106,23 @@ Diskussion der Problemen mit der Beschlussfähigkeit aufgrund der Nichterreichba
 Abstimmung zur Abstimmung über alle drei Änderungen in einer Stimmabgabe.
 Einstimmige Abstimmung - alle Änderungen wurden akzeptiert.  
 
-Wahl Vorstand
+Wahl zum Vorstand erfolgt einstimmig.
+Patrick übernimmt den Posten des Aktuators. 
 
-
-Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig.
+Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig angenommen.
 
 ....
 
 # Anwesenheitsliste
 :exclamation: TBC link
+Matthias Cullmann
+Sebastian Fix
+Andreas Gartman 
+Jonas Jatsch
+Jutta Jerlich
+Stephan Jüngling
+Vivienne Mayer
+Oliver Reist
+Dietrich Rordorf
+Patrick Strittmatter
+Dario Todaro
