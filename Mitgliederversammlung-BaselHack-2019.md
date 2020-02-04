@@ -132,6 +132,6 @@ Wahl Vorstand
 	- Sebastien Fix, einstimmig, Kommunikation
 	- Oliver Fritsch, einstimmig, Eventmanagement
 	- Dario Todaro, einstimmig, Finanzen
-	- Vivienne Mayer, einstimmig, Hackaton
+	- Patrick Strittmatter, einstimmig, Hackaton
 	- Jonas Jatsch, einstimmig, Sponsoring
 	- Thomas Brenzikofer, einstimmig, Aktuar
