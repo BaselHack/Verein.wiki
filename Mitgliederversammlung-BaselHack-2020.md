@@ -95,9 +95,19 @@ Es wird auch der Plan für 2020 besprochen.
 Vorstand wird entlastet, einstimmig.
 
 Vorschlag Statutenanpassung in 3 Bereichen
+- Zweck des Vereins 
+- Adresse des Vereins wird zun Impacthub verlegt
+- Mitgliedschaft
 
+Präsident liest den neuen Zweck des Vereins vor. Die Vernetzung wird im neuen Text zum Vereinszweck integriert.
+
+Diskussion der Problemen mit der Beschlussfähigkeit aufgrund der Nichterreichbarkeit von Mitgliedern bei der GV. Gemeinsame Formulierung der Textänderung zur Mitgliedschaft.
+
+Abstimmung zur Abstimmung über alle drei Änderungen in einer Stimmabgabe.
+Einstimmige Abstimmung - alle Änderungen wurden akzeptiert.  
 
 Wahl Vorstand
+
 
 Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig.
 
