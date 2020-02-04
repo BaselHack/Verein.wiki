@@ -115,14 +115,14 @@ Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig angenommen.
 
 # Anwesenheitsliste
 :exclamation: TBC link
-Matthias Cullmann
-Sebastian Fix
-Andreas Gartman 
-Jonas Jatsch
-Jutta Jerlich
-Stephan Jüngling
-Vivienne Mayer
-Oliver Reist
-Dietrich Rordorf
-Patrick Strittmatter
+Matthias Cullmann,
+Sebastian Fix,
+Andreas Gartman, 
+Jonas Jatsch,
+Jutta Jerlich,
+Stephan Jüngling,
+Vivienne Mayer,
+Oliver Reist,
+Dietrich Rordorf,
+Patrick Strittmatter,
 Dario Todaro
