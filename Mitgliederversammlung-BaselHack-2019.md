@@ -120,7 +120,7 @@ Die Vereinsversammlung ist beschlussfähig.
 
 Der Jahresbericht wird genehmigt, einstimmig.
 
-Dario Torado legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, einstimmig.
+Dario Todaro legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, einstimmig.
 
 Vorstand wird entlastet.
 
