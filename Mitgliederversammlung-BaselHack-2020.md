@@ -12,9 +12,9 @@
 1) Wahl der Stimmzähler
 1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2019#protokoll) der letzten Mitgliederversammlung
 1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
-1) Jahresbericht Finanzen und Genehmigung der Jahresrechnung 2019 :exclamation: TBD links
+1) [Jahresbericht Finanzen]((https://docs.google.com/document/d/1hEF_z1n_wjBcip1gxKglWUBFwPrDBtKnUpoNhN85rsY/edit)) und Genehmigung der [Jahresrechnung 2019](https://docs.google.com/spreadsheets/d/1Ia1ehw3Q6DnTEKi9LFz8SmN1WE2v-_5lfWfSJcVi6vI/edit#gid=1175137189)
 1) Entlastung des Vorstandes
-1) Genehmigung des Jahresbudgets 2020 :exclamation: TBD links
+1) Genehmigung des [Jahresbudgets 2020](https://docs.google.com/spreadsheets/d/1Ia1ehw3Q6DnTEKi9LFz8SmN1WE2v-_5lfWfSJcVi6vI/edit#gid=1175137189)
 1) Anpassung [Statuten](attachments/20200204_Statuten_Baselhack.odt)
    1) Zweck
    1) Adresse
