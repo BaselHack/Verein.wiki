@@ -58,7 +58,7 @@ und ein grosses Danke an [alle HackerInnen](https://github.com/BaselHack/Data/wi
 
 ![all19](attachments/all2019.jpg)
 
-Die [Jury](https://gitpitch.com/BaselHack/Verein/gh-pages?p=event#/7) (Anne-Claire Pliska, Luc Haldimann, Patrick olivier Zbinden, Ixcjel Ruiz, Dominick Boyle) wurde auch dieses Jahr durch ein Publikumsvotum abgerundet.
+Die [Jury](https://gitpitch.com/BaselHack/Verein/gh-pages?p=event#/7) (Anne-Claire Pliska, Luc Haldimann, Patrick Olivier Zbinden, Ixcjel Ruiz, Dominick Boyle) wurde auch dieses Jahr durch ein Publikumsvotum abgerundet.
 
 Grossen Anklang fand auch die neue Location. Zum ersten Mal fand der Hack im [Impact Hub Basel](https://basel.impacthub.net/) nur wenige hundert Meter vom bisherigen Austragungsort statt. Raum- und Soundangebot, Küche und Cosyness waren den Teams ein tolles Arbeitsumfeld. Merci ImpactHub.
 
