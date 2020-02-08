@@ -111,8 +111,6 @@ Patrick übernimmt den Posten des Aktuators.
 
 Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig angenommen.
 
-....
-
 # Anwesenheitsliste
 
 - Matthias Cullmann,
