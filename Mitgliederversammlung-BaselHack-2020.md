@@ -123,4 +123,5 @@ Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig angenommen.
 - Patrick Strittmatter,
 - Dario Todaro
 
-:exclamation: TBC link scan with signatures
+Siehe [Anwesenheitsliste](attachments/VV_20200204_Praesenzliste.pdf)
+
