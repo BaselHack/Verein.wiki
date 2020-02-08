@@ -102,9 +102,7 @@ Präsident liest den neuen Zweck des Vereins vor. Die Vernetzung wird im neuen T
 Diskussion der Problemen mit der Beschlussfähigkeit aufgrund der Nichterreichbarkeit von Mitgliedern bei der GV. Gemeinsame Formulierung der Textänderung zur Mitgliedschaft.
 
 Abstimmung zur Abstimmung über alle drei Änderungen in einer Stimmabgabe.
-Einstimmige Abstimmung - alle Änderungen wurden akzeptiert.  
-
-:exclamation: TBC link scan with signatures
+Einstimmige Abstimmung - alle Änderungen wurden akzeptiert. Siehe [Statuten](https://github.com/BaselHack/Verein/blob/gh-pages/statuten/BaselHack_Statuen.pdf)
 
 Wahl zum Vorstand erfolgt einstimmig.
 Patrick übernimmt den Posten des Aktuators. 
