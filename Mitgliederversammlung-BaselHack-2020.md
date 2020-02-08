@@ -38,7 +38,7 @@ Darüber hinaus war der Hack auch im letzten Jahr an der [Fuckup Night und weite
 
 ### BaselHack 02/03. November 2019
 
-Mit :exclamation: TBC Teilnehmern (+ XY vorjahr 60), 12 Umgesetzen Projekten (13) ist der BaselHack 2019 erneut gewachsen.
+Mit über 80 Teilnehmern (+20 zum Vorjahr) und 12 Umgesetzen Projekten (+3) ist der BaselHack 2019 erneut gewachsen.
 
 <table><tr><td valign="top">
 🥇 Gewonnen hat 2019 das Team <a href="https://github.com/davejm95/deeplastify2">Deeplastify</a> (Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel Racz) mit seiner innovativen Community Platform zur Ermittlung und Verbesserung deines Plastik-Footprints.</td></tr>
@@ -76,8 +76,6 @@ Wir freuen uns auf den BaselHack 2020 - 31.10.2020 und 1.11.2020 - mit euch, sam
 
 # Protokoll
 
-:exclamation: TBC during assembly
-
 Das Protokoll führt Jutta Jerlich.
 Verleihung der BaselHack Primel an Dario - er hat letzten Samstag geheiratet.
 
@@ -106,6 +104,8 @@ Diskussion der Problemen mit der Beschlussfähigkeit aufgrund der Nichterreichba
 Abstimmung zur Abstimmung über alle drei Änderungen in einer Stimmabgabe.
 Einstimmige Abstimmung - alle Änderungen wurden akzeptiert.  
 
+:exclamation: TBC link scan with signatures
+
 Wahl zum Vorstand erfolgt einstimmig.
 Patrick übernimmt den Posten des Aktuators. 
 
@@ -114,15 +114,17 @@ Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig angenommen.
 ....
 
 # Anwesenheitsliste
-:exclamation: TBC link
-Matthias Cullmann,
-Sebastian Fix,
-Andreas Gartman, 
-Jonas Jatsch,
-Jutta Jerlich,
-Stephan Jüngling,
-Vivienne Mayer,
-Oliver Reist,
-Dietrich Rordorf,
-Patrick Strittmatter,
-Dario Todaro
+
+- Matthias Cullmann,
+- Sebastian Fix,
+- Andreas Gartman, 
+- Jonas Jatsch,
+- Jutta Jerlich,
+- Stephan Jüngling,
+- Vivienne Mayer,
+- Oliver Reist,
+- Dietrich Rordorf,
+- Patrick Strittmatter,
+- Dario Todaro
+
+:exclamation: TBC link scan with signatures
