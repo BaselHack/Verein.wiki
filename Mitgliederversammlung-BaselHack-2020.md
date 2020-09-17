@@ -104,8 +104,15 @@ Diskussion der Problemen mit der Beschlussfähigkeit aufgrund der Nichterreichba
 Abstimmung zur Abstimmung über alle drei Änderungen in einer Stimmabgabe.
 Einstimmige Abstimmung - alle Änderungen wurden akzeptiert. Siehe [Statuten](https://github.com/BaselHack/Verein/blob/gh-pages/statuten/BaselHack_Statuen.pdf)
 
-Wahl zum Vorstand erfolgt einstimmig.
-Patrick übernimmt den Posten des Aktuators. 
+In den Vorstand werden einstimmig gewählt
+
+| Name| Github | Ressort |
+| ------| ----- | ------ |
+| Dario Todaro | [ dariotodaro](https://github.com/dariotodaro) | Finanzen |
+| Jonas Jatsch | [JJatsch](https://github.com/JJatsch) | Sponsoring |
+| Matthias Cullmann |[culmat](https://github.com/culmat)  | Präsident |
+| Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | Aktuar|
+| Sebastian Fix | [StanBarrows](https://github.com/StanBarrows)  | Kommunikation |
 
 Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig angenommen.
 
