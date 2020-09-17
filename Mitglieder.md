@@ -8,7 +8,7 @@
 | Jonas Jatsch | jonas.jatsch@baloise.ch | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | Sponsoring |
 | Jutta Jerlich | jutta.jerlich@gmail.com |  [jjerlich](https://github.com/jjerlich) | 2017.07.06 | |
 | Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 | Präsident |
-| Oliver Fritsch | oliver_fritsch@yahoo.de | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 | Eventmanagement, Technik & Catering |
+| Oliver Fritsch | oliver_fritsch@yahoo.de | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 |  |
 | Oliver Reist | oliver.reist@smartgate.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
 | Patrick Strittmatter | patrick.strittmatter@actemium.ch | [strittmatter](https://github.com/strittmatter) | GV2019 |  Aktuar|
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 | |
