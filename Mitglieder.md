@@ -2,7 +2,7 @@
 | ------| ----- | ------ | -------------- |------------------ |
 | Andres Gartmann | andres.gartmann@gmx.ch | [andgart](https://github.com/andgart) | 2018.09.08 | |
 | Christoph Schmid | Christoph-D.Schmid@swissonline.ch |  [schmidchr](https://github.com/schmidchr) | 2017.08.17 |  |
-| Dario Todaro | dario.todaro@bluesky-it.ch | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Finanzen |
+| Dario Todaro | dario.todaro1@gmail.com  | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Finanzen |
 | Dietrich Rordorf | [drordorf@gmail.com](mailto:drordorf@gmail.com) | [rordi](https://github.com/rordi) | GV2019 | |
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 | |
 | Jonas Jatsch | jonas.jatsch@baloise.ch | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | Sponsoring |
