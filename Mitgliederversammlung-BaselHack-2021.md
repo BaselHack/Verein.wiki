@@ -1,8 +1,8 @@
 <img src="https://baselhack.github.io/Verein/images/jahrebericht2019/baselhack_black.png" align="right" width="30%" height="30%">
 
-# 2021 0x 0y
+# 2021 05 05
 
-* Time: 19:15 - 22:15
+* Time: 18:00 - 21:00
 * Location: https://bbb.ch-open.ch/b/mat-xeq-kwd
 
 # Traktanden
