@@ -68,7 +68,15 @@ Danke an alle Hacker, Helfer, Juroren, Sponsoren, Partner ... ihr machts möglic
 
 ## Ausblick
 
-Wir freuen uns auf den BaselHack 2021 - 🚧.🚧.2020 und 🚧.🚧.2020 - mit euch, same place - more fun!
+Für dieses Jahr sehen wir die folgenden Optionen
+
+* Hack wie gehabt im ImpactHub unter der Voraussetzung dass es COVID-technisch möglich ist
+  * erschwerte Sponsoren-Suche
+* Online Hack selbstorganisiert als BaselHack
+  * erschwerte Sponsoren-Suche, weniger Leistungen für die Sponsoren. Finden wir hier neue Formate, z.B. Präsentationen 
+* Ein Jahr Pause
+* Physisch & Online planen ❌ --> doppelter Aufwand halber Nutzen. Option verworfen.
+
 
 # 🚧Protokoll
 
