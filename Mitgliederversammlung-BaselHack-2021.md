@@ -1,6 +1,6 @@
 <img src="https://baselhack.github.io/Verein/images/jahrebericht2019/baselhack_black.png" align="right" width="30%" height="30%">
 
-# 2020 0x 0y
+# 2021 0x 0y
 
 * Time: 19:15 - 22:15
 * Location: https://bbb.ch-open.ch/b/mat-xeq-kwd
@@ -12,13 +12,13 @@
 1) Wahl der Stimmzähler
 1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2020#protokoll) der letzten Mitgliederversammlung
 1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
-1) [Jahresbericht Finanzen](https://docs.google.com/spreadsheets/d/1d34HiVcPBifjqlxfBDeeBKGZ5woGF4TOaDNsKGjWCuE/) und Genehmigung der [Jahresrechnung 2019](https://docs.google.com/spreadsheets/d/1Ia1ehw3Q6DnTEKi9LFz8SmN1WE2v-_5lfWfSJcVi6vI/edit#gid=1175137189)
+1) 🚧[Jahresbericht Finanzen](https://docs.google.com/spreadsheets/d/1d34HiVcPBifjqlxfBDeeBKGZ5woGF4TOaDNsKGjWCuE/) und Genehmigung der [Jahresrechnung 2019](https://docs.google.com/spreadsheets/d/1Ia1ehw3Q6DnTEKi9LFz8SmN1WE2v-_5lfWfSJcVi6vI/edit#gid=1175137189)
 1) Entlastung des Vorstandes
-1) Genehmigung des [Jahresbudgets 2020](https://docs.google.com/spreadsheets/d/1Ia1ehw3Q6DnTEKi9LFz8SmN1WE2v-_5lfWfSJcVi6vI/)
+1) Genehmigung des 🚧[Jahresbudgets 2020](https://docs.google.com/spreadsheets/d/1Ia1ehw3Q6DnTEKi9LFz8SmN1WE2v-_5lfWfSJcVi6vI/)
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 
-# Jahresbericht
+# 🚧 Jahresbericht
 
 ## Veranstaltung
 
@@ -70,37 +70,27 @@ Danke an alle Hacker, Helfer, Juroren, Sponsoren, Partner ... ihr machts möglic
 
 Wir freuen uns auf den BaselHack 2020 - 31.10.2020 und 1.11.2020 - mit euch, same place - more fun!
 
-# Protokoll
+# 🚧Protokoll
 
-Das Protokoll führt Jutta Jerlich.
-Verleihung der BaselHack Primel an Dario - er hat letzten Samstag geheiratet.
+Das Protokoll führt ...
+.
 
-Als Stimmenzähler wird Oliver Reist einstimmig (11) gewählt.
+Als Stimmenzähler wird ... (..) gewählt.
 
 Die Vereinsversammlung ist beschlussfähig.
 
-[Protokoll der vergangenen Vereinsversammlung ](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2019#protokoll): wird genehmigt, einstimmig.
+[Protokoll der vergangenen Vereinsversammlung ](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2012#protokoll): wird genehmigt, ...
 
-Der Jahresbericht wird genehmigt, einstimmig.
+Der Jahresbericht wird genehmigt, ...
 
-Dario legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, einstimmig.
-Es wird auch der Plan für 2020 besprochen.
+Dario legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, ....
+Es wird auch der Plan für 2021 besprochen.
 
-Vorstand wird entlastet, einstimmig.
+Vorstand wird entlastet, ....
 
-Vorschlag Statutenanpassung in 3 Bereichen
-- Zweck des Vereins 
-- Adresse des Vereins wird zun Impacthub verlegt
-- Mitgliedschaft
 
-Präsident liest den neuen Zweck des Vereins vor. Die Vernetzung wird im neuen Text zum Vereinszweck integriert.
 
-Diskussion der Problemen mit der Beschlussfähigkeit aufgrund der Nichterreichbarkeit von Mitgliedern bei der GV. Gemeinsame Formulierung der Textänderung zur Mitgliedschaft.
-
-Abstimmung zur Abstimmung über alle drei Änderungen in einer Stimmabgabe.
-Einstimmige Abstimmung - alle Änderungen wurden akzeptiert. Siehe [Statuten](https://github.com/BaselHack/Verein/blob/gh-pages/statuten/BaselHack_Statuen.pdf)
-
-In den Vorstand werden einstimmig gewählt
+In den Vorstand werden ... gewählt
 
 | Name| Github | Ressort |
 | ------| ----- | ------ |
@@ -110,21 +100,11 @@ In den Vorstand werden einstimmig gewählt
 | Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | Aktuar|
 | Sebastian Fix | [StanBarrows](https://github.com/StanBarrows)  | Kommunikation |
 
-Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, einstimmig angenommen.
+Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, ... angenommen.
 
 # Anwesenheitsliste
 
-- Matthias Cullmann,
-- Sebastian Fix,
-- Andreas Gartman, 
-- Jonas Jatsch,
-- Jutta Jerlich,
-- Stephan Jüngling,
-- Vivienne Mayer,
-- Oliver Reist,
-- Dietrich Rordorf,
-- Patrick Strittmatter,
-- Dario Todaro
+- ...
 
-Siehe [Anwesenheitsliste](attachments/VV_20200204_Praesenzliste.pdf)
+🚧 Brauchen wir eine physische Präsenz? Denke Nein ... Siehe [Anwesenheitsliste](attachments/VV_20200204_Praesenzliste.pdf)
 
