@@ -68,7 +68,7 @@ Danke an alle Hacker, Helfer, Juroren, Sponsoren, Partner ... ihr machts möglic
 
 ## Ausblick
 
-Wir freuen uns auf den BaselHack 2020 - 31.10.2020 und 1.11.2020 - mit euch, same place - more fun!
+Wir freuen uns auf den BaselHack 2021 - 🚧.🚧.2020 und 🚧.🚧.2020 - mit euch, same place - more fun!
 
 # 🚧Protokoll
 
