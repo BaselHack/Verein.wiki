@@ -14,7 +14,7 @@
 1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
 1) 🚧[Jahresbericht Finanzen](https://docs.google.com/spreadsheets/d/1d34HiVcPBifjqlxfBDeeBKGZ5woGF4TOaDNsKGjWCuE/) und Genehmigung der [Jahresrechnung 2019](https://docs.google.com/spreadsheets/d/1Ia1ehw3Q6DnTEKi9LFz8SmN1WE2v-_5lfWfSJcVi6vI/edit#gid=1175137189)
 1) Entlastung des Vorstandes
-1) Genehmigung des 🚧[Jahresbudgets 2020](https://docs.google.com/spreadsheets/d/1Ia1ehw3Q6DnTEKi9LFz8SmN1WE2v-_5lfWfSJcVi6vI/)
+1) Genehmigung des 🚧[Jahresbudgets 2021](https://docs.google.com/spreadsheets/d/1iQw0xpAJM9XU2NmZ_uMuNObvBDzyaxtbEHarP6OtoU8/)
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 
