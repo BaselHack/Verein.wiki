@@ -39,32 +39,15 @@ Mit über 72 Angemeldeten und 6 Umgesetzen Projekten ist der BaselHack 2020 trot
 🥇 Den Baselhack CODING AWARD gewonnen hat das Team Green Waste aus der #LessWaste Challenge (Christian Leighton : Diana Tapia Cruz : Joel Zimmerli : Sonja Grässlin : Victor Parmar).</td></tr>
 <tr><td valign="top">
 
-Mehr über die weiteren CHallenges und Teams [hier](https://github.com/BaselHack/Data/wiki/Baselhack-2020-Teams-&-Jury)
+Mehr über die weiteren Challenges und Teams [hier](https://github.com/BaselHack/Data/wiki/Baselhack-2020-Teams-&-Jury)
 </tr></table>
-
-Allen Gewinnern herzlichen Glückwunsch ...
-
-![Winners 19](attachments/winners2019.jpg)
-
-und ein grosses Danke an [alle HackerInnen](https://github.com/BaselHack/Data/wiki/Baselhack-2019).
-
-![all19](attachments/all2019.jpg)
-
-Die [Jury](https://gitpitch.com/BaselHack/Verein/gh-pages?p=event#/7) (Anne-Claire Pliska, Luc Haldimann, Patrick Olivier Zbinden, Ixchel Ruiz, Dominick Boyle) wurde auch dieses Jahr durch ein Publikumsvotum abgerundet.
-
-Grossen Anklang fand auch die neue Location. Zum ersten Mal fand der Hack im [Impact Hub Basel](https://basel.impacthub.net/) nur wenige hundert Meter vom bisherigen Austragungsort statt. Raum- und Soundangebot, Küche und Cosyness waren den Teams ein tolles Arbeitsumfeld. Merci ImpactHub.
-
-![all19](attachments/empty19.jpg)
-![all19](attachments/ihub19.jpg)
-
-Wir haben uns entschieden, den BaselHack auch 2020 weiterhin im Impacthub Basel statt finden zu lassen.
 
 Danke an alle Hacker, Helfer, Juroren, Sponsoren, Partner ... ihr machts möglich!
 
 
 ## Ausblick
 
-Für dieses Jahr sehen wir die folgenden Optionen
+Für das Jahr 2021 sehen wir die folgenden Optionen
 
 * Hack wie gehabt im ImpactHub unter der Voraussetzung dass es COVID-technisch möglich ist
   * erschwerte Sponsoren-Suche
@@ -109,6 +92,8 @@ Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, ... angenommen.
 # Anwesenheitsliste
 
 - ...
+
+--> Als screen shot 
 
 🚧 Brauchen wir eine physische Präsenz? Denke Nein ... Siehe [Anwesenheitsliste](attachments/VV_20200204_Praesenzliste.pdf)
 
