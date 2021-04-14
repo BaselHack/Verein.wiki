@@ -11,7 +11,7 @@
 1) Vorstellung Vorstand
 1) Wahl der Stimmzähler
 1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2020#protokoll) der letzten Mitgliederversammlung
-1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands - [Baselhack & Climathon 2020](https://github.com/BaselHack/Data/wiki/Baselhack-2020-Teams-&-Jury)
+1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
 1) 🚧[Jahresbericht Finanzen](https://docs.google.com/spreadsheets/d/1d34HiVcPBifjqlxfBDeeBKGZ5woGF4TOaDNsKGjWCuE/) und Genehmigung der [Jahresrechnung 2019](https://docs.google.com/spreadsheets/d/1Ia1ehw3Q6DnTEKi9LFz8SmN1WE2v-_5lfWfSJcVi6vI/edit#gid=1175137189)
 1) Entlastung des Vorstandes
 1) Genehmigung des 🚧[Jahresbudgets 2021](https://docs.google.com/spreadsheets/d/1iQw0xpAJM9XU2NmZ_uMuNObvBDzyaxtbEHarP6OtoU8/)
@@ -22,22 +22,28 @@
 
 ## Veranstaltung
 
-### Pre- und Side Events
+[Baselhack & Climathon 2020](https://github.com/BaselHack/Data/wiki/Baselhack-2020-Teams-&-Jury)
+
+### Pre-Events
 
 In der Woche vor dem lezten BaselHack fanden zwei Ideation Workshops statt...
 
 1) *23. 10.* [Smart Grid Innovators wanted](https://www.facebook.com/events/525399641548177/)
 1) *24. 10.* [Health Hack Lab](https://www.facebook.com/events/2909992289028943/)
 
-Darüber hinaus war der Hack auch im letzten Jahr an der [Fuckup Night und weiteren Networking Events vertreten](https://twitter.com/BaselHack).
+### Pre-Event: Swiss Digital Days
+1) 01.11.2020 | 14:00 - 15:30
+ [The Art of Collaboration and Cocreation](https://www.digitaltage.swiss/en/programm/the-art-of-collaboration-and-co-creation/) with Jutta Jerlich 
+2) 02.11.2020 | 19:00 - 20:30
+ [Technology vs Human Touch in Recruiting](https://www.digitaltage.swiss/en/programm/technology-vs-human-touch-in-recruiting/) with Damaris Meier 
 
 
-### BaselHack 02/03. November 2019
+### BaselHack 13/14. November 2020
 
-Mit über 80 Teilnehmern (+20 zum Vorjahr) und 12 Umgesetzen Projekten (+3) ist der BaselHack 2019 erneut gewachsen.
+Mit über 72 Angemeldeten und 6 Umgesetzen Projekten ist der BaselHack 2020 trotz der ausserewöhnlichen Situation präsent gewesen. Das freut uns sehr.
 
 <table><tr><td valign="top">
-🥇 Gewonnen hat 2019 das Team <a href="https://github.com/davejm95/deeplastify2">Deeplastify</a> (Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel Racz) mit seiner innovativen Community Platform zur Ermittlung und Verbesserung deines Plastik-Footprints.</td></tr>
+🥇 Gewonnen hat das Team <a href="https://github.com/davejm95/deeplastify2">Deeplastify</a> (Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel Racz) mit seiner innovativen Community Platform zur Ermittlung und Verbesserung deines Plastik-Footprints.</td></tr>
 <tr><td valign="top">
 🥈 Der zweite Platz ging an Team <a href="https://github.com/fyodordev/fourier-game">Fourier Game</a> (Jonas Meier : Pascal Noser : Fedor Perejoguine : Sajanth Subramaniam) welches Mathemathik auf spielerische Weise zugänglich macht.
 </td>
