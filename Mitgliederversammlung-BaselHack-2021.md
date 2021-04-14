@@ -24,13 +24,6 @@
 
 [Baselhack & Climathon 2020](https://github.com/BaselHack/Data/wiki/Baselhack-2020-Teams-&-Jury)
 
-### Pre-Events
-
-In der Woche vor dem lezten BaselHack fanden zwei Ideation Workshops statt...
-
-1) *23. 10.* [Smart Grid Innovators wanted](https://www.facebook.com/events/525399641548177/)
-1) *24. 10.* [Health Hack Lab](https://www.facebook.com/events/2909992289028943/)
-
 ### Pre-Event: Swiss Digital Days
 1) 01.11.2020 | 14:00 - 15:30
  [The Art of Collaboration and Cocreation](https://www.digitaltage.swiss/en/programm/the-art-of-collaboration-and-co-creation/) with Jutta Jerlich 
