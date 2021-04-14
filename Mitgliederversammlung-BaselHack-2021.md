@@ -36,13 +36,10 @@
 Mit über 72 Angemeldeten und 6 Umgesetzen Projekten ist der BaselHack 2020 trotz der ausserewöhnlichen Situation präsent gewesen. Das freut uns sehr.
 
 <table><tr><td valign="top">
-🥇 Gewonnen hat das Team <a href="https://github.com/davejm95/deeplastify2">Deeplastify</a> (Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel Racz) mit seiner innovativen Community Platform zur Ermittlung und Verbesserung deines Plastik-Footprints.</td></tr>
+🥇 Den Baselhack CODING AWARD gewonnen hat das Team Green Waste aus der #LessWaste Challenge (Christian Leighton : Diana Tapia Cruz : Joel Zimmerli : Sonja Grässlin : Victor Parmar).</td></tr>
 <tr><td valign="top">
-🥈 Der zweite Platz ging an Team <a href="https://github.com/fyodordev/fourier-game">Fourier Game</a> (Jonas Meier : Pascal Noser : Fedor Perejoguine : Sajanth Subramaniam) welches Mathemathik auf spielerische Weise zugänglich macht.
-</td>
-</tr><tr><td valign="top">
-🥉 Den dritten Platz erhackte sich Team <a href="https://github.com/BaselHack/chezma">ChezMa</a> (Tobias Beck : Oskar Dörfler : Jane Parani : Cathrine Pauli : Patrick Winkler) das gesundes Endes mit geringem Karbon-Footprint in 21ste Jahrhundert und zu dir bringt.
-</td>
+
+Mehr über die weiteren CHallenges und Teams [hier](https://github.com/BaselHack/Data/wiki/Baselhack-2020-Teams-&-Jury)
 </tr></table>
 
 Allen Gewinnern herzlichen Glückwunsch ...
