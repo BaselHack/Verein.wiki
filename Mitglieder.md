@@ -5,7 +5,7 @@
 | Dario Todaro | dario.todaro1@gmail.com  | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Finanzen |
 | Dietrich Rordorf | [drordorf@gmail.com](mailto:drordorf@gmail.com) | [rordi](https://github.com/rordi) | GV2019 | |
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 | |
-| Jonas Jatsch | jonas.jatsch@baloise.ch | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | Sponsoring |
+| Jonas Jatsch | jonasjatsch@gmx.net | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | Sponsoring |
 | Jutta Jerlich | jutta.jerlich@gmail.com |  [jjerlich](https://github.com/jjerlich) | 2017.07.06 | |
 | Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 | Präsident |
 | Oliver Fritsch | oliver_fritsch@yahoo.de | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 |  |
