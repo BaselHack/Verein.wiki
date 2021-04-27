@@ -18,6 +18,16 @@
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 
+# Vorstellung Vorstand
+
+| Name  | Github | Steht zur Wiederwahl | Aufgabe |
+| ------| ------ | -------------- |------------------ |
+| Dario Todaro | [ dariotodaro](https://github.com/dariotodaro) | ✔️ | Finanzen |
+| Jonas Jatsch | [JJatsch](https://github.com/JJatsch) | ❌ | Sponsoring |
+| Matthias Cullmann | [culmat](https://github.com/culmat) | ❌ | Präsident |
+| Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | ✔️ |  Aktuar |
+| Sebastian Fix | [StanBarrows](https://github.com/StanBarrows) | ❌| Kommunikation |
+
 # Jahresbericht
 
 ## Veranstaltung
