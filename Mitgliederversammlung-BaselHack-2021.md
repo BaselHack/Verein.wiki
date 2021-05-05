@@ -19,16 +19,6 @@
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 
-# Vorstellung Vorstand
-
-| Name  | Github | Steht zur Wiederwahl | Aufgabe |
-| ------| ------ | -------------- |------------------ |
-| Dario Todaro | [ dariotodaro](https://github.com/dariotodaro) | ✔️ | Finanzen |
-| Jonas Jatsch | [JJatsch](https://github.com/JJatsch) | ❌ | Sponsoring |
-| Matthias Cullmann | [culmat](https://github.com/culmat) | ❌ | Präsident |
-| Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | ✔️ |  Aktuar |
-| Sebastian Fix | [StanBarrows](https://github.com/StanBarrows) | ❌| Kommunikation |
-
 # Jahresbericht
 
 ## Veranstaltung
@@ -40,7 +30,6 @@
  [The Art of Collaboration and Cocreation](https://www.digitaltage.swiss/en/programm/the-art-of-collaboration-and-co-creation/) with Jutta Jerlich 
 2) 02.11.2020 | 19:00 - 20:30
  [Technology vs Human Touch in Recruiting](https://www.digitaltage.swiss/en/programm/technology-vs-human-touch-in-recruiting/) with Damaris Meier 
-
 
 ### BaselHack 13/14. November 2020
 
@@ -55,56 +44,125 @@ Mehr über die weiteren Challenges und Teams [hier](https://github.com/BaselHack
 
 Danke an alle Hacker, Helfer, Juroren, Sponsoren, Partner ... ihr machts möglich!
 
+# Protokoll
 
-## Ausblick
+## Formelles
 
-Für das Jahr 2021 sehen wir die folgenden Optionen
+Die Versammlung fand am 05.05.2021 statt und dauerte von 18:00 Uhr bis 19:17 Uhr.
 
-* Hack wie gehabt im ImpactHub unter der Voraussetzung dass es COVID-technisch möglich ist
-  * erschwerte Sponsoren-Suche
-* Online Hack selbstorganisiert als BaselHack
-  * erschwerte Sponsoren-Suche, weniger Leistungen für die Sponsoren. Finden wir hier neue Formate, z.B. Präsentationen 
-* Ein Jahr Pause
-* Physisch & Online planen ❌ --> doppelter Aufwand halber Nutzen. Option verworfen.
+### Anwesenheitsliste
 
+1. Matthias Cullmann
+1. Jonas Jatsch
+1. Sebastian Fix
+1. Jutta Jerlich
+1. Andres Gartmann
+1. Didi Rordorf
+1. Sabrina Scherzinger
+1. Conor
+1. Roland Brand
+1. Patrick Strittmatter
+1. _Dario Todaro - verspätet dazu gestossen_
 
-# 🚧Protokoll
+![Anwesenheitsliste / Screenshot Teilnehmer](https://github.com/BaselHack/Verein/blob/gh-pages/images/baselhack-20210505-gv-anwesenheitsliste.png)
 
-Das Protokoll führt ...
-.
+### Feststellung der Beschlussfähigkeit
+Die Vereinsversammlung ist beschlussfähig - 10 Mitglieder sind zu Beginn anwesend.
 
-Als Stimmenzähler wird ... (..) gewählt.
+### Festlegung des Protokollführer
+Das Protokoll führt [Patrick Strittmatter](https://github.com/strittmatter).
 
-Die Vereinsversammlung ist beschlussfähig.
+### Wahl des Stimmzähler
+Als Stimmenzähler wird [Patrick Strittmatter](https://github.com/strittmatter) gewählt - mit 8x Dafür-Stimmen und 2x Enthaltungen.
 
-[Protokoll der vergangenen Vereinsversammlung ](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2012#protokoll): wird genehmigt, ...
+## Rückblick 2020
 
-Der Jahresbericht wird genehmigt, ...
+### Vorstellung Vorstand
 
-Dario legt Kassenbericht vor und gibt Erklärung. Der Kassenbericht wird genehmigt, ....
-Es wird auch der Plan für 2021 besprochen.
+| Name  | Github | Steht zur Wiederwahl | Aufgabe |
+| ------| ------ | -------------- |------------------ |
+| Dario Todaro | [ dariotodaro](https://github.com/dariotodaro) | ✔️ | Finanzen |
+| Jonas Jatsch | [JJatsch](https://github.com/JJatsch) | ❌ | Sponsoring |
+| Matthias Cullmann | [culmat](https://github.com/culmat) | ❌ | Präsident |
+| Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | ✔️ |  Aktuar |
+| Sebastian Fix | [StanBarrows](https://github.com/StanBarrows) | ❌| Kommunikation |
 
-Vorstand wird entlastet, ....
+### Genehmigung des Protokolls der vergangenen Vereinsversammlung
+Das [Protokoll der vergangenen Vereinsversammlung ](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2020#protokoll) wird genehmigt - mit 9x Dafür-Stimmen und 1x Enthaltung.
 
+### Vorstellung Jahresbericht
+Der Vorstand präsentiert den Jahresbericht 2020 und berichtet über die gemachten Erfahrungen während der speziellen Situation im vergangen Jahr.
+Der Jahresbericht wird genehmigt - mit 9x Dafür-Stimmen und 1x Enthaltung.
 
+### Vorstellung Kassenbericht 
+Matthias stellt den Kassenbericht 2020 vor, gibt Erklärung und beantwortet Fragen.
 
-In den Vorstand werden ... gewählt
+### Entlastung des Vorstands
+Matthias erklärt die Bedeutung der _Entlastung des Vorstands_ für die Anwesenden und weist darauf hin, dass der Vorstand nicht mit dem persönlichen Vermögen für den Verein haftbar ist. Es wird angemerkt, dass es keine offenen Forderungen bestehen.
 
-| Name| Github | Ressort |
-| ------| ----- | ------ |
-| Dario Todaro | [ dariotodaro](https://github.com/dariotodaro) | Finanzen |
-| Jonas Jatsch | [JJatsch](https://github.com/JJatsch) | Sponsoring |
-| Matthias Cullmann |[culmat](https://github.com/culmat)  | Präsident |
-| Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | Aktuar|
-| Sebastian Fix | [StanBarrows](https://github.com/StanBarrows)  | Kommunikation |
+Der Vorstand wird entlastet - mit 5x Dafür-Stimmen und 1x Enthaltung (Vorstand selbst ist nicht stimmberechtigt).
 
-Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt, ... angenommen.
+## Ausblick 2021
 
-# Anwesenheitsliste
+### Mögliche Varianten
+Auf Grund der aktuellen Situation ist weiterhin ungewiss, in welcher Form der BaselHack 2021 organisiert werden kann:
+- Präsenz-Hack (klassische Variante vor Ort)
+- Online-Hack (eigenständig od. zusammen mit anderer Organisation)
+- "Pause" / kein Hack in 2021
+- Hybrid-Variante
 
-- ...
+### Budget 2021
+Matthias stellt eine Kostenschätzung für die unterschiedlichen Durchführungs-Varianten vor, wesentliche Punkte:
 
---> Als screen shot 
+- Das vorgestellte Kommunikations-Budget wurde im Vergleich zu 2020 reduziert mit der Bitte um ehrenamtliche Unterstützung
+- Die unterschiedlichen Varianten generieren unterschiedliche Kosten (Miete Location <-> Miete Online-Tool)
+- Auch die Variante "Pause / kein Hack in 2021" würde gewisse Kosten generiere, wenn gleich im geringen Umfang
+- Vereinskosten wurden bereits reduziert (Kündigung Subscriptions bei Microsoft und ImpactHub)
+- Ggf. kann der Verein als 'gemeinnützig' anerkannt werden, wodurch der Verein von div. Vergünstigungen profitieren könnte
+- Präsenz-Hack am attraktivsten für Sponsoren (Auslage von GiveAways, JobWall, etc.)
+- Es wird angemerkt, dass das vorgesehene Budget an die effektiven Einnahmen angepasst werden darf
 
-🚧 Brauchen wir eine physische Präsenz? Denke Nein ... Siehe [Anwesenheitsliste](attachments/VV_20200204_Praesenzliste.pdf)
+Das Budget 2021 wird genehmigt - mit 10x Dafür-Stimmen und 1x Enthaltung. (Dario ist zwischenzeitlich zur Versammlung dazugestossen - neu 11 Teilnehmer)
 
+### Stimmungsbild bzgl. der unterschiedlichen Varianten
+Allgemeiner Konsens, dass ein Präsenz-Hack die beste Variante darstellen würde - sofern möglich. Es wurde keine Entscheidung hierzu getroffen.
+
+### Sponsoren 2021
+- Es wird angenommen, dass die bisherigen Sponsoren (Basler Versicherungen, Actemium, Damaris Meier Personalberatung) auch in 2021 den Verein unterstützen werden
+- Konzept für Sponsoring in 2021 hat noch Potential, ggf. müssen die Sponsoring-Packages überdacht werden
+- Sponsoring ist aktuell die einzige Einnahmequelle für den Verein
+
+### Wahl des Vorstands
+Folgende Teilnehmer stellen sich zur Wahl des Vorstandes auf:
+- [Dario Todaro](https://github.com/dariotodaro)
+- [Patrick Strittmatter](https://github.com/strittmatter)
+- Roland Brand
+- Didi Rordorf
+- Sabrina Scherzinger
+- Damaris Meier
+
+Es wird darauf hingewiesen, dass die Rollen innerhalb des Vorstands durch den Vorstand vergeben werden (der Vorstand konstituiert sich selbst).
+
+In den Vorstand wird gesamthaft als Liste wie oben aufgeführt gewählt - mit 8 Dafür-Stimmen und 3 Enthaltungen.
+
+### Festlegung des Mitgliedsbeitrags
+Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt - mit 9 Dafür-Stimmen und 2 Enthaltungen.
+
+### Ausschluss von Mitgliedern
+- Es werden keine Mitglieder ausgeschlossen.
+- Die Mitglieder, welche nicht an der Mitgliederversammlung teilgenommen haben, werden im Nachgang per Email angeschrieben, ob sie ihre Mitgliedschaft verlängern möchten.
+
+## Abschluss der Versammlung
+Die Versammlung endete um 19:17 Uhr.
+
+# Konstituion des Vorstands
+Der neugewählte Vorstand konstituierte sich im Anschluss an die Mitgliederversammlung selbst. Die folgenden Ämter wurden innerhalb des Vorstands vergeben:
+
+| Name  | Github |  Aufgabe |
+| ------| ------ | ------------------ |
+| Didi Rordorf | | Präsident |
+| Roland Brand | |  Vize-Präsident |
+| Dario Todaro | [dariotodaro](https://github.com/dariotodaro) | Finanzen |
+| Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | Aktuar |
+| Sabrina Scherzinger | |  Kommunikation |
+| Damaris Meier | |  Kommunikation |
