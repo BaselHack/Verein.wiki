@@ -98,7 +98,7 @@ Der Jahresbericht wird genehmigt - mit 9x Dafür-Stimmen und 1x Enthaltung.
 Matthias stellt den Kassenbericht 2020 vor, gibt Erklärung und beantwortet Fragen.
 
 ### Entlastung des Vorstands
-Matthias erklärt die Bedeutung der _Entlastung des Vorstands_ für die Anwesenden und weist darauf hin, dass der Vorstand nicht mit dem persönlichen Vermögen für den Verein haftbar ist. Es wird angemerkt, dass es keine offenen Forderungen bestehen.
+Matthias erklärt die Bedeutung der _Entlastung des Vorstands_ für die Anwesenden und weist darauf hin, dass der Vorstand nicht mit dem persönlichen Vermögen für den Verein haftbar ist. Es wird angemerkt, dass keine offenen Forderungen bestehen.
 
 Der Vorstand wird entlastet - mit 5x Dafür-Stimmen und 1x Enthaltung (Vorstand selbst ist nicht stimmberechtigt).
 
@@ -143,7 +143,7 @@ Folgende Teilnehmer stellen sich zur Wahl des Vorstandes auf:
 
 Es wird darauf hingewiesen, dass die Rollen innerhalb des Vorstands durch den Vorstand vergeben werden (der Vorstand konstituiert sich selbst).
 
-In den Vorstand wird gesamthaft als Liste wie oben aufgeführt gewählt - mit 8 Dafür-Stimmen und 3 Enthaltungen.
+In den Vorstand werden die o.g. Personen gesamthaft als Liste gewählt - mit 8 Dafür-Stimmen und 3 Enthaltungen.
 
 ### Festlegung des Mitgliedsbeitrags
 Der Mitgliedsbeitrag wurde auf 0 CHF festgelegt - mit 9 Dafür-Stimmen und 2 Enthaltungen.
@@ -165,4 +165,4 @@ Der neugewählte Vorstand konstituierte sich im Anschluss an die Mitgliederversa
 | Dario Todaro | [dariotodaro](https://github.com/dariotodaro) | Finanzen |
 | Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | Aktuar |
 | Sabrina Scherzinger | |  Kommunikation |
-| Damaris Meier | |  Kommunikation |
+| Damaris Meier | |  Sponsoring |
