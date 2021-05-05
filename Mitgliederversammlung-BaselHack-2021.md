@@ -8,6 +8,7 @@
 # Traktanden
 
 1) Wahl Protokollführer
+1) Entscheid [Mitgliedschaftsanträge](https://github.com/BaselHack/Verein/issues?q=is%3Aissue+is%3Aopen+label%3Amember)
 1) Vorstellung Vorstand
 1) Wahl der Stimmzähler
 1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2020#protokoll) der letzten Mitgliederversammlung
