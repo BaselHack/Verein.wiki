@@ -161,11 +161,11 @@ Die Versammlung endete um 19:17 Uhr.
 # Konstituion des Vorstands
 Der neugewählte Vorstand konstituierte sich im Anschluss an die Mitgliederversammlung selbst. Die folgenden Ämter wurden innerhalb des Vorstands vergeben:
 
-| Name  | Github |  Aufgabe |
-| ------| ------ | ------------------ |
-| Didi Rordorf | | Präsident |
-| Roland Brand | |  Vize-Präsident |
-| Dario Todaro | [dariotodaro](https://github.com/dariotodaro) | Finanzen |
-| Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | Aktuar |
-| Sabrina Scherzinger | |  Kommunikation |
-| Damaris Meier | |  Sponsoring |
+| Name  |  Aufgabe |
+| ------| ------------------ |
+| Didi Rordorf | Präsident |
+| Roland Brand |  Vize-Präsident |
+| Dario Todaro |  Finanzen |
+| Patrick Strittmatter | Aktuar |
+| Sabrina Scherzinger | Kommunikation |
+| Damaris Meier | Sponsoring |
