@@ -3,14 +3,15 @@
 | Andres Gartmann | andres.gartmann@gmx.ch | [andgart](https://github.com/andgart) | 2018.09.08 | |
 | Christoph Schmid | Christoph-D.Schmid@swissonline.ch |  [schmidchr](https://github.com/schmidchr) | 2017.08.17 |  |
 | Dario Todaro | dario.todaro1@gmail.com  | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Finanzen |
-| Dietrich Rordorf | [drordorf@gmail.com](mailto:drordorf@gmail.com) | [rordi](https://github.com/rordi) | GV2019 | |
+| Dietrich Rordorf | [drordorf@gmail.com](mailto:drordorf@gmail.com) | [rordi](https://github.com/rordi) | GV2019 | Präsident |
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 | |
 | Jonas Jatsch | jonasjatsch@gmx.net | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | Sponsoring |
 | Jutta Jerlich | jutta.jerlich@gmail.com |  [jjerlich](https://github.com/jjerlich) | 2017.07.06 | |
-| Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 | Präsident |
+| Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 |  |
 | Oliver Fritsch | oliver_fritsch@yahoo.de | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 |  |
 | Oliver Reist | oliver.reist@smartgate.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
 | Patrick Strittmatter | patrick.strittmatter@actemium.ch | [strittmatter](https://github.com/strittmatter) | GV2019 |  Aktuar|
+| Roland Brand | rolandbrand11@gmail.com | [bar9](https://github.com/bar9) | 2021.05.06 | Vize-Präsident |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 | |
 | Sebastian Fix | sebastian.fix@csoul.ch | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | Kommunikation |
 | Stephan Jüngling | stephan.juengling@fhnw.ch | [juengls](https://github.com/juengls) | 2017.08.02 | |
