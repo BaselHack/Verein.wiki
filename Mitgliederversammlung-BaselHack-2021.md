@@ -67,6 +67,7 @@ Die Versammlung fand am 05.05.2021 statt und dauerte von 18:00 Uhr bis 19:17 Uhr
 ![Anwesenheitsliste / Screenshot Teilnehmer](https://github.com/BaselHack/Verein/blob/gh-pages/images/baselhack-20210505-gv-anwesenheitsliste.png)
 
 ### Feststellung der Beschlussfähigkeit
+Aufnahme von Sabrina Scherzinger als Mitglied - herzlich willkommen 😀
 Die Vereinsversammlung ist beschlussfähig - 10 Mitglieder sind zu Beginn anwesend.
 
 ### Festlegung des Protokollführer
