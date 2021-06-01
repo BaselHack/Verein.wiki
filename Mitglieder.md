@@ -2,7 +2,7 @@
 | ------| ----- | ------ | -------------- |------------------ |
 | Andres Gartmann | andres.gartmann@gmx.ch | [andgart](https://github.com/andgart) | 2018.09.08 | |
 | Christoph Schmid | Christoph-D.Schmid@swissonline.ch |  [schmidchr](https://github.com/schmidchr) | 2017.08.17 |  |
-| Damaris Meier | dm@damarismeier.ch | [damarismeier]((https://github.com/damarismeier) | 2021.05.05 | Sponsoring |
+| Damaris Meier | dm@damarismeier.ch | [damarismeier](https://github.com/damarismeier) | 2021.05.05 | Sponsoring |
 | Dario Todaro | dario.todaro1@gmail.com  | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Finanzen |
 | Dietrich Rordorf | [drordorf@gmail.com](mailto:drordorf@gmail.com) | [rordi](https://github.com/rordi) | GV2019 | Präsident |
 | Dominik Berger | dbe@bluesky-it.ch |  | 2017.05.29 | |
