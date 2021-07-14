@@ -14,7 +14,7 @@
 | Patrick Strittmatter | patrick.strittmatter@actemium.ch | [strittmatter](https://github.com/strittmatter) | GV2019 |  Aktuar|
 | Roland Brand | rolandbrand11@gmail.com | [bar9](https://github.com/bar9) | 2021.05.06 | Vize-Präsident |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 | |
-| Sabrina Scherzinger | write@sabrinascherzinger.de | ? | 2021.05.06 | Kommunikation |
+| Sabrina Scherzinger | write@sabrinascherzinger.de | sabrinascherzinger | 2021.05.06 | Kommunikation |
 | Sebastian Fix | sebastian.fix@csoul.ch | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | |
 | Stephan Jüngling | stephan.juengling@fhnw.ch | [juengls](https://github.com/juengls) | 2017.08.02 | |
 | Vivienne Mayer | vivienne.aimee.mayer@gmail.com | [mayvi](https://github.com/mayvi) | 2017.05.29 |  |
