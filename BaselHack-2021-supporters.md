@@ -14,8 +14,8 @@ _preparations & cleanup_ (the more the better!)
 
 | Day| Time | Patrick | Didi | Damaris | Roland | Sabrina | Dario | Jonas | Matthias |
 | :--- | :--- | :--- |  :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|**Fri**| **afternoon TBA**: drinks delivery 🚚 | :x: | :heavy_check_mark: | | | :heavy_check_mark: | | | |
-|       | **18.00 - 20.00**: preparation & shopping tour | :heavy_check_mark: | | | | | | | |
+|**Fri**| **afternoon TBA**: drinks delivery 🚚 | :x: | :heavy_check_mark: | | | | | | |
+|       | **18.00 - 20.00**: preparation & shopping tour | :heavy_check_mark: | | |:heavy_check_mark:| | | | |
 |**Sat**| **08.00 - 09.00**: preparation & gilfeli delivery 🚚 | :heavy_check_mark: | | | | | | | |
 |       | **08.30 - 12.00**: entrance | :heavy_check_mark: | | | | | | | |
 |       | **09.00 - 12.00**: on stage (welcome)| | | | | | | | |
