@@ -27,7 +27,6 @@ _preparations & cleanup_ (the more the better!)
 |**Sun**| **07.30 - 09.00**: catering (breakfast) :coffee:| :heavy_check_mark: | | | | | | | |
 |       | **08.00 - 12.00**: entrance | | | | | | | | |
 |       | **09.00 - 12.30**: event support| :heavy_check_mark: | | | | | | | | | | |
-|       | **12.00 - 16.00**: entrance | | | | | | | | |
 |       | **12.30 - 13.30**: catering (lunch) :spaghetti:| :heavy_check_mark: | | | | | | | | | | |
 |       | **13.30 - 16.00**: event support | :heavy_check_mark: | | | | | | | |
 |       | **14.30 - 16.00**: jury support | | | | | | | | |
