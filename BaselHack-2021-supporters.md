@@ -17,7 +17,7 @@ _preparations & cleanup_ (the more the better!)
 |**Fri**| **afternoon TBA**: drinks delivery 🚚 | :x: | :heavy_check_mark: | | | | | | |
 |       | **18.00 - 20.00**: preparation & shopping tour | :heavy_check_mark: | | | | | | | |
 |**Sat**| **08.00 - 09.00**: preparation & gilfeli delivery 🚚 | :heavy_check_mark: | | | | | | | |
-|       | **09.00 - 12.00**: entrance | :heavy_check_mark: | | | | | | | |
+|       | **08.30 - 12.00**: entrance | :heavy_check_mark: | | | | | | | |
 |       | **09.00 - 12.00**: on stage (welcome)| | | | | | | | |
 |       | **09.00 - 12.30**: event support| | | | | | | | |
 |       | **12.30 - 13.30**: catering (lunch) :curry:| :heavy_check_mark: | | | | | | | |
