@@ -25,7 +25,7 @@ _preparations & cleanup_ (the more the better!)
 |       | **17.30 - 20.00**: catering (pizza) :pizza:| :heavy_check_mark:  | | | | | | | | |
 |       | **20.00 - 23.00**: event support| | | | | | | | | |
 |**Sun**| **07.30 - 09.00**: catering (breakfast) :coffee:| :heavy_check_mark: | | | | | | | |
-|       | **08.00 - 12.00**: entrance | | | | | | | | |
+|       | **08.00 - 12.00**: entrance | | | | |:heavy_check_mark:| | | |
 |       | **09.00 - 12.30**: event support| :heavy_check_mark: | | | | | | | | | | |
 |       | **12.30 - 13.30**: catering (lunch) :spaghetti:| :heavy_check_mark: | | | | | | | | | | |
 |       | **13.30 - 16.00**: event support | :heavy_check_mark: | | | | | | | |
