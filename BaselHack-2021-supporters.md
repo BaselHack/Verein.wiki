@@ -38,19 +38,19 @@ _preparations & cleanup_ (the more the better!)
 # Catering plan 🍛 🍕 ☕️ 🍝 🍹 
 
 **Friday 10th September 2021**
-- 🚚 **TBA** delivery of drinks by RUPP Getränke AG (time will be annouced, asap)  
+- 🚚 **14.00-17.00** delivery of drinks by RUPP Getränke AG (-> Didi will be called 1h in advance)
 - 🛒 **18.00-20.00** shopping tour - see our [shopping list](https://github.com/orgs/BaselHack/projects/1)
 
 **Saturday 11th September 2021**
-- 🚚 **08.30-09.00** delivery of gipfeli for **(TBD until 06.09.21)** persons by Sutter Begg
+- 🚚 **08.30-09.00** delivery of gipfeli for 50 persons by Sutter Begg
 - 🚚 **12.30** delivery of lunch for 35 persons by Markthalle
 - 💻 **16.00** place pizza order online: https://webshop.dieci.ch (add payment note in the comments)
 - 🚚 **19.00** delivery of pizzas by dieci.ch
 
 **Sunday 12th September 2021**
-- 🚚 **07.30-08.00** delivery of breakfast for **(TBD until 06.09.21)** persons by Sutter Begg
+- 🚚 **07.30-08.00** delivery of breakfast for 50 persons by Sutter Begg
 - 🚚 **12.30** delivery of lunch for 35 persons by Markthalle
 - 🍺 **17.00** apero (beer, snacks, leftovers and everything organized on Friday)
 
 **Monday 13th September 2021**
-- 🚚 **TBA** left-over drinks will be picked up by RUPP Getränke AG during the morning (time will be annouced, asap)  
+- 🚚 **09.00-12.00** left-over drinks will be picked up by RUPP Getränke AG during the morning (-> Didi will be called 1h in advance)
