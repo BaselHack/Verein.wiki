@@ -4,9 +4,8 @@
   - [Evaluation Criteria](https://github.com/BaselHack/Verein/wiki/Evaluation-criteria)
   - [Example Topics from the Past](https://github.com/BaselHack/Verein/wiki/Topics)
 - **People**
-  - [Members](https://github.com/BaselHack/Verein/wiki/Mitglieder)
+  - [Association Members & Board](https://github.com/BaselHack/Verein/wiki/Mitglieder)
     - [Join us](https://github.com/BaselHack/Verein/wiki/Mitglied-werden)
-  - [Team](https://github.com/BaselHack/Verein/wiki/Team)
   - [Contacts](https://github.com/BaselHack/Verein/wiki/Contacts)
 - **Meeting Minutes**
   - Mitgliederversammlung
