@@ -1,8 +1,13 @@
-- **Event**
+- **BaselHack Event**
   - [Rules](https://github.com/BaselHack/Verein/wiki/Rules)
   - [Code of Conduct](https://github.com/BaselHack/Verein/wiki/Code-of-Conduct-(Verhaltenskodex))
-  - [Evaluation criteria](https://github.com/BaselHack/Verein/wiki/Evaluation-criteria)
-  - [Topics](https://github.com/BaselHack/Verein/wiki/Topics)
+  - [Evaluation Criteria](https://github.com/BaselHack/Verein/wiki/Evaluation-criteria)
+  - [Example Topics from the Past](https://github.com/BaselHack/Verein/wiki/Topics)
+- **People**
+  - [Members](https://github.com/BaselHack/Verein/wiki/Mitglieder)
+    - [Join us](https://github.com/BaselHack/Verein/wiki/Mitglied-werden)
+  - [Team](https://github.com/BaselHack/Verein/wiki/Team)
+  - [Contacts](https://github.com/BaselHack/Verein/wiki/Contacts)
 - **Meeting Minutes**
   - Mitgliederversammlung
     - [2021](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2021)    
@@ -18,9 +23,4 @@
   - Retro
     - [2019](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2019)
     - [2017](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2017)
-- **People**
-  - [Members](https://github.com/BaselHack/Verein/wiki/Mitglieder)
-    - [Join us](https://github.com/BaselHack/Verein/wiki/Mitglied-werden)
-  - [Team](https://github.com/BaselHack/Verein/wiki/Team)
-  - [Contacts](https://github.com/BaselHack/Verein/wiki/Contacts)
 
