@@ -20,7 +20,7 @@
 * it thrills you
 * you can convince at least one hacker
 * you are confident to present a result within the BaselHack duration
-* you have 60 seconds to pitch it
+* you have maximum 3 minutes to pitch it (shorter is better!)
 * all topics welcome
 
 # Application Deadline for Topic
