@@ -1,7 +1,7 @@
 - **BaselHack Event**
   - [Rules](https://github.com/BaselHack/Verein/wiki/Rules)
-  - [Code of Conduct](https://github.com/BaselHack/Verein/wiki/Code-of-Conduct-(Verhaltenskodex))
-  - [Evaluation Criteria](https://github.com/BaselHack/Verein/wiki/Evaluation-criteria)
+  - [Code of Conduct (Verhaltenskodex)](https://github.com/BaselHack/Verein/wiki/Code-of-Conduct-(Verhaltenskodex))
+  - [Evaluation Criteria (Bewertungskriterien)](https://github.com/BaselHack/Verein/wiki/Evaluation-Criteria-(Bewertungskriterien))
   - [Example Topics from the Past](https://github.com/BaselHack/Verein/wiki/Example-Hackathon-Topics)
 - **People**
   - [Association Members & Board](https://github.com/BaselHack/Verein/wiki/Mitglieder)
