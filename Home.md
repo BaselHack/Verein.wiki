@@ -4,4 +4,5 @@ Durch die zunehmende Durchdringung unseres Alltagslebens mit Software vergrösse
 
 Wir möchten dazu beitragen diese Kluft zu überbrücken indem wir es Jedem und Jeder ermöglichen eigene Ideen nachhaltig digital umzusetzen und ein besseres Verständnis für Soft-/Hardwaresysteme zu entwickeln. Dies sehen wir auch als Grundlage um informierte Entscheidungen in Bezug auf die eigene Informationsfreiheit und die Entwicklung unserer Gesellschaft zu fällen.
 
-In Verfolgung dieses Zwecks organisiert der Verein offene Hackathons. Das bedeutet, die Teilnahme steht Jedem und Jeder offen und die Erzeugnisse werden der Allgemeinheit unter offenen Lizenzen zur Verfügung gestellt. 
+In Verfolgung dieses Zwecks organisiert der Verein jährlich einen offenen Hackathon. Die Teilnahme steht Jedem und Jeder offen und die Erzeugnisse werden der Allgemeinheit unter offenen Lizenzen zur Verfügung gestellt.
+
