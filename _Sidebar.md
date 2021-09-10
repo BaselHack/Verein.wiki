@@ -2,7 +2,7 @@
   - [Rules](https://github.com/BaselHack/Verein/wiki/Rules)
   - [Code of Conduct](https://github.com/BaselHack/Verein/wiki/Code-of-Conduct-(Verhaltenskodex))
   - [Evaluation Criteria](https://github.com/BaselHack/Verein/wiki/Evaluation-criteria)
-  - [Example Topics from the Past](https://github.com/BaselHack/Verein/wiki/Topics)
+  - [Example Topics from the Past](https://github.com/BaselHack/Verein/wiki/Example-Hackathon-Topics)
 - **People**
   - [Association Members & Board](https://github.com/BaselHack/Verein/wiki/Mitglieder)
     - [Join us](https://github.com/BaselHack/Verein/wiki/Mitglied-werden)
