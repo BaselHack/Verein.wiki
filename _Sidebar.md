@@ -1,4 +1,9 @@
-- **Meeting minutes**
+- **Event**
+  - [Rules](https://github.com/BaselHack/Verein/wiki/Rules)
+  - [Code of Conduct](https://github.com/BaselHack/Verein/wiki/Code-of-Conduct-(Verhaltenskodex))
+  - [Evaluation criteria](https://github.com/BaselHack/Verein/wiki/Evaluation-criteria)
+  - [Topics](https://github.com/BaselHack/Verein/wiki/Topics)
+- **Meeting Minutes**
   - Mitgliederversammlung
     - [2021](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2021)    
     - [2020](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2020)
@@ -13,31 +18,9 @@
   - Retro
     - [2019](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2019)
     - [2017](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2017)
-  - Workshop
-    - [Kickoff 2020](https://github.com/BaselHack/Verein/wiki/Kickoff-2020)
-    - [Strategy 2018](https://github.com/BaselHack/Verein/wiki/Strategy-Workshop-Tuesday-2018-01-09)
 - **People**
   - [Members](https://github.com/BaselHack/Verein/wiki/Mitglieder)
     - [Join us](https://github.com/BaselHack/Verein/wiki/Mitglied-werden)
   - [Team](https://github.com/BaselHack/Verein/wiki/Team)
-  - [2019 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2019-supporters)
-  - [2017 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2017-supporters)
   - [Contacts](https://github.com/BaselHack/Verein/wiki/Contacts)
-- **Calendar**
-  - [TeamUp](https://teamup.com/ks7c8r4p229bjszgu8)
-    - [ics](https://ics.teamup.com/feed/ks7c8r4p229bjszgu8/6158216.ics)
-  - [Events 2018](https://github.com/BaselHack/Verein/wiki/event-calendar-2018)
-- **Event**
-  - [Rules](https://github.com/BaselHack/Verein/wiki/Rules)
-  - [Code of Conduct](https://github.com/BaselHack/Verein/wiki/Code-of-Conduct-(Verhaltenskodex))
-  - [Evaluation criteria](https://github.com/BaselHack/Verein/wiki/Evaluation-criteria)
-  - [Topics](https://github.com/BaselHack/Verein/wiki/Topics)
-  - [Schedule 2018](https://github.com/BaselHack/Verein/wiki/Event-Schedule-2018)
-  - [Infos for Staff](https://github.com/BaselHack/Verein/wiki/Infos-for-Staff)
-  - [2019 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2019-supporters)
-  - [2017 supporters](https://github.com/BaselHack/Verein/wiki/BaselHack-2017-supporters)
-- **Communication**
-  - [Infotext EN](https://github.com/BaselHack/Verein/wiki/Infotext-EN)
-  - [Infotext](https://github.com/BaselHack/Verein/wiki/Infotext)
-
 
