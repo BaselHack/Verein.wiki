@@ -27,13 +27,9 @@
 * no deadline, pitches at BaselHack
 
 # VCS
-* open github repo; personal will be forked from BaselHack
-* cheaters are loosers
+* open GitHub repo; personal will be forked from BaselHack
+* cheaters are losers
 * hack anything but the hack
-
-# Prices
-* Sponsoring Topics / Streams: No
-* Overall prices: Yes
 
 # Code of Conduct
 * our code of conduct has to be respected
