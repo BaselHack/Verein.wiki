@@ -31,8 +31,8 @@ _preparations & cleanup_ (the more the better!)
 |       | **13.30 - 16.00**: event support | :heavy_check_mark: | | | :heavy_check_mark:|:heavy_check_mark:| | | |
 |       | **14.30 - 16.00**: jury support | | | |:heavy_check_mark: | | | | |
 |       | **14.30 - 16.00**: on stage (final persentations)|  | | | :heavy_check_mark:| | | | |
-|       | **16.00 - 18.00**: catering (apero) :tropical_drink:| :heavy_check_mark: | | | :heavy_check_mark:| | | | |
-|       | **18.00 - end** cleaning up| :heavy_check_mark: | | | :heavy_check_mark:|:heavy_check_mark:| | | |
+|       | **16.00 - 18.00**: catering (apero) :tropical_drink:| :heavy_check_mark: | | | | | | | |
+|       | **18.00 - end** cleaning up| :heavy_check_mark: | | ||:heavy_check_mark:| | | |
 |**Mon**| **morning TBA** drinks pick up 🚚 | :x: | :heavy_check_mark: | | | | | | |
 
 # Catering plan 🍛 🍕 ☕️ 🍝 🍹 
