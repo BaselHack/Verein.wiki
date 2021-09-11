@@ -15,24 +15,24 @@ _preparations & cleanup_ (the more the better!)
 | Day| Time | Patrick | Didi | Damaris | Roland | Sabrina | Dario | Jonas | Matthias | Andres |
 | :--- | :--- | :--- |  :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 |**Fri**| **afternoon TBA**: drinks delivery 🚚 | :x: | :heavy_check_mark: | | | | | | |
-|       | **18.00 - 20.00**: preparation & shopping tour | :heavy_check_mark: | |:heavy_check_mark: | |:heavy_check_mark:| | | |
-|**Sat**| **08.00 - 09.00**: preparation & gilfeli delivery 🚚 | :heavy_check_mark: | | | | | | | |
-|       | **08.30 - 12.00**: entrance | :heavy_check_mark: | | | |:heavy_check_mark:| | | |
-|       | **09.00 - 12.00**: on stage (welcome)| | | | | | | | |
-|       | **09.00 - 12.30**: event support| | | | |:heavy_check_mark:| | | |
-|       | **12.30 - 13.30**: catering (lunch) :curry:| :heavy_check_mark: | | | | | | | |
-|       | **13.30 - 18.00**: event support| :heavy_check_mark: | | | | | | | | |
-|       | **17.30 - 20.00**: catering (pizza) :pizza:| :heavy_check_mark:  | | | | | | | |:heavy_check_mark:|
+|       | **18.00 - 20.00**: preparation & shopping tour | :heavy_check_mark: | | | :heavy_check_mark:|:heavy_check_mark:| | | |
+|**Sat**| **08.00 - 09.00**: preparation & gilfeli delivery 🚚 | :heavy_check_mark: | | |:heavy_check_mark: | | | | |
+|       | **08.30 - 12.00**: entrance | :heavy_check_mark: | | | :heavy_check_mark:|:heavy_check_mark:| | | |
+|       | **09.00 - 12.00**: on stage (welcome)| | | | :heavy_check_mark:| | | | |
+|       | **09.00 - 12.30**: event support| | | | :heavy_check_mark:|:heavy_check_mark:| | | |
+|       | **12.30 - 13.30**: catering (lunch) :curry:| :heavy_check_mark: | | | :heavy_check_mark:| | | | |
+|       | **13.30 - 18.00**: event support| :heavy_check_mark: | | | |:heavy_check_mark: | | | | |
+|       | **17.30 - 20.00**: catering (pizza) :pizza:| :heavy_check_mark:  | | | | :heavy_check_mark:| | | |:heavy_check_mark:|
 |       | **20.00 - 23.00**: event support| | | | |:heavy_check_mark:| | | |:heavy_check_mark:|
-|**Sun**| **07.30 - 09.00**: catering (breakfast) :coffee:| :heavy_check_mark: | | | | | | | |
-|       | **08.00 - 12.00**: entrance | | | | | | | | |
-|       | **09.00 - 12.30**: event support| :heavy_check_mark: | | | | | | | | | | |
-|       | **12.30 - 13.30**: catering (lunch) :spaghetti:| :heavy_check_mark: | | | | | | | | | | |
-|       | **13.30 - 16.00**: event support | :heavy_check_mark: | | | |:heavy_check_mark:| | | |
-|       | **14.30 - 16.00**: jury support | | | | | | | | |
-|       | **14.30 - 16.00**: on stage (final persentations)|  | | | | | | | |
-|       | **16.00 - 18.00**: catering (apero) :tropical_drink:| :heavy_check_mark: | | | | | | | |
-|       | **18.00 - end** cleaning up| :heavy_check_mark: | | | |:heavy_check_mark:| | | |
+|**Sun**| **07.30 - 09.00**: catering (breakfast) :coffee:| :heavy_check_mark: | | | :heavy_check_mark:| | | | |
+|       | **08.00 - 12.00**: entrance | | | | :heavy_check_mark:| | | | |
+|       | **09.00 - 12.30**: event support| :heavy_check_mark: | | | | | |:heavy_check_mark: | | | | |
+|       | **12.30 - 13.30**: catering (lunch) :spaghetti:| :heavy_check_mark: | | | | | |:heavy_check_mark: | | | | |
+|       | **13.30 - 16.00**: event support | :heavy_check_mark: | | | :heavy_check_mark:|:heavy_check_mark:| | | |
+|       | **14.30 - 16.00**: jury support | | | |:heavy_check_mark: | | | | |
+|       | **14.30 - 16.00**: on stage (final persentations)|  | | | :heavy_check_mark:| | | | |
+|       | **16.00 - 18.00**: catering (apero) :tropical_drink:| :heavy_check_mark: | | | :heavy_check_mark:| | | | |
+|       | **18.00 - end** cleaning up| :heavy_check_mark: | | | :heavy_check_mark:|:heavy_check_mark:| | | |
 |**Mon**| **morning TBA** drinks pick up 🚚 | :x: | :heavy_check_mark: | | | | | | |
 
 # Catering plan 🍛 🍕 ☕️ 🍝 🍹 
