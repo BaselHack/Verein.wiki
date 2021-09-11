@@ -26,8 +26,8 @@ _preparations & cleanup_ (the more the better!)
 |       | **20.00 - 23.00**: event support| | | | |:heavy_check_mark:| | | |:heavy_check_mark:|
 |**Sun**| **07.30 - 09.00**: catering (breakfast) :coffee:| :heavy_check_mark: | | | :heavy_check_mark:| | | | |
 |       | **08.00 - 12.00**: entrance | | | | :heavy_check_mark:| | | | |
-|       | **09.00 - 12.30**: event support| :heavy_check_mark: | | | | | |:heavy_check_mark: | | | | |
-|       | **12.30 - 13.30**: catering (lunch) :spaghetti:| :heavy_check_mark: | | | | | |:heavy_check_mark: | | | | |
+|       | **09.00 - 12.30**: event support| :heavy_check_mark: | | | :heavy_check_mark:| | |:heavy_check_mark: | | | | |
+|       | **12.30 - 13.30**: catering (lunch) :spaghetti:| :heavy_check_mark: | | | :heavy_check_mark:| | |:heavy_check_mark: | | | | |
 |       | **13.30 - 16.00**: event support | :heavy_check_mark: | | | :heavy_check_mark:|:heavy_check_mark:| | | |
 |       | **14.30 - 16.00**: jury support | | | |:heavy_check_mark: | | | | |
 |       | **14.30 - 16.00**: on stage (final persentations)|  | | | :heavy_check_mark:| | | | |
