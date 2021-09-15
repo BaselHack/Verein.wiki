@@ -11,7 +11,7 @@
 | Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 |  |
 | Oliver Fritsch | oliver_fritsch@yahoo.de | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 |  |
 | Oliver Reist | oliver.reist@smartgate.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
-| Patrick Strittmatter | patrick.strittmatter@actemium.ch | [strittmatter](https://github.com/strittmatter) | GV2019 |  Aktuar|
+| Patrick Strittmatter | strittmatter.patrick@gmail.com | [strittmatter](https://github.com/strittmatter) | GV2019 |  Aktuar|
 | Roland Brand | rolandbrand11@gmail.com | [bar9](https://github.com/bar9) | 2021.05.06 | Vize-Präsident |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 | |
 | Sabrina Scherzinger | write@sabrinascherzinger.de | sabrinascherzinger | 2021.05.06 | Kommunikation |
