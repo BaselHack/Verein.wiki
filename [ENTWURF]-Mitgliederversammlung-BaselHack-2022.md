@@ -21,7 +21,7 @@
 
 # Jahresbericht
 
-...tbd
+Siehe https://docs.google.com/document/d/1IbzKASJuiPv9_I_qcDnFfInXGn-j4jkGyiXz8wkuQKA/edit?usp=sharing
 
 # Protokoll
 
