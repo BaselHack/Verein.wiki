@@ -8,14 +8,14 @@
 # Traktanden
 
 1) Wahl Protokollführer/In
-1) Orientierung über [Mitgliedschaftsanträge](https://github.com/BaselHack/Verein/issues?q=is%3Aissue+is%3Aopen+label%3Amember)
+1) Orientierung über Mitgliedschaften
 1) Vorstellung Vorstand
 1) Wahl der Stimmzähler/In
-1) Genehmigung des [Protokolls](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2021) der letzten Mitgliederversammlung
-1) Genehmigung des [Jahresberichts](#jahresbericht) des Vorstands
-1) [Jahresbericht Finanzen und Jahresrechnung 2021](...)
+1) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung
+1) Genehmigung des Jahresberichts 2021 des Vorstands
+1) Jahresbericht Finanzen und Jahresrechnung 2021
 1) Entlastung des Vorstandes
-1) Genehmigung des [Jahresbudgets 2022](...)
+1) Genehmigung des Jahresbudgets 2022
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 
@@ -46,7 +46,6 @@ Abgemeldet mit bitte um Erneuerung der Mitgliedschaft:
 
 1. Oliver Reist
 
-
 ### Feststellung der Beschlussfähigkeit
 
 Die Vereinsversammlung ist beschlussfähig - ... Mitglieder sind zu Beginn anwesend.
@@ -70,7 +69,16 @@ Als Stimmenzähler/In wird ... gewählt - mit ... Dafür-Stimmen, ... Dagegen-St
 | Damaris Maier | [damarismeier](https://github.com/damarismeier) | ✔️ | Sponsoring |
 | Roland Brand | [bar9](https://github.com/bar9) | ✔️ | Vize-Präsident |
 | Sabrina Scherzinger | [sabrinascherzinger](https://github.com/sabrinascherzinger) | ✔️ | Kommunikation |
-| Dietrich Rordorf | [rordi](https://github.com/rordi) | ✔️ | Vize-Präsident |
+| Dietrich Rordorf | [rordi](https://github.com/rordi) | ✔️ | Präsident |
+
+### Orientierung über Mitgliedschaften
+
+Im 2021 aus dem Verein ausgeschieden: niemand 
+Im 2021 aus dem Verein ausgeschlossen: niemand
+Im 2021 zum Verein beigetreten:
+ - Roland Brand (+ Vorstand)
+ - Damaris Meier (+ Vorstand)
+ - Valentino Rusconi
 
 ### Genehmigung des Protokolls der vergangenen Vereinsversammlung
 
