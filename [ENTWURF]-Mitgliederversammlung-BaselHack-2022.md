@@ -19,9 +19,13 @@
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 
-# Jahresbericht
+# Jahresbericht und Finanzbericht 2021
 
-Siehe https://docs.google.com/document/d/1IbzKASJuiPv9_I_qcDnFfInXGn-j4jkGyiXz8wkuQKA/edit?usp=sharing
+Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack-Jahresbericht-2021.pdf (kann dort eingesehen oder als PDF heruntergeladen werden).
+
+
+---
+
 
 # Protokoll
 
