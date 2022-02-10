@@ -2,7 +2,7 @@
 
 # Datum: 10. Februar 2022
 
-* Zeit: 19:00 Uhr - 21:00 Uhr
+* Zeit: 19:00 Uhr - 19:45 Uhr
 * Location: https://bbb.ch-open.ch/b/die-1yr-c4c-150
 
 # Traktanden
@@ -31,18 +31,24 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 
 ## Formelles
 
-Die Versammlung fand am 10. Februar 2022 online als Video-Call statt und dauerte von 19:00 Uhr bis ... Uhr.
+Die Versammlung fand am 10. Februar 2022 online als Video-Call statt und dauerte von 19:00 Uhr bis 19:45 Uhr.
 
 ### Anwesenheitsliste
 
 Die Mitgliedschaft im Verein wird für die anwesenden automatisch um ein Jahr verlängert. 
 
-1. XXY
-1. XYY
-1. YXY
-1. XYY
+1. [Dietrich Rordorf](https://github.com/rordi)
+1. [Roland Brand](https://github.com/bar9)
+1. [Damaris Meier](https://github.com/damarismeier)
+1. [Dario Todaro](https://github.com/dariotodaro)
+1. [Matthias Cullmann](https://github.com/culmat)
+1. [Jonas Jatsch](https://github.com/JJatsch)
+1. [Patrick Strittmatter](https://github.com/strittmatter)
+1. [Andres Gartmann](https://github.com/andgart) (verspätet)
 
-![Anwesenheitsliste / Screenshot Teilnehmer](...)
+Screenshot Teilnehmer zu Beginn der Sitzung:
+
+![Anwesenheitsliste / Screenshot Teilnehmer](https://github.com/BaselHack/Verein/blob/gh-pages/images/2022-02-10_GV.png?raw=true)
 
 #### Abgemeldet
 
@@ -55,15 +61,15 @@ Abgemeldet mit bitte um Erneuerung der Mitgliedschaft:
 
 ### Feststellung der Beschlussfähigkeit
 
-Die Vereinsversammlung ist beschlussfähig - ... Mitglieder sind zu Beginn anwesend.
+Die Vereinsversammlung ist beschlussfähig - **7** Mitglieder sind zu Beginn anwesend.
 
 ### Festlegung Protokollführer/In
 
-Das Protokoll führt ...
+Als Protokollführer wird Patrick Strittmatter festgelegt.
 
 ### Wahl Stimmzähler/In
 
-Als Stimmenzähler/In wird ... gewählt - mit ... Dafür-Stimmen, ... Dagegen-Stimmen und ... Enthaltungen.
+Als Stimmenzähler wird Jonas Jatsch mit 7 Dafür-Stimmen einstimmig gewählt.
 
 ## Rückblick 2021
 
@@ -71,7 +77,7 @@ Als Stimmenzähler/In wird ... gewählt - mit ... Dafür-Stimmen, ... Dagegen-St
 
 | Name  | Github | Steht zur Wiederwahl | Aufgabe |
 | ------| ------ | -------------- |------------------ |
-| Dario Todaro | [ dariotodaro](https://github.com/dariotodaro) | ✔️ | Finanzen |
+| Dario Todaro | [dariotodaro](https://github.com/dariotodaro) | ✔️ | Finanzen |
 | Patrick Strittmatter | [strittmatter](https://github.com/strittmatter) | ✔️ |  Aktuar |
 | Damaris Maier | [damarismeier](https://github.com/damarismeier) | ✔️ | Sponsoring |
 | Roland Brand | [bar9](https://github.com/bar9) | ✔️ | Vize-Präsident |
@@ -89,19 +95,23 @@ Im 2021 zum Verein beigetreten:
 
 ### Genehmigung des Protokolls der vergangenen Vereinsversammlung
 
-Das [Protokoll der vergangenen Vereinsversammlung 2021](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2021) wird [genehmigt|nicht genehmigt] - mit ... Dafür-Stimmen, ... Dagegen-Stimmen und ... Enthaltungen.
+Das [Protokoll der vergangenen Vereinsversammlung 2021](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2021) wird mit 7 Dafür-Stimmen einstimmig genehmigt.
 
-### Vorstellung Jahresbericht
+### Vorstellung [Jahresbericht](https://github.com/BaselHack/Verein/raw/gh-pages/jahresberichte/BaselHack-Jahresbericht-2021.pdf)
 
-tbd...
+- Der Jahresbericht wird vorgestellt
+- Beim BaselHack erstellte Video-Dokumentation wird im Plenum präsentiert
 
 Beschluss Jahresbericht:
 
-Der Jahresbericht wird (genehmigt|nicht genehmigt) - mit ... Dafür-Stimmen, ... Dagegen-Stimmen, und ... Enthaltung.
+Vor dem Beschluss des Jahresberichts stöss Andres Gartmann zur Mitgliederversammlung dazu. Die Vereinsversammlung ist beschlussfähig - **8** Mitglieder sind anwesend.
+
+Der Jahresbericht wird mit 8 Dafür-Stimmen einstimmig genehmigt.
 
 ### Vorstellung Kassenbericht 
 
-tbd...
+- Der Kassenbericht wird vorgestellt
+- Einzelne Positionen werden auf Grund der besonderen Situation während der Pandemie näher erleutert
 
 ### Entlastung des Vorstands
 
@@ -109,25 +119,29 @@ tbd...
 - Vorstand haftet nicht mit dem persönlichen Vermögen für den Verein
 - Vorstand selbst ist für die Entlastung nicht stimmberechtigt
 - offene Forderungen vom Verein ggü. einem Vorstandsmitglied: keine
-- offene Forderungen von Vorstandsmitglieder ggü. Verein: tbd...
+- offene Forderungen von Vorstandsmitglieder ggü. Verein: keine
 
-Der Vorstand wird [entlastet|nicht entlastet] - mit ... Dafür-Stimmen, ... Dagegen-Stimmen, und ... Enthaltung. (Vorstand nicht stimmberechtigt)
+Der Vorstand wird 3 Dafür-Stimmen einstimmig entlastet (der Vorstand stimmt nicht mit ab)
 
 ## Ausblick 2022
 
 ### Neuer Austragungsort
 
-tbd...
+- Idee für 2022: Austragungsort als Sponsoringpaket
 
 ### Budget 2022
 
-tbd...
+- Erstellung des Budgets für 2022 ist aktuell schwierig, da eine der grössten Positionen (Austragungsort) ggf. über Sponsoring vergeben wird.
+- Vorschlag: Vorstand reicht das Budget für 2022 nach.
+- Vorschlag: Nachgereichtes Budget wird per Zirkularbeschluss genehmigt.
 
-Das Budget 2022 wird [genehmigt|nicht genehmigt] - mit ... Dafür-Stimmen, ... Dagegen-Stimmen, und ... Enthaltung.
+Die Nachreichung des Budgets 2022 wird mit 8 Dafür-Stimmen einstimming beschlossen.
+
+Die Genehigung des nachgereichten Budgets per Zirkularbeschluss wird mit 8 Dafür-Stimmen einstimming beschlossen.
 
 ### Ausblick Sponsoren 2022
 
-- langjährige Sponsoren können wohl verlängert werden (Basler Versicherungen, Actemium, Damaris Meier Personalberatung))
+- langjährige Sponsoren können wohl verlängert werden (Basler Versicherungen, Actemium, Damaris Meier Personalberatung)
 - wir haben gute Aussuchten einige der neuen Sponsoren, welche 2021 gewonnen werden konnten, verlängert werden (Coop, Helvetia, Elca)
 - neuer Sponsor-Typ: Location-Sponsoring mit Interesse von IWF AG / Haus der Wirtschaft
 - Sponsoring ist aktuell die einzige Einnahmequelle für den Verein
@@ -136,25 +150,15 @@ Das Budget 2022 wird [genehmigt|nicht genehmigt] - mit ... Dafür-Stimmen, ... D
 
 Folgende Teilnehmer stellen sich zur Wahl des Vorstandes auf:
 
-- ...
-- ...
-- ...
+Der bisherige Vorstand stellt sich zur Wiederwahl auf, siehe Auflistung oben.
 
-Es wird darauf hingewiesen, dass die Rollen innerhalb des Vorstands durch den Vorstand selber vergeben werden (der Vorstand konstituiert sich selbst).
+Es wird darauf hingewiesen, dass die Rollen innerhalb des Vorstands durch den Vorstand selbst vergeben werden (der Vorstand konstituiert sich selbst).
 
-_Abstimmung 1:_
-
-Soll der Vorstand insgesamt (gemäss Liste oben) gewählt werden? Als Alternative werden die Kandidaten/Innen einzeln gewählt.
-
-... Dafür-Stimmen, ... Dagegen-Stimmen und ... Enthaltungen. 
-
-_Abstimmung 2 (je nach Abstimmung 1: alle oder einzeln):_
-
-... Dafür-Stimmen, ... Dagegen-Stimmen und ... Enthaltungen. 
+Der bisherige Vorstand wird für ein weiteres Jahr mit 8 Dafür-Stimmen einstimmig gewählt.
 
 ### Festlegung des Mitgliedsbeitrags
 
-Der Mitgliedsbeitrag wurde auf ... CHF festgelegt - mit ... Dafür-Stimmen, ... Dagegen-Stimmen, und ... Enthaltung.
+Der Mitgliedsbeitrag wurde auf unverändert auf 0 CHF mit 8 Dafür-Stimmen einstimmig festgelegt .
 
 ### Ausschluss von Mitgliedern
 
@@ -163,18 +167,8 @@ Der Mitgliedsbeitrag wurde auf ... CHF festgelegt - mit ... Dafür-Stimmen, ... 
 
 ## Abschluss der Versammlung
 
-Die Versammlung endete um ... Uhr.
-
+Die Versammlung endete um 19:45 Uhr.
 
 # Konstitution des Vorstands
 
-Der neugewählte Vorstand konstituierte sich im Anschluss an die Mitgliederversammlung selbst. Die folgenden Ämter werden innerhalb des Vorstands vergeben:
-
-| Name  |  Aufgabe |
-| ------| ------------------ |
-| ... | Präsident |
-| ... |  Vize-Präsident |
-| ... |  Finanzen |
-| ... | Aktuar |
-| ... | Kommunikation |
-| ... | Sponsoring |
+Der neugewählte Vorstand konstituierte sich in einer separaten Sitzung im Anschluss an die Mitgliederversammlung selbst.
