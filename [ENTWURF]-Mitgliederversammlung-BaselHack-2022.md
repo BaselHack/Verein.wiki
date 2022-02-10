@@ -49,6 +49,9 @@ Die Mitgliedschaft im Verein wird für die anwesenden automatisch um ein Jahr ve
 Abgemeldet mit bitte um Erneuerung der Mitgliedschaft:
 
 1. Oliver Reist
+1. Christoph Schmid
+1. Andres Gartmann 
+1. Sabrina Scherzinger
 
 ### Feststellung der Beschlussfähigkeit
 
