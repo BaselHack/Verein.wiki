@@ -91,6 +91,7 @@ Im 2021 aus dem Verein ausgeschlossen: niemand
 Im 2021 zum Verein beigetreten:
  - Roland Brand (+ Vorstand)
  - Damaris Meier (+ Vorstand)
+ - Sabrina Scherzinger (+ Vorstand)
  - Valentino Rusconi
 
 ### Genehmigung des Protokolls der vergangenen Vereinsversammlung
