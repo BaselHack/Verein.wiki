@@ -1,1 +1,1 @@
-Die aktuell gültigen Statuten finden sich unter https://baselhack.github.io/verein/statuten/BaselHack_Statuen.pdf
+Die aktuell gültigen Statuten finden sich unter https://github.com/BaselHack/Verein/blob/gh-pages/statuten/BaselHack_Statuen_2020_02_04_signed.pdf
