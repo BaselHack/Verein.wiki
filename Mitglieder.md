@@ -10,7 +10,7 @@
 | Jutta Jerlich | jutta.jerlich@gmail.com |  [jjerlich](https://github.com/jjerlich) | 2017.07.06 | |
 | Matthias Cullmann | matthias.cullmann@baloise.ch | [culmat](https://github.com/culmat) | 2017.05.29 |  |
 | Oliver Fritsch | oliver_fritsch@yahoo.de | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 |  |
-| Oliver Reist | oliver.reist@smartgate.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
+| Oliver Reist | or@smartspot.ch | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
 | Patrick Strittmatter | strittmatter.patrick@gmail.com | [strittmatter](https://github.com/strittmatter) | GV2019 |  Aktuar|
 | Roland Brand | rolandbrand11@gmail.com | [bar9](https://github.com/bar9) | 2021.05.06 | Vize-Präsident |
 | Rolf Schaub | rolf.schaub@ict-scouts.ch | [rolf0408](https://github.com/rolf0408) | 2017.05.29 | |
