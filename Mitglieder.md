@@ -20,6 +20,7 @@
 | Vivienne Mayer | vivienne.aimee.mayer@gmail.com | [mayvi](https://github.com/mayvi) | 2017.05.29 |  |
 | Valentino Rusconi | valentino.rusconi@hey.com | [valentinorusconi](https://github.com/valentinorusconi) | 2021.07.02 |  |
 | Yasin Gündüz | yasinguenduez1@gmail.com | |  2023.01.22 |  |  
+| Phaina Koncebovski | kelimaneza -at- gmail -dot- com | [Anphisa](https://github.com/Anphisa) | 2022.10.29 | | 
 
 Willst du auch **[[Mitglied werden]]**?
 
