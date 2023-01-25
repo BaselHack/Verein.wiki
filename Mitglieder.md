@@ -21,7 +21,9 @@
 | Valentino Rusconi | valentino.rusconi@hey.com | [valentinorusconi](https://github.com/valentinorusconi) | 2021.07.02 |  |
 | Yasin Gündüz | yasinguenduez1@gmail.com | |  2023.01.22 |  |  
 | Phaina Koncebovski | kelimaneza -at- gmail -dot- com | [Anphisa](https://github.com/Anphisa) | 2022.10.29 | | 
-| Claudia Fricker | claudia.fricker@bluewin.ch | | 2022.01.22 | |
+| Claudia Fricker | claudia.fricker@bluewin.ch | | 2023.01.22 | |
+| Jack Wilkinson | wilkinsonjack1993@gmail.com | [wilkinsonjack1993](https://github.com/wilkinsonjack1993) | 2023.01.25 | |
+
 
 Willst du auch **[[Mitglied werden]]**?
 
