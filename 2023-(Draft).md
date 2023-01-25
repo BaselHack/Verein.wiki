@@ -1,0 +1,162 @@
+<img src="https://baselhack.github.io/Verein/images/jahrebericht2019/baselhack_black.png" align="right" width="30%" height="30%">
+
+# Datum: 8. Februar 2022
+
+* Zeit: 19:00 Uhr - 20:00 Uhr
+* Location: MDPI AG (1. Obergeschoss), Reinacherstrasse 129, CH-4053 Basel. 
+* Genügend Parkplätze in der Tiefgarage - Einfahrt via Rotterdam-Strasse 12, CH-4053 Basel (bei der Garageneinfahrt bei MDPI klingeln). 
+
+# Traktanden
+
+1) Wahl Protokollführer/In
+1) Orientierung über Mitgliedschaften
+1) Vorstellung Vorstand 2022
+1) Wahl der Stimmzähler/In
+1) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2022
+1) Jahresbericht Finanzen und Jahresrechnung 2022
+1) Genehmigung des Jahresberichts 2022 des Vorstands
+1) Entlastung des Vorstandes
+1) Genehmigung des Jahresbudgets 2023
+1) Wahl des Vorstandes
+1) Festsetzung des Mitgliedsbeitrages
+
+
+# Jahresbericht und Finanzbericht 2022
+
+Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack-Jahresbericht-2022.pdf (kann dort eingesehen oder als PDF heruntergeladen werden).
+
+---
+
+
+# Protokoll
+
+## Formelles
+
+Die Versammlung fand am 8. Februar 2023 physisch statt und dauerte von 19:00 Uhr bis 20:00 Uhr.
+
+### Anwesenheitsliste
+
+Die Mitgliedschaft im Verein wird für die anwesenden automatisch um ein Jahr verlängert. 
+
+1. ...
+1. ...
+
+
+#### Abgemeldet
+
+Abgemeldet mit bitte um Erneuerung der Mitgliedschaft:
+
+1. ...
+1. ...
+
+
+### Feststellung der Beschlussfähigkeit
+
+Die Vereinsversammlung ist beschlussfähig - **...** Mitglieder sind zu Beginn anwesend.
+
+
+### Festlegung Protokollführer/In
+
+Als Protokollführer wird ... festgelegt.
+
+
+### Wahl Stimmzähler/In
+
+Als Stimmenzähler wird ... mit ... Dafür-Stimmen einstimmig gewählt.
+
+
+## Rückblick 2022
+
+### Vorstellung des Vorstands 
+
+| Name  | Github | Steht zur Wiederwahl | Aufgabe |
+| ------| ------ | -------------- |------------------ |
+| Dario Todaro | [dariotodaro](https://github.com/dariotodaro) | ... | Finanzen |
+| (vakant) |  |  |  Aktuar |
+| Damaris Maier | [damarismeier](https://github.com/damarismeier) | ... | Sponsoring |
+| Roland Brand | [bar9](https://github.com/bar9) | ... | Vize-Präsident |
+| Sabrina Scherzinger | [sabrinascherzinger](https://github.com/sabrinascherzinger) | ... | Kommunikation |
+| Dietrich Rordorf | [rordi](https://github.com/rordi) | ... | Präsident |
+
+Patrick Strittmatter ist per 24.08.2022 auf eigenen Wunsch aus dem Vorstand ausgetreten.
+
+
+### Orientierung über Mitgliedschaften
+
+Im 2022 aus dem Verein ausgeschieden: niemand 
+Im 2022 aus dem Verein ausgeschlossen: niemand
+Im 2022/Anfang 2023 zum Verein beigetreten:
+ - Phaina Koncebovski
+ - Claudia Fricker
+ - Jack Wilkinson
+ - Yasin Gündüz
+
+
+### Genehmigung des Protokolls der vergangenen Vereinsversammlung
+
+Das [Protokoll der vergangenen Vereinsversammlung 2022](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2022) wird mit ... Dafür-Stimmen und ... Dagegen-Stimmen [angenommen/abgelehnt].
+
+
+### Vorstellung [Jahresbericht](https://github.com/BaselHack/Verein/raw/gh-pages/jahresberichte/BaselHack-Jahresbericht-2022.pdf)
+
+...
+
+Beschluss Jahresbericht:
+...
+
+Der Jahresbericht wird mit ... Dafür-Stimmen und ... Dagegen-Stimmen [angenommen/abgelehnt].
+
+
+### Vorstellung Finanzbericht 
+
+...
+
+### Entlastung des Vorstands
+
+- Bedeutung der _Entlastung des Vorstands_
+    - Vorstand haftet nicht mit dem persönlichen Vermögen für den Verein
+    - Vorstand selbst ist für die Entlastung nicht stimmberechtigt
+    - offene Forderungen vom Verein ggü. einem Vorstandsmitglied: keine
+    - offene Forderungen von Vorstandsmitglieder ggü. Verein: keine
+
+Der Vorstand wird mit ... Dafür-Stimmen und ... Dagegen-Stimmen [entlastet/nicht entlastet] (der Vorstand stimmt nicht mit ab).
+
+
+## Ausblick 2023
+
+...
+
+### Ausblick Sponsoren 2022
+
+...
+
+### Wahl des Vorstands
+
+Folgende Teilnehmer stellen sich zur Wahl des Vorstandes auf:
+1. ...
+1. ...
+1. ...
+1. ...
+
+Es wird darauf hingewiesen, dass die Rollen innerhalb des Vorstands durch den Vorstand selbst vergeben werden (der Vorstand konstituiert sich selbst).
+
+...
+
+
+### Festlegung des Mitgliedsbeitrags
+
+Der Mitgliedsbeitrag wir auf ... CHF festgelegt.
+
+
+### Ausschluss von Mitgliedern
+
+...
+
+## Abschluss der Versammlung
+
+Die Versammlung endete um ... Uhr.
+
+
+# Konstitution des Vorstands
+
+Der neugewählte Vorstand konstituierte sich in einer separaten Sitzung im Anschluss an die Mitgliederversammlung selbst.
