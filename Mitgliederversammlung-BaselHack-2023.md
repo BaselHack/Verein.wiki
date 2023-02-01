@@ -19,7 +19,7 @@
 1) Genehmigung des Jahresbudgets 2023
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
-1) Kommunikation des BaselHack-Termins: 28. & 29. Oktober 2023
+1) Kommunikation des BaselHack-Termins: 28. & 29. Oktober 2023 (Alternative: 21. & 22. Oktober 2023)
 
 
 # Jahresbericht und Finanzbericht 2022
