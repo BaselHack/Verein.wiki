@@ -6,7 +6,7 @@
 * Location: MDPI AG (1. Obergeschoss), Reinacherstrasse 129, CH-4053 Basel. 
 * Genügend Parkplätze in der Tiefgarage - Einfahrt via Rotterdam-Strasse 12, CH-4053 Basel (bei der Garageneinfahrt bei MDPI klingeln). 
 
-Angemeldet (und anwesend): Dietrich Rordorf, Roland Brand, Sabrina Scherzinger, Damaris Meier, Dario Todaro, Patrick Strittmatter, Andres Gartmann, Matthias Cullmann, Claudia Fricker, Yasin Gündüz, Phaina Koncebovski, Christan Huber
+Angemeldet (und anwesend): Dietrich Rordorf, Roland Brand, Sabrina Scherzinger, Damaris Meier, Dario Todaro, Patrick Strittmatter, Andres Gartmann, Matthias Cullmann, Claudia Fricker, Yasin Gündüz, Phaina Koncebovski, Christan Huber, Maria Todaro???
 
 Abgemeldet: Oliver Reist, Jonas Jatsch, Jack Wilkinson, Valentino Rusconi 
 
