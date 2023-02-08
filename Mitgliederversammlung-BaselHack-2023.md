@@ -39,11 +39,11 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 1) Orientierung über Mitgliedschaften: Christan Huber, Phaina Koncebovski, Jack Wilkinson, Phaina Koncebovski, Maria Todaro
 1) Vorstellung Vorstand 2022: Dario Todaro, Damaris Maier, Roland Brand, Sabrina Scherzinger, Dietrich Rordorf 
 1) Wahl der Stimmzähler/In: Andres Gartmann
-1) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2022: einstimmig ja, keine Ergänzungswünsche
+1) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2022: 13 x ja, keine Ergänzungswünsche
 1) Jahresbericht Finanzen und Jahresrechnung 2022: Erläuterung, allgemeine Resonanz positiv, Werbung beim Studiengang Computer Science Universität Basel kam bei den Studierenden an, FHNW Studiengang Architektur, Life Hack, Makeathon wären potientielle Adresse für Rekrutierung Teilnehmer, ausserdem Agenturen, EPFL/ETH, hf-ict BL
 1) Genehmigung des Jahresberichts 2022 des Vorstands, Finanzübersicht detailliert: 8 x Ja (exklusive Vorstand)
 1) Entlastung des Vorstandes: 8 x Ja (exklusive Vorstand)
-1) Genehmigung des Jahresbudgets 2023
+1) Genehmigung des Jahresbudgets 2023, angelehnt an Budget 2022: 
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 1) Kommunikation des BaselHack-Termins: 28. & 29. Oktober 2023 (Alternative: 21. & 22. Oktober 2023)
