@@ -36,18 +36,19 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 # Protokoll
 
 1) Wahl Protokollführer/In: Sabrina Scherzinger
-1) Orientierung über Mitgliedschaften: Christan Huber, Phaina Koncebovski, Jack Wilkinson, Phaina Koncebovski, Maria Todaro
-1) Vorstellung Vorstand 2022: Dario Todaro, Damaris Maier, Roland Brand, Sabrina Scherzinger, Dietrich Rordorf 
-1) Wahl der Stimmzähler/In: Andres Gartmann
-1) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2022: 13 x ja, keine Ergänzungswünsche
-1) Jahresbericht Finanzen und Jahresrechnung 2022: Erläuterung, allgemeine Resonanz positiv, Werbung beim Studiengang Computer Science Universität Basel kam bei den Studierenden an, FHNW Studiengang Architektur, Life Hack, Makeathon wären potientielle Adresse für Rekrutierung Teilnehmer, ausserdem Agenturen, EPFL/ETH, hf-ict BL
-1) Genehmigung des Jahresberichts 2022 des Vorstands, Finanzübersicht detailliert: 8 x Ja (exklusive Vorstand)
-1) Entlastung des Vorstandes: 8 x Ja (exklusive Vorstand)
-1) Genehmigung des Jahresbudgets 2023, angelehnt an Budget 2022: 8 x Ja unter der Berücksichtigung von nachfolgendem Traktandum  
-1) Roland Brand stellt sich als potentiellen Präsidenten zur Wahl und knüpft dies an die Bedingung den diesjährigen BaselHack im HDW stattfinden zu lassen. Ein Teil seiner Leistung für den BaselHack wird vom HDW vergütet. Der IWF wäre dann auch ein weiteres Mal unterstützend bei der Online-Kommunikation tätig. IWF und HDW sind Teil der Wirtschaftskammer Baselland. Es soll 2023 Übernachtungsmögichkeiten im HDW geben. Dies wurde vom HDW bisher mündlich zugesichert. Claudia Fricker stellt zudem ihr Interesse vor den BaselHack 2024 im uptownBasel stattfinden zu lassen.
-1) Wahl des Vorstandes
-1) Festsetzung des Mitgliedsbeitrages
-1) Kommunikation des BaselHack-Termins: 28. & 29. Oktober 2023 (Alternative: 21. & 22. Oktober 2023)
+2) Orientierung über Mitgliedschaften: Christan Huber, Phaina Koncebovski, Jack Wilkinson, Phaina Koncebovski, Maria Todaro
+3) Vorstellung Vorstand 2022: Dario Todaro, Damaris Maier, Roland Brand, Sabrina Scherzinger, Dietrich Rordorf 
+4) Wahl der Stimmzähler/In: Andres Gartmann
+5) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2022: 13 x ja, keine Ergänzungswünsche
+6) Jahresbericht Finanzen und Jahresrechnung 2022: Erläuterung, allgemeine Resonanz positiv, Werbung beim Studiengang Computer Science Universität Basel kam bei den Studierenden an, FHNW Studiengang Architektur, Life Hack, Makeathon wären potientielle Adresse für Rekrutierung Teilnehmer, ausserdem Agenturen, EPFL/ETH, hf-ict BL
+7) Genehmigung des Jahresberichts 2022 des Vorstands, Finanzübersicht detailliert: 8 x Ja (exklusive Vorstand)
+8) Entlastung des Vorstandes: 8 x Ja (exklusive Vorstand)
+9) Genehmigung des Jahresbudgets 2023, angelehnt an Budget 2022: 8 x Ja unter der Berücksichtigung von nachfolgendem Traktandum  
+10) Roland Brand stellt sich als potentiellen Präsidenten zur Wahl und knüpft dies an die Bedingung den diesjährigen BaselHack im HDW stattfinden zu lassen. Ein Teil seiner Leistung für den BaselHack wird vom HDW vergütet. Der IWF wäre dann auch ein weiteres Mal unterstützend bei der Online-Kommunikation tätig. IWF und HDW sind Teil der Wirtschaftskammer Baselland. Es soll 2023 Übernachtungsmögichkeiten im HDW geben. Dies wurde vom HDW bisher mündlich zugesichert. 
+10.1) Claudia Fricker stellt zudem ihr Interesse vor den BaselHack 2024 im uptownBasel stattfinden zu lassen.
+11) Wahl des Vorstandes
+12) Festsetzung des Mitgliedsbeitrages
+13) Kommunikation des BaselHack-Termins: 28. & 29. Oktober 2023 (Alternative: 21. & 22. Oktober 2023)
 
 ## Formelles
 
