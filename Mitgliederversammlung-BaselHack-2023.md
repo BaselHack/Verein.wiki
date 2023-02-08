@@ -44,7 +44,7 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 1) Genehmigung des Jahresberichts 2022 des Vorstands, Finanzübersicht detailliert: 8 x Ja (exklusive Vorstand)
 1) Entlastung des Vorstandes: 8 x Ja (exklusive Vorstand)
 1) Genehmigung des Jahresbudgets 2023, angelehnt an Budget 2022: 8 x Ja unter der Berücksichtigung von nachfolgendem Traktandum  
-1) Roland Brand stellt sich als potentiellen Präsidenten zur Wahl und knüpft dies an die Bedingung den diesjährigen BaselHack im HDW stattfinden zu lassen. Ein Teil seiner Leistung für den BaselHack wird vom HDW vergütet. Der IWF wäre dann auch ein weiteres Mal unterstützend bei der Online-Kommunikation tätig. IWF und HDW sind Teil der Wirtschaftskammer Baselland. Es soll 2023 Übernachtungsmögichkeiten im HDW geben. Dies wurde vom HDW bisher mündlich zugesichert.
+1) Roland Brand stellt sich als potentiellen Präsidenten zur Wahl und knüpft dies an die Bedingung den diesjährigen BaselHack im HDW stattfinden zu lassen. Ein Teil seiner Leistung für den BaselHack wird vom HDW vergütet. Der IWF wäre dann auch ein weiteres Mal unterstützend bei der Online-Kommunikation tätig. IWF und HDW sind Teil der Wirtschaftskammer Baselland. Es soll 2023 Übernachtungsmögichkeiten im HDW geben. Dies wurde vom HDW bisher mündlich zugesichert. Claudia Fricker stellt zudem ihr Interesse vor den BaselHack 2024 im uptownBasel stattfinden zu lassen.
 1) Wahl des Vorstandes
 1) Festsetzung des Mitgliedsbeitrages
 1) Kommunikation des BaselHack-Termins: 28. & 29. Oktober 2023 (Alternative: 21. & 22. Oktober 2023)
