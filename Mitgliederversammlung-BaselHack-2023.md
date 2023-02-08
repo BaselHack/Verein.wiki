@@ -49,9 +49,9 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 10.3) Eine angedachte Limitierung im Verein könnte sein, dass im Vorstand nicht mehr als zwei Angestellte eines unternehmens sind
 11) Abstimmung Änderung Traktandenreihenfolge, Wahl Vorstand vor Jahresbudget: 13 x ja
 12) Wahl des Vorstandes: Roland Brand, Damaris Meier, Dario Todaro. Dietrich Rordorf und Sabrina Scherzinger legen ihr Amt für 2023 nieder. Folgende Posten stehen aus: Aktuar, Catering, Kommunikation, Sponsoring, Finanzen/Buchhaltung, Präsident und Vizepräsident. Die Kerngruppe ist der Vorstand, die den BaselHack organisieren. Neue Rollen sind möglich. Folgende neue Mitglieder melden sich an: Christan Huber (keine bestimmte Rolle), Maria Todaro (Kommunikation), Yasin Gündüz, Claudia Fricker. Wahl des gesamten Vorstands: 13 x ja
-9) Genehmigung des Jahresbudgets 2023, angelehnt an Budget 2022: 13 x Ja unter der Berücksichtigung von Traktandum Nr. 10
-12) Festsetzung des Mitgliedsbeitrages bei CHF 0.–: 13 x ja
-13) Kommunikation des BaselHack-Termins: 28. & 29. Oktober 2023 (Alternative: 21. & 22. Oktober 2023): 13 x ja, ob das HDW dann frei ist, wird noch geklärt.
+13) Genehmigung des Jahresbudgets 2023, angelehnt an Budget 2022: 13 x Ja unter der Berücksichtigung von Traktandum Nr. 10
+14) Festsetzung des Mitgliedsbeitrages bei CHF 0.–: 13 x ja
+15) Kommunikation des BaselHack-Termins: 28. & 29. Oktober 2023 (Alternative: 21. & 22. Oktober 2023): 13 x ja, ob das HDW dann frei ist, wird noch geklärt.
 
 ## Formelles
 
