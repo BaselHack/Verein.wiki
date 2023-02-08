@@ -35,6 +35,19 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 
 # Protokoll
 
+1) Wahl Protokollführer/In: Sabrina Scherzinger
+1) Orientierung über Mitgliedschaften: Christan Huber, Phaina Koncebovski, Jack Wilkinson, Phaina Koncebovski, Maria Todaro???
+1) Vorstellung Vorstand 2022: Dario Todaro, Damaris Maier, Roland Brand, Sabrina Scherzinger, Dietrich Rordorf 
+1) Wahl der Stimmzähler/In: Andres Gartmann
+1) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2022
+1) Jahresbericht Finanzen und Jahresrechnung 2022
+1) Genehmigung des Jahresberichts 2022 des Vorstands
+1) Entlastung des Vorstandes
+1) Genehmigung des Jahresbudgets 2023
+1) Wahl des Vorstandes
+1) Festsetzung des Mitgliedsbeitrages
+1) Kommunikation des BaselHack-Termins: 28. & 29. Oktober 2023 (Alternative: 21. & 22. Oktober 2023)
+
 ## Formelles
 
 Die Versammlung fand am 8. Februar 2023 physisch statt und dauerte von 19:00 Uhr bis 20:00 Uhr.
