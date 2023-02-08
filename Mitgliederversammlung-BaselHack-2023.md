@@ -6,7 +6,7 @@
 * Location: MDPI AG (1. Obergeschoss), Reinacherstrasse 129, CH-4053 Basel. 
 * Genügend Parkplätze in der Tiefgarage - Einfahrt via Rotterdam-Strasse 12, CH-4053 Basel (bei der Garageneinfahrt bei MDPI klingeln). 
 
-Angemeldet (und anwesend): Dietrich Rordorf, Roland Brand, Sabrina Scherzinger, Damaris Meier, Dario Todaro, Patrick Strittmatter, Andres Gartmann, Matthias Cullmann, Claudia Fricker, Yasin Gündüz, Phaina Koncebovski, Christan Huber, Maria Todaro???
+Angemeldet (und anwesend): Dietrich Rordorf, Roland Brand, Sabrina Scherzinger, Damaris Meier, Dario Todaro, Patrick Strittmatter, Andres Gartmann, Matthias Cullmann, Claudia Fricker, Yasin Gündüz, Phaina Koncebovski, Christan Huber, Maria Todaro
 
 Abgemeldet: Oliver Reist, Jonas Jatsch, Jack Wilkinson, Valentino Rusconi 
 
@@ -36,11 +36,11 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 # Protokoll
 
 1) Wahl Protokollführer/In: Sabrina Scherzinger
-1) Orientierung über Mitgliedschaften: Christan Huber, Phaina Koncebovski, Jack Wilkinson, Phaina Koncebovski, Maria Todaro???
+1) Orientierung über Mitgliedschaften: Christan Huber, Phaina Koncebovski, Jack Wilkinson, Phaina Koncebovski, Maria Todaro
 1) Vorstellung Vorstand 2022: Dario Todaro, Damaris Maier, Roland Brand, Sabrina Scherzinger, Dietrich Rordorf 
 1) Wahl der Stimmzähler/In: Andres Gartmann
 1) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2022: einstimmig ja, keine Ergänzungswünsche
-1) Genehmigung des Jahresberichts 2022 des Vorstands: 11 x Ja
+1) Genehmigung des Jahresberichts 2022 des Vorstands: 13 x Ja
 1) Jahresbericht Finanzen und Jahresrechnung 2022: 
 1) Entlastung des Vorstandes
 1) Genehmigung des Jahresbudgets 2023
