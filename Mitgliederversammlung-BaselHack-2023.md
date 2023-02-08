@@ -48,7 +48,7 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 10.1) Claudia Fricker stellt zudem ihr Interesse vor den BaselHack 2024 im uptownBasel stattfinden zu lassen. Damaris Meier begrüsst die Option.
 10.2) Andres Gartmann ergänzt, dass Tranzparenz im Verein im Vordergrund steht
 10.3) Eine angedachte Limitierung im Verein könnte sein, dass im Vorstand nicht mehr als zwei Angestellte eines unternehmens sind
-11) Abstimmung Änderung Traktandenreihenfolge, Wahl Vorstand vor Jahresbudget: 
+11) Abstimmung Änderung Traktandenreihenfolge, Wahl Vorstand vor Jahresbudget: 13 x ja
 11) Wahl des Vorstandes
 9) Genehmigung des Jahresbudgets 2023, angelehnt an Budget 2022: 8 x Ja unter der Berücksichtigung von nachfolgendem Traktandum  
 12) Festsetzung des Mitgliedsbeitrages
