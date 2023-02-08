@@ -43,7 +43,6 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 6) Jahresbericht Finanzen und Jahresrechnung 2022: Erläuterung, allgemeine Resonanz positiv, Werbung beim Studiengang Computer Science Universität Basel kam bei den Studierenden an, FHNW Studiengang Architektur, Life Hack, Makeathon wären potientielle Adresse für Rekrutierung Teilnehmer, ausserdem Agenturen, EPFL/ETH, hf-ict BL
 7) Genehmigung des Jahresberichts 2022 des Vorstands, Finanzübersicht detailliert: 8 x Ja (exklusive Vorstand)
 8) Entlastung des Vorstandes: 8 x Ja (exklusive Vorstand)
-
 10) Roland Brand stellt sich als potentiellen Präsidenten zur Wahl und knüpft dies an die Bedingung den diesjährigen BaselHack im HDW stattfinden zu lassen. Ein Teil seiner Leistung für den BaselHack wird vom HDW vergütet. Der IWF wäre dann auch ein weiteres Mal unterstützend bei der Online-Kommunikation tätig. IWF und HDW sind Teil der Wirtschaftskammer Baselland. Es soll 2023 Übernachtungsmögichkeiten im HDW geben. Dies wurde vom HDW bisher mündlich zugesichert. 
 10.1) Claudia Fricker stellt zudem ihr Interesse vor den BaselHack 2024 im uptownBasel stattfinden zu lassen. Damaris Meier begrüsst die Option.
 10.2) Andres Gartmann ergänzt, dass Tranzparenz im Verein im Vordergrund steht
