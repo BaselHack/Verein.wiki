@@ -16,6 +16,7 @@
     - [2019](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2019)
     - [2018](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2018)
   - Sync (Vorstandssitzungen)
+    - [2023](https://github.com/BaselHack/Verein/wiki/Sync-2023)
     - [2021](https://github.com/BaselHack/Verein/wiki/Sync-2021)
     - [2020](https://github.com/BaselHack/Verein/wiki/Sync-2020)
     - [2019](https://github.com/BaselHack/Verein/wiki/Sync-2019)
