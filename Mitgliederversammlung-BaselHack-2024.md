@@ -44,7 +44,7 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 6) Jahresbericht Finanzen und Jahresrechnung 2023: [content]
 7) Genehmigung des Jahresberichts 2023 des Vorstands, Finanzübersicht detailliert: [content]
 8) Entlastung des Vorstandes: [content] (exklusive Vorstand)
-10) [content]
+10) Genehmigung Jahresbudget 2024 [content]
 11) Abstimmung Änderung Traktandenreihenfolge, Wahl Vorstand vor Jahresbudget: [content]
 12) Wahl des Vorstandes: [content]
 13) Genehmigung des Jahresbudgets 2024, angelehnt an Budget 2023: [content]
