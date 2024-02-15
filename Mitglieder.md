@@ -25,7 +25,8 @@
 | Jack Wilkinson | [wilkinsonjack1993](https://github.com/wilkinsonjack1993) | 2023.01.25 | |
 | Christian Huber | ---- | 2023.02.08 | |
 | Maria Todaro | --- | 2023.02.08 | Kommunikation |
-
+| Andrej Lauper | AndrejLauperBBZBL | 2023.11.09 | |
+| Marco Inniger | InnigerM | 2023.09.15 | |
 
 Willst du auch **[[Mitglied werden]]**?
 
