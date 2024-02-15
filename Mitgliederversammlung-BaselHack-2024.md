@@ -6,7 +6,7 @@
 * Location: Uptown Basel, Schorenweg 44B, CH-4144 Arlesheim.
 * Genügend Parkplätze vor der Location.
 
-Remote Link: https://us06web.zoom.us/j/88164122339?pwd=Hb7uPga3DfCQFGpYCY46HxsLR8Q4k4.1
+Remote Teilnahme Link: https://us06web.zoom.us/j/88164122339?pwd=Hb7uPga3DfCQFGpYCY46HxsLR8Q4k4.1
 
 Angemeldet (und anwesend): [liste]
 
