@@ -15,7 +15,7 @@
 | Roland Brand | [bar9](https://github.com/bar9) | 2021.05.06 | Präsidium |
 | Rolf Schaub | [rolf0408](https://github.com/rolf0408) | 2017.05.29 | |
 | Sabrina Scherzinger | [sabrinascherzinger](https://github.com/sabrinascherzinger) | 2021.05.06 | Kommunikation |
-| Sebastian Fix | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | |
+| Sebastian Bürgin | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | |
 | Stephan Jüngling | [juengls](https://github.com/juengls) | 2017.08.02 | |
 | Vivienne Mayer | [mayvi](https://github.com/mayvi) | 2017.05.29 |  |
 | Valentino Rusconi | [valentinorusconi](https://github.com/valentinorusconi) | 2021.07.02 |  |
