@@ -28,7 +28,7 @@ Abgemeldet: [liste]
 
 # Jahresbericht und Finanzbericht 2023
 
-Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack-Jahresbericht-2022.pdf (kann dort eingesehen oder als PDF heruntergeladen werden).
+Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack-Jahresbericht-2023.pdf (kann dort eingesehen oder als PDF heruntergeladen werden).
 
 ---
 
