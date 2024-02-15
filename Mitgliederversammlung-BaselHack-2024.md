@@ -4,17 +4,20 @@
 
 * Zeit: 19:00 Uhr - 21:00 Uhr
 * Location: Uptown Basel, Schorenweg 44B, CH-4144 Arlesheim.
-* Genügend Parkplätze vor der Location.
+* Genügend Parkplätze vor der Location
 
 Remote Teilnahme Link: https://us06web.zoom.us/j/88164122339?pwd=Hb7uPga3DfCQFGpYCY46HxsLR8Q4k4.1
 
-Angemeldet (und anwesend): [content]
+Anwesend (physisch): Claudia Fricker, Angela, Sebastian Fix, Didier Rohrdorf, Marco Inniger, Dario Todaro, Yasin Gündüz, Damaris Maier, Roland Brand, Christian Huber
 
-Abgemeldet: [content]
+Anwesend (Remote): Jutta Jerrlich, Maria Todaro
+
+Abgemeldet: Matthias Cullman, Sabrina Scherzinger, Phaina Koncebowski
 
 
 # Traktanden
 
+0) (Pizzabestellung)
 1) Wahl Protokollführer/In
 1) Orientierung über Mitgliedschaften
 1) Rückblick 2023 (Vorstellung durch Vorstand)
@@ -36,56 +39,48 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 
 # Protokoll
 
-1) Wahl Protokollführer/In: [content]
-2) Orientierung über Mitgliedschaften: [content]
+1) Wahl Protokollführer/In: Christian Huber, Einstimmig angenommen (12)
+2) Orientierung über Mitgliedschaften: 
+6 Auschlüsse wegen Inaktivität um Beschlussfähigkeit zu gewährleisten, 2 neue Beitritte, Angelina (Nachnamen) und Marco Inniger, ca. 50% aktive Mitglieder, 50% "passiv"
 3) Vorstellung Vorstand 2023: Dario Todaro, Maria Todaro, Damaris Maier, Roland Brand, Claudia Fricker, Christian Huber
-4) Wahl der Stimmzähler/In: [content]
-5) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2023: [content]
-6) Jahresbericht Finanzen und Jahresrechnung 2023: [content]
-7) Genehmigung des Jahresberichts 2023 des Vorstands, Finanzübersicht detailliert: [content]
-8) Entlastung des Vorstandes: [content] (exklusive Vorstand)
-10) Genehmigung Jahresbudget 2024 [content]
-11) Abstimmung Änderung Traktandenreihenfolge, Wahl Vorstand vor Jahresbudget: [content]
-12) Wahl des Vorstandes: [content]
-13) Genehmigung des Jahresbudgets 2024, angelehnt an Budget 2023: [content]
-14) Festsetzung des Mitgliedsbeitrages bei CHF 0.–: [content]
+Vorstellung Strategie Meeting 2024 Review für Vorstands-Meeting Teilnehmer durch Claudia Fricker (15min)
+4) Wahl der Stimmzähler/In: Dario Todaro, Einstimmig angenommen (12)
+5) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2023: Einstimmig angenommen (12)
+6) Jahresbericht Finanzen und Jahresrechnung 2023: 
+Key Positionen im Jahresbericht (Roland Brand): Vorstellung der einzelnen Texte, 17 Teams, 100+ Teilnehmer Grenze überschritten, ca. 50% nährere Region, Grenznahes Deutschland, Nordwestschweiz weniger vertreten, Kurze Übersicht über die einzelnen Teams und Challenges, Intelectual Property (IP) Thematik wird kurz angesprochen, Jury Vorstellung, Sponsoring und Partnerships
+Finanzteil (Dario Todaro): Einnahmen und Ausgaben Übersicht, Zinsauszahlung 40.-, Ausgaben Catering und Location als Hauptpunkt, Übrige Vereinskosten beinhaltet Vorstandsessen und Postversandt, 16'000 als basis, 21'000 als derzeitiger Stand
+Networking Events sollten gefördert werden (wie z.b. Sommer-Event Baselhack mit Bowling), Wahl Vorstand letztes Jahr und kurz 2-3 Sätze pro Vorstandsmitglied
+7) Genehmigung des Jahresberichts 2023 des Vorstands, Finanzübersicht detailliert: Einstimmig angenommen (12)
+PAUSE
+8) Entlastung des Vorstandes: (exklusive Vorstand) Einstimmig ohne Vorstand angenommen (5 Stimmen)
+9) Genehmigung Jahresbudget 2024 
+Budget Draft
+18k Location + Food
+8k Preisgelder
+3k Material
+10k Kommunikation
+2k Web
+---
+41k Ausgaben
+4k Liquiditätsaufbau
+45k Einnahmen aus Sponsoring
+Abstimmungsergebnis: Einstimmig angenommen (12)
+10) Abstimmung Änderung Traktandenreihenfolge: Keine Änderung
+11) Wahl des Vorstandes 2024: Einstimmig angenommen, alle wie bisher, Didi Rohrdorf neu wieder im Vorstand
+12) Genehmigung des Jahresbudgets 2024, angelehnt an Budget 2023: Einstimmig angenommen (12)
+13) Festsetzung des Mitgliedsbeitrages weiterhin bei CHF 0.–: Einstimmig angenommen (12)
 
 ## Formelles
 
-[content]
-Die Versammlung fand am 15. Februar 2023 als hybrider Event (physisch im Uptown Basel und remote via Zoom Call) statt und dauerte von 19:00 Uhr bis 21:00 Uhr.
-
-
-### Anwesenheitsliste
-Die Mitgliedschaft im Verein wird für die anwesenden automatisch um ein Jahr verlängert. 
-
-
-#### Abgemeldet
-Abgemeldet mit bitte um Erneuerung der Mitgliedschaft: [content]
-
-
-## Rückblick 2023
-
-### Vorstellung des Vorstands 
-
-[content]
-| Name  | Github | Steht zur Wiederwahl | Aufgabe |
-| ------| ------ | -------------- |------------------ |
-| Roland Brand | [bar9](https://github.com/bar9) | ... | Präsidium |
-| Dario Todaro | [dariotodaro](https://github.com/dariotodaro) | ... | Finanzen |
-| Maria Todaro | [link]() | ... | Aktuariat |
-| (vakant) |  |  |  Kommunikation |
-| Christian Huber | [jarheadcore](https://github.com/jarheadcore) | ... | Website + Community |
-| Damaris Maier | [damarismeier](https://github.com/damarismeier) | ... | Sponsoring, Partner |
-| Claudia Fricker | [bar9](https://github.com/bar9) | ... | Vize-Präsident |
+Die Versammlung fand am 15. Februar 2023 als hybrider Event (physisch im Uptown Basel und remote via Zoom Call) statt und dauerte von 19:00 Uhr bis 20:30 Uhr, anschliessend Pizza-Essen und persönlicher Austausch.
 
 
 ### Orientierung über Mitgliedschaften
 
-Im 2023 aus dem Verein ausgeschieden: [content]
-Im 2023 aus dem Verein ausgeschlossen: [content]
+Im 2023 aus dem Verein ausgeschieden: 
+Im 2023 aus dem Verein ausgeschlossen: Niemand
 Im 2023/Anfang 2024 zum Verein beigetreten:
-[content]
+
 
 ### Genehmigung des Protokolls der vergangenen Vereinsversammlung
 
@@ -95,42 +90,10 @@ Das [Protokoll der vergangenen Vereinsversammlung 2023](https://github.com/Basel
 ### Vorstellung [Jahresbericht 2023](https://github.com/BaselHack/Verein/raw/gh-pages/jahresberichte/BaselHack-Jahresbericht-2023.pdf)
 
 
-Beschluss Jahresbericht:
-[content]
-
-### Vorstellung Finanzbericht 
-[content]
-
-### Entlastung des Vorstands
-
-- Bedeutung der _Entlastung des Vorstands_
-    - Vorstand haftet nicht mit dem persönlichen Vermögen für den Verein
-    - Vorstand selbst ist für die Entlastung nicht stimmberechtigt
-    - offene Forderungen vom Verein ggü. einem Vorstandsmitglied: keine
-    - offene Forderungen von Vorstandsmitglieder ggü. Verein: keine
-
-Der Vorstand wird mit ... Dafür-Stimmen und ... Dagegen-Stimmen [entlastet/nicht entlastet] (der Vorstand stimmt nicht mit ab).
-
-
-## Ausblick 2024
-
-### Ausblick Sponsoren 2024
-
-### Wahl des Vorstands
-
-
-### Festlegung des Mitgliedsbeitrags
-
-Der Mitgliedsbeitrag wir auf ... CHF festgelegt.
-
-
-### Ausschluss von Mitgliedern
-[content]
-
 ## Abschluss der Versammlung
 
-Die Versammlung endete um [content] Uhr.
+Die Versammlung endete um 20:30 Uhr mit dem offiziellen Teil, 22:00 nach Präsentation der neuen Website.
 
 
 # Konstitution des Vorstands
-Der neugewählte Vorstand konstituierte sich in einer separaten Sitzung im Anschluss an die Mitgliederversammlung selbst.
+Der neugewählte Vorstand konstituierte sich in einer separaten Sitzung im Anschluss an die Mitgliederversammlung selbst. Terminvorschläge werden innerhalb des Vorstands verteilt.
