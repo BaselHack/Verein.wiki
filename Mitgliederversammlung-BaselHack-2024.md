@@ -8,9 +8,10 @@
 
 Remote Teilnahme Link: https://us06web.zoom.us/j/88164122339?pwd=Hb7uPga3DfCQFGpYCY46HxsLR8Q4k4.1
 
-Angemeldet (und anwesend): [liste]
+Angemeldet (und anwesend): [content]
 
-Abgemeldet: [liste]
+Abgemeldet: [content]
+
 
 # Traktanden
 
