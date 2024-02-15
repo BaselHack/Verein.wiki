@@ -1,1 +1,1 @@
-https://baselhack.ch/ 
+https://www.baselhack.ch
