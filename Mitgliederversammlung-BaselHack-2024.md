@@ -53,7 +53,7 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 ## Formelles
 
 [content]
-Die Versammlung fand am 15. Februar 2023 physisch statt und dauerte von 19:00 Uhr bis 21:00 Uhr.
+Die Versammlung fand am 15. Februar 2023 als hybrider Event (physisch im Uptown Basel und remote via Zoom Call) statt und dauerte von 19:00 Uhr bis 21:00 Uhr.
 
 
 ### Anwesenheitsliste
