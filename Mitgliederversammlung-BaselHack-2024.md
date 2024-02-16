@@ -1,4 +1,4 @@
-<img src="https://baselhack.github.io/Verein/images/baselhack_white.png" align="right" width="30%" height="30%">
+<img src="https://baselhack.github.io/Verein/images/baselhack_white.png" align="right" width="20%" height="20%">
 
 # Datum: 15. Februar 2024
 
