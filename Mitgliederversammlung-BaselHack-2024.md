@@ -1,4 +1,4 @@
-<img src="https://baselhack.github.io/Verein/images/jahrebericht2019/baselhack_black.png" align="right" width="30%" height="30%">
+<img src="https://baselhack.github.io/Verein/images/baselhack_white.png" align="right" width="30%" height="30%">
 
 # Datum: 15. Februar 2024
 
