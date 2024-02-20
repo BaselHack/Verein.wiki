@@ -2,6 +2,7 @@
 | ------| ------ | -------------- |------------------ |
 | Andrej Lauper | AndrejLauperBBZBL | 2023.11.09 | |
 | Andres Gartmann | [andgart](https://github.com/andgart) | 2018.09.08 | |
+| Angelina Markl | --- | 2024.02.15 | Vorstand 2024 |
 | Christian Huber | --- | 2023.02.08 | Vorstand 2024 |
 | Christoph Schmid |  [schmidchr](https://github.com/schmidchr) | 2017.08.17 | |
 | Claudia Fricker | --- | 2023.01.22 | |
