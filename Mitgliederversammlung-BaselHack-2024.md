@@ -3,8 +3,8 @@
 # Datum: 15. Februar 2024
 
 * Zeit: 19:00 Uhr - 21:00 Uhr
-* Location: Uptown Basel, Schorenweg 44B, CH-4144 Arlesheim.
-* Genügend Parkplätze vor der Location
+* Location: Uptown Basel, Schorenweg 44B, CH-4144 Arlesheim
+* Parkplätze vor der Location vorhanden
 
 Remote Teilnahme Link: https://us06web.zoom.us/j/88164122339?pwd=Hb7uPga3DfCQFGpYCY46HxsLR8Q4k4.1
 
@@ -32,7 +32,7 @@ Abgemeldet: Matthias Cullman, Sabrina Scherzinger, Phaina Koncebowski
 
 # Jahresbericht und Finanzbericht 2023
 
-Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack-Jahresbericht-2023.pdf (kann dort eingesehen oder als PDF heruntergeladen werden).
+Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack-Jahresbericht-2023.pdf (kann dort eingesehen oder als PDF heruntergeladen werden)
 
 ---
 
@@ -41,18 +41,17 @@ Siehe https://github.com/BaselHack/Verein/blob/gh-pages/jahresberichte/BaselHack
 
 1) Wahl Protokollführer/In: Christian Huber, Einstimmig angenommen (12)
 2) Orientierung über Mitgliedschaften: 
-6 Auschlüsse wegen Inaktivität um Beschlussfähigkeit zu gewährleisten, 2 neue Beitritte, Angelina (Nachnamen) und Marco Inniger, ca. 50% aktive Mitglieder, 50% "passiv"
+6 Auschlüsse wegen Inaktivität um Beschlussfähigkeit zu gewährleisten, 2 neue Beitritte, Angelina Markl und Marco Inniger, Status der Mitglieder: ca. 50% Aktive, 50% "passiv"
 3) Vorstellung Vorstand 2023: Dario Todaro, Maria Todaro, Damaris Maier, Roland Brand, Claudia Fricker, Christian Huber
-Vorstellung Strategie Meeting 2024 Review für Vorstands-Meeting Teilnehmer durch Claudia Fricker (15min)
+Vorstellung mit Präsentation zum Strategie Meeting 2024, als Review für Vorstands-Meeting Teilnehmer durch Claudia Fricker (15min)
 4) Wahl der Stimmzähler/In: Dario Todaro, Einstimmig angenommen (12)
 5) Genehmigung des Protokolls der letztjährigen Mitgliederversammlung 2023: Einstimmig angenommen (12)
 6) Jahresbericht Finanzen und Jahresrechnung 2023: 
 Key Positionen im Jahresbericht (Roland Brand): Vorstellung der einzelnen Texte, 17 Teams, 100+ Teilnehmer Grenze überschritten, ca. 50% nährere Region, Grenznahes Deutschland, Nordwestschweiz weniger vertreten, Kurze Übersicht über die einzelnen Teams und Challenges, Intelectual Property (IP) Thematik wird kurz angesprochen, Jury Vorstellung, Sponsoring und Partnerships
-Finanzteil (Dario Todaro): Einnahmen und Ausgaben Übersicht, Zinsauszahlung 40.-, Ausgaben Catering und Location als Hauptpunkt, Übrige Vereinskosten beinhaltet Vorstandsessen und Postversandt, 16'000 als basis, 21'000 als derzeitiger Stand
-Networking Events sollten gefördert werden (wie z.b. Sommer-Event Baselhack mit Bowling), Wahl Vorstand letztes Jahr und kurz 2-3 Sätze pro Vorstandsmitglied
+Finanzteil (Dario Todaro): Einnahmen und Ausgaben Übersicht, Zinsauszahlung 40.- für 2023, Ausgaben Catering und Location als grösste Position, übrige Vereinskosten beinhaltet Vorstandsessen und Postversandt, CHF 16'000 als Ausgangsguthaben, CHF 21'000 als neuer Stand Anfang 2024, Networking Events sollen gefördert werden (wie z.B. Sommer-Event Baselhack, Bowling), Wahl Vorstand letztes Jahr und kurz 2-3 Sätze pro Vorstandsmitglied
 7) Genehmigung des Jahresberichts 2023 des Vorstands, Finanzübersicht detailliert: Einstimmig angenommen (12)
 PAUSE
-8) Entlastung des Vorstandes: (exklusive Vorstand) Einstimmig ohne Vorstand angenommen (5 Stimmen)
+8) Entlastung des Vorstandes: (exklusive Vorstand) Einstimmig angenommen (ohne Vorstand 2023 -> 5 Stimmen)
 9) Genehmigung Jahresbudget 2024 
 Budget Draft
 18k Location + Food
@@ -77,23 +76,15 @@ Die Versammlung fand am 15. Februar 2023 als hybrider Event (physisch im Uptown 
 
 ### Orientierung über Mitgliedschaften
 
-Im 2023 aus dem Verein ausgeschieden: 
+Im 2023 aus dem Verein ausgeschieden: Niemand
 Im 2023 aus dem Verein ausgeschlossen: Niemand
-Im 2023/Anfang 2024 zum Verein beigetreten:
-
-
-### Genehmigung des Protokolls der vergangenen Vereinsversammlung
-
-Das [Protokoll der vergangenen Vereinsversammlung 2023](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2023) wird mit ... Dafür-Stimmen und ... Dagegen-Stimmen [angenommen/abgelehnt].
-
-
-### Vorstellung [Jahresbericht 2023](https://github.com/BaselHack/Verein/raw/gh-pages/jahresberichte/BaselHack-Jahresbericht-2023.pdf)
+Im 2023/Anfang 2024 zum Verein beigetreten: Marco Inniger, Angelina Markl
 
 
 ## Abschluss der Versammlung
 
-Die Versammlung endete um 20:30 Uhr mit dem offiziellen Teil, 22:00 nach Präsentation der neuen Website.
+Die Versammlung endete um 20:30 Uhr mit dem offiziellen Teil, bis 22:00 wurde noch die neue Website präsentiert und Möglichkeiten besprochen eine Community aufzubauen.
 
 
 # Konstitution des Vorstands
-Der neugewählte Vorstand konstituierte sich in einer separaten Sitzung im Anschluss an die Mitgliederversammlung selbst. Terminvorschläge werden innerhalb des Vorstands verteilt.
+Der neugewählte Vorstand konstituierte sich in einer separaten Sitzung im Anschluss an die Mitgliederversammlung selbst. Terminvorschläge werden innerhalb des Vorstands zu gegebener Zeit geteilt.
