@@ -13,7 +13,7 @@
 | Jack Wilkinson | [wilkinsonjack1993](https://github.com/wilkinsonjack1993) | 2023.01.25 | |
 | Jonas Jatsch | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | |
 | Jutta Jerlich | [jjerlich](https://github.com/jjerlich) | 2017.07.06 | |
-| Marco Inniger | InnigerM | 2023.09.15 | |
+| Marco Inniger | [InnigerM](https://github.com/InnigerM) | 2023.09.15 | |
 | Maria Todaro | --- | 2023.02.08 | Vorstand 2024 |
 | Matthias Cullmann | [culmat](https://github.com/culmat) | 2017.05.29 | |
 | Oliver Fritsch | [OliverFritsch](https://github.com/OliverFritsch) | 2017.05.29 | |
