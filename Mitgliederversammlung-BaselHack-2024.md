@@ -8,7 +8,7 @@
 
 Remote Teilnahme Link: https://us06web.zoom.us/j/88164122339?pwd=Hb7uPga3DfCQFGpYCY46HxsLR8Q4k4.1
 
-Anwesend (physisch): Claudia Fricker, Angela, Sebastian Fix, Didier Rohrdorf, Marco Inniger, Dario Todaro, Yasin Gündüz, Damaris Maier, Roland Brand, Christian Huber
+Anwesend (physisch): Claudia Fricker, Angela, Sebastian Fix, Dietrich Rordorf, Marco Inniger, Dario Todaro, Yasin Gündüz, Damaris Maier, Roland Brand, Christian Huber
 
 Anwesend (Remote): Jutta Jerrlich, Maria Todaro
 
