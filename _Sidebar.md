@@ -9,6 +9,7 @@
   - [Contacts](https://github.com/BaselHack/Verein/wiki/Contacts)
 - **Meeting Minutes**
   - Mitgliederversammlung
+    - [2025](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2025)
     - [2024](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2024)
     - [2023](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2023)
     - [2022](https://github.com/BaselHack/Verein/wiki/Mitgliederversammlung-BaselHack-2022)
