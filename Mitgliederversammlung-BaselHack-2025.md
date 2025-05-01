@@ -1,7 +1,7 @@
 # Mitgliederversammlung BaselHack 2025
 
 *Datum*: 5. Februar 2025<br>
-*Teilnahme phyisch*: Didier Rohrdorf, Roland Brand, Dario Todaro, Andres Gartmann, Damaris Meier, Yasin Gündüz, Jonas Jatsch, Christian Huber<br>
+*Teilnahme phyisch*: Dietrich Rordorf, Roland Brand, Dario Todaro, Andres Gartmann, Damaris Meier, Yasin Gündüz, Jonas Jatsch, Christian Huber<br>
 *Teilnahme remote*: Sebastian Fix<br>
 *Location*: MDPI Headquarters Basel, Grosspeteranlage 5<br>
 *Abmeldungen*: Marco Inniger, Oliver Reist, Phaina Koncebowsky, Maria Todaro
