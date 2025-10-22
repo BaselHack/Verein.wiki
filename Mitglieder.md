@@ -4,7 +4,7 @@
 | Christian Huber | --- | 2023.02.08 | Vorstand 2025 |
 | Damaris Meier | [damarismeier](https://github.com/damarismeier) | 2021.05.05 | |
 | Dario Todaro | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Vorstand 2025 |
-| Dietrich Rordorf | [rordi](https://github.com/rordi) | GV2019 | Vorstand 2025 |
+| Dietrich Rordorf | [rordi](https://github.com/rordi) | 05.02.2019 | Vorstand 2025 |
 | Jonas Jatsch | [JJatsch](https://github.com/JJatsch) | 2017.06.06 | |
 | Marco Inniger | [InnigerM](https://github.com/InnigerM) | 2023.09.15 | |
 | Maria Todaro | --- | 2023.02.08 | |
