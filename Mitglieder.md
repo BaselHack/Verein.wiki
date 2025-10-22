@@ -11,10 +11,10 @@
 | Matthias Cullmann | [culmat](https://github.com/culmat) | 2017.05.29 | |
 | Oliver Reist | [genusshaus](https://github.com/genusshaus) | 2017.10.02 | |
 | Phaina Koncebovski | [Anphisa](https://github.com/Anphisa) | 2022.10.29 | | 
-| Roland Brand | [bar9](https://github.com/bar9) | 2021.05.06 | Vorstand 2024 |
-| Sabrina Scherzinger | [sabrinascherzinger](https://github.com/sabrinascherzinger) | 2021.05.06 |  Vorstand 2025  |
-| Sebastian Bürgin | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | |
-| Yasin Gündüz | [yguenduez](https://github.com/yguenduez) |  2023.01.22 | Vorstand 2024 |  
+| Roland Brand | [bar9](https://github.com/bar9) | 2021.05.06 | |
+| Sabrina Scherzinger | [sabrinascherzinger](https://github.com/sabrinascherzinger) | 2021.05.06 | |
+| Sebastian Bürgin | [StanBarrows](https://github.com/StanBarrows) | 2017.10.02 | Vorstand 2025|
+| Yasin Gündüz | [yguenduez](https://github.com/yguenduez) |  2023.01.22 | |  
 
 Willst du auch **[[Mitglied werden]]**?
 
