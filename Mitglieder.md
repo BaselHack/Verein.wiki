@@ -1,7 +1,7 @@
 | Name  | Github | Eintrittsdatum | Vorstand |
 | ------| ------ | -------------- |------------------ |
 | Andres Gartmann | [andgart](https://github.com/andgart) | 2018.09.08 | |
-| Christian Huber | --- | 2023.02.08 | Vorstand 2025 |
+| Christian Huber | [jarheadcore](https://github.com/jarheadcore) | 2023.02.08 | Vorstand 2025 |
 | Damaris Meier | [damarismeier](https://github.com/damarismeier) | 2021.05.05 | |
 | Dario Todaro | [ dariotodaro](https://github.com/dariotodaro) | 2018.01.18 | Vorstand 2025 |
 | Dietrich Rordorf | [rordi](https://github.com/rordi) | 05.02.2019 | Vorstand 2025 |
