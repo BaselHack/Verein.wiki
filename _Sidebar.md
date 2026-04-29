@@ -9,15 +9,15 @@
   - [Contacts](https://github.com/BaselHack/Verein/wiki/Contacts)
 - **Meeting Minutes**
   - Mitgliederversammlung
-    - [2026](https://www.baselhack.ch/blog/mitgliederversammlung-2026)
-    - [2025](https://www.baselhack.ch/blog/mitgliederversammlung-2025)
-    - [2024](https://www.baselhack.ch/blog/mitgliederversammlung-2024)
-    - [2023](https://www.baselhack.ch/blog/mitgliederversammlung-2023)
-    - [2022](https://www.baselhack.ch/blog/mitgliederversammlung-2022)
-    - [2021](https://www.baselhack.ch/blog/mitgliederversammlung-2021)  
-    - [2020](https://www.baselhack.ch/blog/mitgliederversammlung-2020)
-    - [2019](https://www.baselhack.ch/blog/mitgliederversammlung-2019)
-    - [2018](https://www.baselhack.ch/blog/mitgliederversammlung-2018)
+- <a href="https://www.baselhack.ch/blog/mitgliederversammlung-2026" target="_blank" rel="noopener">2026</a>
+- <a href="https://www.baselhack.ch/blog/mitgliederversammlung-2025" target="_blank" rel="noopener">2025</a>
+- <a href="https://www.baselhack.ch/blog/mitgliederversammlung-2024" target="_blank" rel="noopener">2024</a>
+- <a href="https://www.baselhack.ch/blog/mitgliederversammlung-2023" target="_blank" rel="noopener">2023</a>
+- <a href="https://www.baselhack.ch/blog/mitgliederversammlung-2022" target="_blank" rel="noopener">2022</a>
+- <a href="https://www.baselhack.ch/blog/mitgliederversammlung-2021" target="_blank" rel="noopener">2021</a>
+- <a href="https://www.baselhack.ch/blog/mitgliederversammlung-2020" target="_blank" rel="noopener">2020</a>
+- <a href="https://www.baselhack.ch/blog/mitgliederversammlung-2019" target="_blank" rel="noopener">2019</a>
+- <a href="https://www.baselhack.ch/blog/mitgliederversammlung-2018" target="_blank" rel="noopener">2018</a>
   - Retro
     - [2019](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2019)
     - [2017](https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2017)
